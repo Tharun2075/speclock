@@ -1,7 +1,7 @@
 # SpecLock links
 
-- Repo: <PUBLIC-REPO-URL>
-- Video (4 min 48 s): <FIVE-MINUTE-VIDEO-URL>
+- Repo: https://github.com/Tharun2075/speclock
+- Video (4 min 41 s): <FIVE-MINUTE-VIDEO-URL>
 - Team: Dr Tharun Reddy Kandukuri, THATCHED Ltd
 
 ## Read first

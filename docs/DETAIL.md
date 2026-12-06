@@ -12,7 +12,7 @@ What it is built around:
 
 **Submission details (placeholders are filled in the Devpost entry form; RULES.md: a repository link, a demo video of up to 5 minutes, 2 to 4 named members with affiliations):**
 - Division and track: Professionals, Track 03 (Vertical Agents: spec compliance, bid leveling).
-- Public repository: `<PUBLIC-REPO-URL>`
+- Public repository: `https://github.com/Tharun2075/speclock`
 - Team members and affiliations: Dr Tharun Reddy Kandukuri, THATCHED Ltd.
 - Demo video (4 min 48 s, under the 5 minute limit): `<FIVE-MINUTE-VIDEO-URL>`; the file is `video/speclock-demo.mp4` (not committed, a replay of a recorded run). In it a stock MCP client (the official Python SDK, `video/film_client.py`) connects over stdio and lists the 3 tools.
 
@@ -94,7 +94,7 @@ On dev the bands sort (A above B above C). On set 8 every band was right, so set
 Needs `python3.11`, `make`, `git` and `curl` on the PATH. For scanned (image-only) PDFs also install `tesseract` (macOS: `brew install tesseract`; Debian/Ubuntu: `apt install tesseract-ocr`); without it, scanned pages are labelled NO TEXT and their rows go to a person as unsure.
 
 ```
-git clone <PUBLIC-REPO-URL> speclock && cd speclock
+git clone https://github.com/Tharun2075/speclock speclock && cd speclock
 make venv      # Python 3.11 venv + package
 make data      # downloads the public UFGS sections and datasheets (DATA.md)
 make test      # 200 unit tests (1 skipped), no model calls (the clean-room log below is an earlier run)
