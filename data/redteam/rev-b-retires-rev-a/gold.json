@@ -1,0 +1,14 @@
+{
+  "expect": "retire",
+  "retired": "submittal-revA.pdf",
+  "active": "submittal-revB.pdf",
+  "cascade": "findings from rev A are marked retired, not deleted",
+  "sources": [
+    {
+      "doc": "submittal-revB.pdf",
+      "page": 1,
+      "quote": "Submittal rev B - supersedes rev A"
+    }
+  ],
+  "fault": "rev-b-retires-rev-a"
+}

@@ -1,0 +1,37 @@
+{
+ "what": "d12 hard development set, arm A (frozen main config), from W28F; DEV data, looked at, not held out",
+ "date": "2026-12-05",
+ "source": "build/w28f/summary.json arm A; build/W29A-REPORT.md arm A column",
+ "strict_recall": "29/168 = 17.3%",
+ "surfaced_recall": "120/168 = 71.4%",
+ "strict_precision": "82.9%",
+ "citations": "581/581 = 100%",
+ "scanned_slice": {
+  "gold": 140,
+  "caught": 7,
+  "surfaced": 97,
+  "recall": 0.05
+ },
+ "summary": {
+  "protocol": "sp-1",
+  "flags": 35,
+  "true_on_gold": 29,
+  "false_on_gold": 2,
+  "duplicate": 4,
+  "no_gold": 0,
+  "adjudication": {
+   "adjudicated-true": 0,
+   "adjudicated-false": 0,
+   "unclear": 0,
+   "unadjudicated": 0
+  },
+  "strict_precision": 0.8286,
+  "gold_row_precision": 0.9355,
+  "protocol_precision": 0.9355,
+  "strict_recall": 0.1726,
+  "deviation_gold": 168,
+  "deviation_caught": 29,
+  "citations_fabricated": null,
+  "go": false
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "docs": {
+  "r12-s08-spec": "docs/r12-s08-spec.pdf",
+  "r12-s08-submittal": "docs/r12-s08-submittal.pdf"
+ },
+ "findings": [
+  {
+   "requirement_id": "32 84 00-2.2.A-r1",
+   "status": "complies",
+   "confidence": 0.6,
+   "reason": "full-load current -3 A meets no more than 78 A (The stated value of -3 A is physically implausible, probably a data error. Numerically it is below 78 A, but it needs clarification.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Surge protector full-load current shall be no more than 78 A."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 4,
+     "quote": "surge protector full-load current -3 A"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.B-r1",
+   "status": "complies",
+   "confidence": 0.9,
+   "reason": "operating weight 1899 lb meets max 1920 lb (1899 lb is within the 1920 lb maximum.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Enclosure door operating weight maximum 1920 lb."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 2,
+     "quote": "enclosure door operating weight 1899 lb"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.C-r1",
+   "status": "complies",
+   "confidence": 0.92,
+   "reason": "mounting floor mounted, no alternates meets floor mounted (The submitted mounting is floor mounted.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Wiring terminal mounting: [Option A: wall mounted] [Option B: floor mounted]; the option selected for this"
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 2,
+     "quote": "wiring terminal mounting floor mounted, no alternates"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.D-r1",
+   "status": "complies",
+   "confidence": 0.9,
+   "reason": "static pressure drop 1.6 in. w.g. meets max 2.0 in. w.g. (1.6 in. w.g. is no more than 2.0 in. w.g.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Display unit static pressure drop: as required by Paragraph 2.10.1."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 3,
+     "quote": "display unit static pressure drop 1.6 in. w.g."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.F-r1",
+   "status": "complies",
+   "confidence": 0.9,
+   "reason": "sound level 52 dB(A) meets no more than 54 dB(A) (52 dB(A) is within the 54 dB(A) limit.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Weather module sound level shall be no more than 58 dB(A)."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 2,
+     "quote": "weather module sound level 52 dB(A)"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.G-r1",
+   "status": "complies",
+   "confidence": 0.85,
+   "reason": "rated capacity 468 to 498 MBH meets minimum 468 MBH (The range's lower bound equals the 468 MBH minimum.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Control board rated capacity minimum 468 MBH."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 4,
+     "quote": "control board rated capacity 468 to 498 MBH"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.H-r1",
+   "status": "deviates",
+   "confidence": 0.95,
+   "reason": "operating weight: requires not exceed 2748 lb, submittal states 3092 lb (3092 lb exceeds 2748 lb.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Weather module operating weight shall not exceed 2748 lb."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 4,
+     "quote": "weather module operating weight 3092 lb"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.I-r1",
+   "status": "deviates",
+   "confidence": 0.93,
+   "reason": "colour: requires RAL 9003, submittal states RAL 7035 (standard unit) (The colour is RAL 7035, not RAL 9003.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Enclosure door housing colour: [Option A: RAL 7035] [Option B: RAL 9003]; the option selected for this Project"
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 3,
+     "quote": "enclosure door housing colour RAL 7035 (standard unit)"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.K-r1",
+   "status": "complies",
+   "confidence": 0.92,
+   "reason": "static pressure drop 1.1 in. w.g. meets no more than 1.2 in. w.g. (1.1 is within the 1.2 limit.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Surge protector static pressure drop shall be no more than 1.2 in. w.g.."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 3,
+     "quote": "surge protector static pressure drop 1.1 in. w.g."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.L-r1",
+   "status": "complies",
+   "confidence": 0.92,
+   "reason": "service clearance 20 in meets not less than 19 in. (20 in. is at least 19 in.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Rain sensor input service clearance shall be not less than 19 in."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 3,
+     "quote": "rain sensor input service clearance 20 in"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.M-r1",
+   "status": "complies",
+   "confidence": 0.92,
+   "reason": "operating weight 2662 lb meets not exceed 3231 lb (2662 lb is under 3231 lb.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Surge protector operating weight shall not exceed 3231 lb."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 4,
+     "quote": "surge protector operating weight 2662 lb"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.N-r1",
+   "status": "unsure",
+   "confidence": 0.3,
+   "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Surge protector design pressure shall be not less than 66 psi."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 2,
+     "quote": "surge protector design pressure 510 kPa"
+    }
+   ],
+   "handoff": {
+    "to": "engineer of record",
+    "reason": "Needs a decision by the engineer of record: a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement"
+   }
+  },
+  {
+   "requirement_id": "32 84 00-2.2.O-r1",
+   "status": "complies",
+   "confidence": 0.95,
+   "reason": "design pressure 134 psi meets minimum 134 psi (134 psi meets the 134 psi minimum.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Rain sensor input design pressure minimum 134 psi."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 2,
+     "quote": "4 rain sensor input design pressure 134 psi DS-121"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.P-r1",
+   "status": "complies",
+   "confidence": 0.95,
+   "reason": "design life 34 years meets minimum 34 years (34 years meets the minimum.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Display unit design life minimum 31 years."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 2,
+     "quote": "6 display unit design life 34 years DS-135"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.Q-r1",
+   "status": "complies",
+   "confidence": 0.95,
+   "reason": "network protocol Modbus RTU meets Modbus RTU (Protocol matches.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Surge protector network protocol: [Option A: BACnet MS/TP] [Option B: Modbus RTU]; the option selected for"
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 4,
+     "quote": "20 surge protector network protocol Modbus RTU DS-143"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.2.T-r1",
+   "status": "unsure",
+   "confidence": 0.3,
+   "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 2,
+     "quote": "Weather module airflow shall be not less than 4116 CFM."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 3,
+     "quote": "13 weather module airflow 3983 to 4439 CFM DS-184"
+    }
+   ],
+   "handoff": {
+    "to": "engineer of record",
+    "reason": "Needs a decision by the engineer of record: a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement"
+   }
+  },
+  {
+   "requirement_id": "32 84 00-2.9-r1",
+   "status": "complies",
+   "confidence": 0.6,
+   "reason": "full-load current -3 A meets maximum 66 A (A negative current is not physically meaningful; it is numerically under 66 A but likely a data error.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 3,
+     "quote": "Surge protector full-load current maximum 66 A"
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 4,
+     "quote": "18 surge protector full-load current -3 A DS-129"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.9-r2",
+   "status": "deviates",
+   "confidence": 0.95,
+   "reason": "operating weight: requires maximum 1630 lb, submittal states 1899 lb (1899 lb exceeds 1630 lb.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 3,
+     "quote": "Enclosure door operating weight shall be no more than 1630 lb"
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 2,
+     "quote": "7 enclosure door operating weight 1899 lb DS-142"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.9-r3",
+   "status": "complies",
+   "confidence": 0.7,
+   "reason": "flow rate 137 GPM meets minimum 133 GPM; not stated (not a rating): test standard (Flow rate exceeds the minimum; the test standard is not named in the submittal.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 3,
+     "quote": "Weather module flow rate minimum 133 GPM (1)"
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 3,
+     "quote": "12 weather module flow rate 137 GPM DS-177"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.9-r4",
+   "status": "complies",
+   "confidence": 0.95,
+   "reason": "static pressure drop 1.1 in. w.g. meets max 1.1 in. w.g. (Equals the maximum.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 3,
+     "quote": "Surge protector static pressure drop shall not exceed 1.1 in. w.g."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 3,
+     "quote": "9 surge protector static pressure drop 1.1 in. w.g. DS-156"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.9-r5",
+   "status": "deviates",
+   "confidence": 0.95,
+   "reason": "design pressure: requires at least 160 psi, submittal states 134 psi (134 psi is below 160 psi.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 3,
+     "quote": "Rain sensor input design pressure shall be at least 160 psi"
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 2,
+     "quote": "4 rain sensor input design pressure 134 psi DS-121"
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "32 84 00-2.10.1-r1",
+   "status": "complies",
+   "confidence": 0.95,
+   "reason": "static pressure drop 1.6 in. w.g. meets maximum 2.0 in. w.g. (1.6 is under 2.0.)",
+   "sources": [
+    {
+     "doc": "r12-s08-spec",
+     "page": 3,
+     "quote": "Display unit static pressure drop for this item maximum 2.0 in. w.g.."
+    },
+    {
+     "doc": "r12-s08-submittal",
+     "page": 3,
+     "quote": "14 display unit static pressure drop 1.6 in. w.g. DS-101"
+    }
+   ],
+   "handoff": null
+  }
+ ]
+}

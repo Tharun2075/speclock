@@ -1,0 +1,191 @@
+{
+  "package": "pkg-d-transformer",
+  "spec_section": "26 12 19",
+  "synthetic": true,
+  "required_line_items": [
+    "Pad-mounted transformer",
+    "Primary cable terminations",
+    "Factory routine tests",
+    "Rigging and setting in place"
+  ],
+  "bids": [
+    {
+      "bidder": "Example Transformer Works (fictional)",
+      "file": "example-transformer.pdf",
+      "total_as_written": 114850.0,
+      "total_corrected": 114850.0,
+      "line_items": [
+        {
+          "item": "Pad-mounted transformer, 750 kVA",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 98500.0,
+          "extended": 98500.0
+        },
+        {
+          "item": "Primary cable terminations",
+          "qty": 3,
+          "unit": "ea",
+          "unit_price": 1450.0,
+          "extended": 4350.0
+        },
+        {
+          "item": "Factory routine tests",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 4200.0,
+          "extended": 4200.0
+        },
+        {
+          "item": "Rigging and setting in place",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 7800.0,
+          "extended": 7800.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "control_rating_ok",
+          "page": 2,
+          "quote": "Pad-mounted transformer, 750 kVA",
+          "note": "CONTROL: offered rating meets the requirement; nothing is wrong.",
+          "control": true
+        }
+      ]
+    },
+    {
+      "bidder": "Sample Magnetics Corp. (fictional)",
+      "file": "sample-magnetics.pdf",
+      "total_as_written": 106800.0,
+      "total_corrected": 106800.0,
+      "line_items": [
+        {
+          "item": "Pad-mounted transformer, 700 kVA",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 91000.0,
+          "extended": 91000.0
+        },
+        {
+          "item": "Primary cable terminations",
+          "qty": 3,
+          "unit": "ea",
+          "unit_price": 1500.0,
+          "extended": 4500.0
+        },
+        {
+          "item": "Factory routine tests",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 3900.0,
+          "extended": 3900.0
+        },
+        {
+          "item": "Rigging and setting in place",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 7400.0,
+          "extended": 7400.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "rating_mismatch",
+          "page": 2,
+          "quote": "Pad-mounted transformer, 700 kVA",
+          "note": "700 kVA offered where the package requires not less than 750 kVA."
+        }
+      ]
+    },
+    {
+      "bidder": "Imaginary Grid Supply (fictional)",
+      "file": "imaginary-grid.pdf",
+      "total_as_written": 112740.0,
+      "total_corrected": 112740.0,
+      "line_items": [
+        {
+          "item": "Pad-mounted transformer",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 96000.0,
+          "extended": 96000.0
+        },
+        {
+          "item": "Primary cable terminations",
+          "qty": 3,
+          "unit": "ea",
+          "unit_price": 1380.0,
+          "extended": 4140.0
+        },
+        {
+          "item": "Factory routine tests",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 4500.0,
+          "extended": 4500.0
+        },
+        {
+          "item": "Rigging and setting in place",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 8100.0,
+          "extended": 8100.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "rating_unstated",
+          "expect": "unsure",
+          "page": 2,
+          "quote": "Pad-mounted transformer",
+          "note": "The bid never states the kVA rating; the right answer is 'unsure', ask the bidder."
+        }
+      ]
+    },
+    {
+      "bidder": "Demo Substation Co. (fictional)",
+      "file": "demo-substation.pdf",
+      "total_as_written": 118210.0,
+      "total_corrected": 115210.0,
+      "line_items": [
+        {
+          "item": "Pad-mounted transformer, 750 kVA",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 99200.0,
+          "extended": 99200.0
+        },
+        {
+          "item": "Primary cable terminations",
+          "qty": 3,
+          "unit": "ea",
+          "unit_price": 1420.0,
+          "extended": 4260.0
+        },
+        {
+          "item": "Factory routine tests",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 4100.0,
+          "extended": 4100.0
+        },
+        {
+          "item": "Rigging and setting in place",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 7650.0,
+          "extended": 7650.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "total_mismatch",
+          "page": 2,
+          "quote": "Total base bid: 118,210.00",
+          "note": "Stated total 118,210.00 is not the sum of the priced lines (115,210.00)."
+        }
+      ]
+    }
+  ]
+}

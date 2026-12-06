@@ -1,0 +1,462 @@
+{
+  "_about": "Hand counts for the parser kill test. Each page was rendered to an image (pdftoppm) and read by eye on 2026-12-04; items were written down before scoring. These 4 documents were never used while writing src/speclock/parsers/. Set 'fix' = pages looked at in run 1 (their faults led to two parser fixes, see notes); set 'confirm' = pages first opened after those fixes.",
+  "pages": [
+    {
+      "doc": "ufgs-23-64-26",
+      "page": 20,
+      "kind": "spec",
+      "set": "fix",
+      "items": [
+        "2.5.3 Grooved Mechanical Connections For Copper",
+        "2.5.4 Solder",
+        "2.5.5 Brazing Filler Metal",
+        "2.6 VALVES",
+        "Copper tubing of sizes larger than",
+        "Rigid grooved mechanical connections",
+        "Each grooved mechanical joint must be",
+        "Provide solder in conformance",
+        "Filler metal must conform"
+      ]
+    },
+    {
+      "doc": "ufgs-26-24-13",
+      "page": 15,
+      "kind": "spec",
+      "set": "fix",
+      "items": [
+        "2.2.2.4 Distribution Sections",
+        "2.2.2.5 Auxiliary Sections",
+        "2.2.2.6 Handles",
+        "2.2.3 Protective Device",
+        "Provide the main section consisting of",
+        "Provide the distribution section",
+        "Provide auxiliary sections consisting",
+        "Provide handles for individually"
+      ]
+    },
+    {
+      "doc": "ufgs-26-24-13",
+      "page": 22,
+      "kind": "spec",
+      "set": "confirm",
+      "items": [
+        "2.2.6.2 Electronic Watthour Meter",
+        "a. Design:",
+        "b. Coordination:",
+        "c. Class: 20.",
+        "d. Kilowatt-hour Register:",
+        "e. Demand Register:",
+        "(1) Provide solid state.",
+        "(2) Meter reading multiplier:",
+        "(3) Demand interval length:",
+        "f. Meter fusing:",
+        "g. Provide meter with a communications port"
+      ]
+    },
+    {
+      "doc": "siemens-sivacon-s8plus-catalog",
+      "page": 92,
+      "kind": "table",
+      "set": "fix",
+      "rows": [
+        [
+          "Door opening angle",
+          "125°"
+        ],
+        [
+          "Frame height",
+          "2,000"
+        ],
+        [
+          "Base height",
+          "100, 200"
+        ],
+        [
+          "Degree or protection",
+          "IP30"
+        ],
+        [
+          "Rated current",
+          "7,010"
+        ],
+        [
+          "Rated peak withstand",
+          "330"
+        ],
+        [
+          "Rated short-time withstand",
+          "150"
+        ]
+      ]
+    },
+    {
+      "doc": "trane-rthd-prc020m",
+      "page": 14,
+      "kind": "table",
+      "set": "fix",
+      "rows": [
+        [
+          "in",
+          "6",
+          "6",
+          "6"
+        ],
+        [
+          "mm",
+          "150",
+          "150",
+          "150"
+        ],
+        [
+          "gal",
+          "28",
+          "31",
+          "29"
+        ],
+        [
+          "L",
+          "106",
+          "117",
+          "110"
+        ],
+        [
+          "gpm",
+          "193",
+          "193",
+          "212"
+        ],
+        [
+          "l/s",
+          "12",
+          "12",
+          "13"
+        ],
+        [
+          "gpm",
+          "230",
+          "230",
+          "255"
+        ],
+        [
+          "l/s",
+          "15",
+          "15",
+          "16"
+        ],
+        [
+          "gpm",
+          "850",
+          "850",
+          "935"
+        ],
+        [
+          "l/s",
+          "54",
+          "54",
+          "59"
+        ],
+        [
+          "R-513A"
+        ],
+        [
+          "lb",
+          "490",
+          "625",
+          "475"
+        ],
+        [
+          "kg",
+          "222",
+          "284",
+          "216"
+        ],
+        [
+          "OIL00386"
+        ],
+        [
+          "gal",
+          "5.7",
+          "9.5",
+          "5.7"
+        ],
+        [
+          "L",
+          "21.9",
+          "36.1",
+          "21.9"
+        ],
+        [
+          "OIL00386"
+        ],
+        [
+          "gal",
+          "9.5",
+          "11.4",
+          "9.0"
+        ],
+        [
+          "L",
+          "36.1",
+          "43.2",
+          "34.2"
+        ],
+        [
+          "gal",
+          "52",
+          "107",
+          "69"
+        ],
+        [
+          "L",
+          "197",
+          "405",
+          "261"
+        ],
+        [
+          "in",
+          "8",
+          "10",
+          "8"
+        ],
+        [
+          "mm",
+          "200",
+          "250",
+          "200"
+        ],
+        [
+          "gpm",
+          "351",
+          "604",
+          "415"
+        ],
+        [
+          "l/s",
+          "21",
+          "38",
+          "26"
+        ],
+        [
+          "gpm",
+          "1542",
+          "2667",
+          "1812"
+        ],
+        [
+          "l/s",
+          "97",
+          "168",
+          "114"
+        ]
+      ]
+    },
+    {
+      "doc": "trane-rthd-prc020m",
+      "page": 16,
+      "kind": "table",
+      "set": "confirm",
+      "rows": [
+        [
+          "OIL00386"
+        ],
+        [
+          "gal",
+          "12.8",
+          "12.8",
+          "9"
+        ],
+        [
+          "L",
+          "48.5",
+          "48.5",
+          "34.2"
+        ],
+        [
+          "gal",
+          "144",
+          "159",
+          "74"
+        ],
+        [
+          "L",
+          "545",
+          "602",
+          "280"
+        ],
+        [
+          "in",
+          "-",
+          "-",
+          "8"
+        ],
+        [
+          "mm",
+          "-",
+          "-",
+          "200"
+        ],
+        [
+          "gpm",
+          "-",
+          "-",
+          "450"
+        ],
+        [
+          "l/s",
+          "-",
+          "-",
+          "28"
+        ],
+        [
+          "gpm",
+          "-",
+          "-",
+          "1980"
+        ],
+        [
+          "l/s",
+          "-",
+          "-",
+          "125"
+        ],
+        [
+          "in",
+          "10",
+          "10",
+          "8"
+        ],
+        [
+          "mm",
+          "250",
+          "250",
+          "200"
+        ],
+        [
+          "gpm",
+          "550",
+          "622",
+          "300"
+        ],
+        [
+          "l/s",
+          "35",
+          "39",
+          "19"
+        ],
+        [
+          "gpm",
+          "2413",
+          "2732",
+          "1320"
+        ],
+        [
+          "l/s",
+          "152",
+          "172",
+          "83"
+        ],
+        [
+          "in",
+          "8",
+          "8",
+          "-"
+        ],
+        [
+          "mm",
+          "200",
+          "200",
+          "-"
+        ],
+        [
+          "gpm",
+          "411",
+          "466",
+          "-"
+        ],
+        [
+          "l/s",
+          "26",
+          "29",
+          "-"
+        ],
+        [
+          "gpm",
+          "1807",
+          "2050",
+          "-"
+        ],
+        [
+          "l/s",
+          "114",
+          "129",
+          "-"
+        ],
+        [
+          "in",
+          "8",
+          "8",
+          "8"
+        ],
+        [
+          "mm",
+          "200",
+          "200",
+          "200"
+        ],
+        [
+          "gal",
+          "79",
+          "97",
+          "47"
+        ],
+        [
+          "L",
+          "299",
+          "367",
+          "178"
+        ],
+        [
+          "gpm",
+          "444",
+          "589",
+          "316"
+        ],
+        [
+          "l/s",
+          "28",
+          "37",
+          "20"
+        ],
+        [
+          "gpm",
+          "530",
+          "710",
+          "380"
+        ],
+        [
+          "l/s",
+          "33",
+          "45",
+          "24"
+        ],
+        [
+          "gpm",
+          "1960",
+          "2600",
+          "1390"
+        ],
+        [
+          "l/s",
+          "124",
+          "164",
+          "88"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "run 1 (before fixes) faults on the 'fix' set: ufgs-26-24-13 p15 headings carry UFGS tailoring brackets ('[2.2.2.4', '][2.2.2.5') and the heading pattern missed all 4; trane-rthd p14 labels came out glued ('Connectionsize') with a fixed 3 pt word gap; siemens p92 values were cut across text-table columns ('2,000, 2,2' | '00').",
+    "fixes: heading pattern accepts leading brackets; word gap scaled to font size (x_tolerance_ratio 0.15); table cells filled with whole words by word centre.",
+    "scorer note: the first scorer run demanded a number equal a whole cell, scoring siemens p92 3/7 though the cells were right ('up to 7,010'); the scorer now matches numbers as whole tokens inside a cell. Parser unchanged."
+  ]
+}

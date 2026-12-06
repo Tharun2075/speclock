@@ -1,0 +1,123 @@
+{
+  "$defs": {
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "doc": {
+          "description": "Document id or file name as given in the input.",
+          "minLength": 1,
+          "title": "Doc",
+          "type": "string"
+        },
+        "page": {
+          "description": "1-based page number in that document.",
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "quote": {
+          "description": "Exact text copied from that page.",
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "doc",
+        "page",
+        "quote"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Stable id, e.g. '26 23 00-2.3.1-a'.",
+      "title": "Id",
+      "type": "string"
+    },
+    "section": {
+      "description": "Spec section number, e.g. '26 23 00'.",
+      "title": "Section",
+      "type": "string"
+    },
+    "paragraph": {
+      "description": "Paragraph number in the spec, e.g. '2.3.1'.",
+      "title": "Paragraph",
+      "type": "string"
+    },
+    "text": {
+      "minLength": 1,
+      "title": "Text",
+      "type": "string"
+    },
+    "category": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "e.g. rating, voltage, short-circuit, testing, submittal.",
+      "title": "Category"
+    },
+    "parameter": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parameter"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Value"
+    },
+    "unit": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Unit"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "minItems": 1,
+      "title": "Sources",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "section",
+    "paragraph",
+    "text",
+    "sources"
+  ],
+  "title": "Requirement",
+  "type": "object"
+}

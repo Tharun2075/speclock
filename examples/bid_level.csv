@@ -1,0 +1,13 @@
+bidder,scope_item,included,price,gap_price_estimate,condition,doc,page,quote
+Example Power Systems LLC (fictional),"Static UPS module, 500 kVA",included,142000.0,,,example-power.pdf,2,"Static UPS module, 500 kVA 1 ea 142,000.00 142,000.00"
+Example Power Systems LLC (fictional),Battery cabinet,included,74000.0,,,example-power.pdf,2,"Battery cabinet 4 ea 18,500.00 74,000.00"
+Example Power Systems LLC (fictional),Maintenance bypass cabinet,included,21000.0,,,example-power.pdf,2,"Maintenance bypass cabinet 1 ea 21,000.00 21,000.00"
+Example Power Systems LLC (fictional),Delivery and rigging,included,8500.0,,,example-power.pdf,2,"Delivery and rigging 1 ls 8,500.00 8,500.00"
+Placeholder Energy Co. (fictional),"Static UPS module, 500 kVA",included,145800.0,,,placeholder-energy.pdf,2,"Static UPS module, 500 kVA 1 ea 145,800.00 145,800.00"
+Placeholder Energy Co. (fictional),Battery cabinet,included,71600.0,,,placeholder-energy.pdf,2,"Battery cabinet 4 ea 17,900.00 71,600.00"
+Placeholder Energy Co. (fictional),Maintenance bypass cabinet,included,20500.0,,,placeholder-energy.pdf,2,"Maintenance bypass cabinet 1 ea 20,500.00 20,500.00"
+Placeholder Energy Co. (fictional),Delivery and rigging,included,9100.0,,,placeholder-energy.pdf,2,"Delivery and rigging 1 ls 9,100.00 9,100.00"
+Sample UPS Corp. (fictional),"Static UPS module, 500 kVA",included,139500.0,,,sample-ups.pdf,2,"Static UPS module, 500 kVA 1 ea 139,500.00 139,500.00"
+Sample UPS Corp. (fictional),Battery cabinet,included,77000.0,,,sample-ups.pdf,2,"Battery cabinet 4 ea 19,250.00 71,000.00"
+Sample UPS Corp. (fictional),Maintenance bypass cabinet,included,22400.0,,,sample-ups.pdf,2,"Maintenance bypass cabinet 1 ea 22,400.00 22,400.00"
+Sample UPS Corp. (fictional),Delivery and rigging,included,7900.0,,,sample-ups.pdf,2,"Delivery and rigging 1 ls 7,900.00 7,900.00"

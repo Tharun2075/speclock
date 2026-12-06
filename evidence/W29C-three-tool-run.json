@@ -1,0 +1,90 @@
+{
+ "started_utc": "2026-12-05T16:45:08+00:00",
+ "commit": "d5e5d44",
+ "client": "official mcp python SDK, stdio",
+ "env_flags": {
+  "SPECLOCK_DEDUP": null,
+  "SPECLOCK_ALIGN_GUARD": null,
+  "SPECLOCK_ONLY_COMPLIANCE": "1"
+ },
+ "package": {
+  "spec": "ufgs-26-33-53.pdf",
+  "spec_pages": 66,
+  "submittal": "data/benchmark/seeded/submittals/s3353-1/submittal.pdf",
+  "submittal_pages": 3,
+  "bids": [
+   "example-power.pdf",
+   "placeholder-energy.pdf",
+   "sample-ups.pdf"
+  ],
+  "bid_pages": 9
+ },
+ "tools": {
+  "extract_requirements": {
+   "wall_s": 77.2,
+   "rows": 672,
+   "rows_in_part2": 459,
+   "confidence": 0.9,
+   "n_sources": 50,
+   "handoffs": 0,
+   "usage": {
+    "calls": 15,
+    "input_tokens": 80748,
+    "output_tokens": 65478,
+    "usd": 0.816276
+   }
+  },
+  "check_submittal": {
+   "wall_s": 65.7,
+   "rows": 459,
+   "status_counts": {
+    "complies": 7,
+    "unsure": 7,
+    "missing": 442,
+    "deviates": 3
+   },
+   "confidence": 0.3,
+   "n_sources": 50,
+   "handoffs": 7,
+   "usage": {
+    "calls": 42,
+    "input_tokens": 145134,
+    "output_tokens": 62779,
+    "usd": 0.918058
+   }
+  },
+  "level_bids": {
+   "wall_s": 11.3,
+   "rows": 12,
+   "issues": 12,
+   "recommendation_state": "recommendation_for_human_approval",
+   "approval_required": true,
+   "handoffs": 1,
+   "usage": {
+    "calls": 3,
+    "input_tokens": 3445,
+    "output_tokens": 1748,
+    "usd": 0.02437
+   }
+  }
+ },
+ "server": "speclock",
+ "tools_listed": [
+  "extract_requirements",
+  "check_submittal",
+  "level_bids"
+ ],
+ "wall_total_s": 154.8,
+ "totals": {
+  "calls": 60,
+  "input_tokens": 229327,
+  "output_tokens": 130005,
+  "usd": 1.7587
+ },
+ "model": {
+  "main": "claude-sonnet-5-5",
+  "cheap": "claude-haiku-5-5",
+  "source": "src/speclock/config.py defaults (no SPECLOCK_*_MODEL override set); filled in after the run"
+ },
+ "note": "No SPECLOCK_DEDUP/ALIGN_GUARD set: this is the shipped server default, not candidate A. Requirement and finding counts differ from evidence/demo-run.json (472) because the model is not deterministic; single run, nothing resumed."
+}

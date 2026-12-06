@@ -1,0 +1,7 @@
+git clone -q /Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/build/speclock speclock	rc=0	1.2s
+make venv	rc=0	10.1s
+make data	rc=0	9.0s
+make test	rc=0	22.0s
+198 passed, 1 skipped in 21.30s
+.venv/bin/python make_fresh_pairs.py runB/fixtures --seed 202 --repo runB/speclock	rc=0	1.0s
+.venv/bin/python rehearse_mcp.py runB/speclock runB/fixtures runB/out	rc=0	93.0s

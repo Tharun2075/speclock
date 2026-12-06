@@ -1,0 +1,101 @@
+{
+ "set": "seeded",
+ "mode": "offline",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9667,
+  "extraction_precision": 0.8286,
+  "compliance_accuracy": 0.75,
+  "deviation_recall": 0.6667,
+  "wrong_but_confident": 0,
+  "unsure": 0,
+  "not_returned": 2,
+  "bid_trap_recall": 1.0,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 237,
+   "sources_valid": 220,
+   "rate": 0.9283
+  }
+ },
+ "cost": {
+  "tokens": 85380,
+  "usd": 0.0,
+  "seconds": 588.3,
+  "note": "usd corrected to 0: local weights; first run mis-priced tokens at the cloud rate ($0.484) before the llm.py fix"
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 90,
+    "pred": 119,
+    "pred_on_labelled_pages": 105,
+    "recall": 0.9667,
+    "precision": 0.8286
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 8,
+    "accuracy": 0.75,
+    "right": 6,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 2,
+    "deviation_gold": 3,
+    "deviation_caught": 2,
+    "deviation_recall": 0.6667,
+    "deviation_predicted": 4,
+    "misses": [
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Phase bus bars: [uninsulated][insulated with an epoxy finish coating powder or insulating "
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "IEEE C37.13."
+     }
+    ]
+   }
+  ],
+  "bids": [
+   {
+    "traps": 2,
+    "caught": 2,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   }
+  ]
+ },
+ "thresholds": {
+  "extraction_recall": {
+   "value": 0.9667,
+   "min": 0.9,
+   "pass": true
+  },
+  "compliance_accuracy": {
+   "value": 0.75,
+   "min": 0.85,
+   "pass": false
+  },
+  "deviation_recall": {
+   "value": 0.6667,
+   "min": 0.9,
+   "pass": false
+  },
+  "bid_trap_recall": {
+   "value": 1.0,
+   "min": 0.9,
+   "pass": true
+  }
+ }
+}

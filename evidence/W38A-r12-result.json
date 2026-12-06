@@ -1,0 +1,33 @@
+{
+ "what": "r12 text, W33A release dump replayed through the W37 precedence resolver (post-processing, no model call); scored with sp.score_run",
+ "date": "2026-12-06",
+ "base_dump": "w33a/run-r12/dump",
+ "replay": "scripts/w37/replay_precedence.py",
+ "folds": 24,
+ "before": {
+  "flags": 106,
+  "true_on_gold": 73,
+  "duplicate": 28,
+  "strict_precision": 0.6887
+ },
+ "after": {
+  "flags": 82,
+  "true_on_gold": 73,
+  "false_on_gold": 5,
+  "duplicate": 4,
+  "strict_precision": 0.8902,
+  "gold_row_precision": 0.9359,
+  "strict_recall": 0.869,
+  "deviation_caught": 73,
+  "deviation_gold": 84
+ },
+ "surfaced": 78,
+ "false_clear": 0,
+ "unsure": 36,
+ "citation": {
+  "checked": 1003,
+  "valid": 1003
+ },
+ "usd": 3.706,
+ "note": "on the older w31a run the same resolver gives 98->74 flags, precision 95% (W37A tuning); the W33A release run is the base of the release rows, so recall and precision come from the same run"
+}

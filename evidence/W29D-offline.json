@@ -1,0 +1,8 @@
+{"status": "skipped",
+ "why": [
+  "Smoke test: run_benchmark.py --mode offline --set seeded --limit 3 with SPECLOCK_ONLY_COMPLIANCE=1, local mlx Qwen3-30B-A3B 4-bit (installed), same schema and citation verifier.",
+  "Started 17:52 UTC-local, stopped by the 1800 s timeout at ~18:22 with 72 local model calls; the 3 spec extractions plus 3 submittal checks had not finished, so no rows were scored.",
+  "Local speed was about 2.3 calls per minute (calls of 1.6k to 2.4k tokens in, up to 8k out), so 3 submittals do not fit in 30 minutes.",
+  "Earlier full seeded offline run (evidence/T6-offline.json, 17671 s): extraction recall 86%, precision 74%, 60 of 63 rows unsure, strict deviation recall 0%, surfaced 100% (23/23 handed to a person), citation validity 98%. Cloud on the same set: 93% comply/deviate/missing accuracy (evidence/T6-cloud.json).",
+  "Not claimed: no offline accuracy on 3 submittals. The honest offline statement stays: runs air-gapped and withholds, but does not decide."],
+ "cloud_same_rows": "not produced (no offline rows to pair)", "spend_usd": 0}

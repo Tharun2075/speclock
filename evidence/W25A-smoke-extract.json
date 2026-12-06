@@ -1,0 +1,309 @@
+{
+  "result": {
+    "requirements": [
+      {
+        "id": "unknown-2.2.3-r1",
+        "section": "unknown",
+        "paragraph": "2.2.3",
+        "text": "UPS system must disconnect from the critical load if AC input power fails to return before battery reaches discharge limit",
+        "category": "other",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 4,
+            "quote": "the discharge limit, then the UPS system must: disconnect from the critical - load to safeguard. the battery."
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.2.4-r1",
+        "section": "unknown",
+        "paragraph": "2.2.4",
+        "text": "Input converter and output inverter must simultaneously recharge batteries and provide regulated power to critical load on restoration of normal power",
+        "category": "other",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 4,
+            "quote": "the input converter. and output inverter must simultaneously recharge the batteries and provide regulated power to the critical.load."
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.2.6-r1",
+        "section": "unknown",
+        "paragraph": "2.2.6",
+        "text": "Provide static bypass switch that automatically transfers load back to inverter after overload returns to normal",
+        "category": "other",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 4,
+            "quote": "Provide a static bypass switch that is capable of automatically. transferring the load back to the inverter output after the inverter overload condition has returned to normal conditions."
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.2.6-r2",
+        "section": "unknown",
+        "paragraph": "2.2.6",
+        "text": "Retransfer only occurs once the two sources are synchronized",
+        "category": "other",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 4,
+            "quote": "Transfer only -eccurs once the two sources are synchronized."
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.2.6-r3",
+        "section": "unknown",
+        "paragraph": "2.2.6",
+        "text": "UPS logic to monitor retransfers within one hour and allow 1 to 3 transfers",
+        "category": "other",
+        "parameter": "retransfers per hour",
+        "value": "1 to 3",
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 4,
+            "quote": "UPS system logic is to monitor. the number of retransfer\u2019s within any one-hour period and is to- allow 1 to 3 transfers"
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.3.1-r1",
+        "section": "unknown",
+        "paragraph": "2.3.1",
+        "text": "Protect power semiconductors with fast-acting fuses",
+        "category": "material",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 6,
+            "quote": "Protect power semiconductors with fast-acting fuses to prevent: cascaded or.- sequential semiconductor failures."
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.3.1-r2",
+        "section": "unknown",
+        "paragraph": "2.3.1",
+        "text": "Bolt fuses at both ends to bus bars",
+        "category": "installation",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 6,
+            "quote": "Bolt fuses at both ends to bus. bars to -ensure mechanical and electrical integrity."
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.3.1-r3",
+        "section": "unknown",
+        "paragraph": "2.3.1",
+        "text": "Blown fuse indicator must be observable without opening cabinet",
+        "category": "other",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 6,
+            "quote": "Indicator lamp or display panel denoting blown fuse conditions. must be readily observable by the"
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.3.2-r1",
+        "section": "unknown",
+        "paragraph": "2.3.2",
+        "text": "Provide UPS that complies with and is labeled to comply with FCC rules",
+        "category": "standard",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 6,
+            "quote": "Provide a UPS \u2018chat complies with and is labeled compile. with FCC Part [?]"
+          }
+        ]
+      },
+      {
+        "id": "unknown-2.3.3-r1",
+        "section": "unknown",
+        "paragraph": "2.3.3",
+        "text": "Wiring practices and materials must comply with NFPA, OSHA, UL and other standards",
+        "category": "standard",
+        "parameter": null,
+        "value": null,
+        "unit": null,
+        "sources": [
+          {
+            "doc": "scanned-spec",
+            "page": 6,
+            "quote": "requirements of NFPA [?] OSHA, UL [?] and other applicable standards."
+          }
+        ]
+      }
+    ]
+  },
+  "confidence": 0.2,
+  "sources": [
+    {
+      "doc": "scanned-spec",
+      "page": 4,
+      "quote": "the discharge limit, then the UPS system must: disconnect from the critical - load to safeguard. the battery."
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 4,
+      "quote": "the input converter. and output inverter must simultaneously recharge the batteries and provide regulated power to the critical.load."
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 4,
+      "quote": "Provide a static bypass switch that is capable of automatically. transferring the load back to the inverter output after the inverter overload condition has returned to normal conditions."
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 4,
+      "quote": "Transfer only -eccurs once the two sources are synchronized."
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 4,
+      "quote": "UPS system logic is to monitor. the number of retransfer\u2019s within any one-hour period and is to- allow 1 to 3 transfers"
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 6,
+      "quote": "Protect power semiconductors with fast-acting fuses to prevent: cascaded or.- sequential semiconductor failures."
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 6,
+      "quote": "Bolt fuses at both ends to bus. bars to -ensure mechanical and electrical integrity."
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 6,
+      "quote": "Indicator lamp or display panel denoting blown fuse conditions. must be readily observable by the"
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 6,
+      "quote": "Provide a UPS \u2018chat complies with and is labeled compile. with FCC Part [?]"
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 6,
+      "quote": "requirements of NFPA [?] OSHA, UL [?] and other applicable standards."
+    }
+  ],
+  "handoffs": [
+    {
+      "to": "document control",
+      "reason": "scanned-spec page 1: low-quality scan, send a better copy (OCR confidence 67.6)"
+    },
+    {
+      "to": "document control",
+      "reason": "scanned-spec page 3: low-quality scan, send a better copy (OCR confidence 69.5)"
+    },
+    {
+      "to": "document control",
+      "reason": "scanned-spec page 5: low-quality scan, send a better copy (OCR confidence 69.4)"
+    }
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 5311,
+    "output_tokens": 2765,
+    "usd": 0.038272
+  },
+  "ocr_pages": [
+    {
+      "doc": "scanned-spec",
+      "page": 1,
+      "label": "OCR",
+      "confidence": 67.6,
+      "low_quality": true,
+      "rotation": 0,
+      "skew": -1.5,
+      "reason": "low-quality scan, send a better copy (OCR confidence 67.6)"
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 2,
+      "label": "OCR",
+      "confidence": 80.0,
+      "low_quality": false,
+      "rotation": 270,
+      "skew": 1.5
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 3,
+      "label": "OCR",
+      "confidence": 69.5,
+      "low_quality": true,
+      "rotation": 0,
+      "skew": -1.5,
+      "reason": "low-quality scan, send a better copy (OCR confidence 69.5)"
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 4,
+      "label": "OCR",
+      "confidence": 80.9,
+      "low_quality": false,
+      "rotation": 180,
+      "skew": 1.5
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 5,
+      "label": "OCR",
+      "confidence": 69.4,
+      "low_quality": true,
+      "rotation": 0,
+      "skew": -1.5,
+      "reason": "low-quality scan, send a better copy (OCR confidence 69.4)"
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 6,
+      "label": "OCR",
+      "confidence": 78.2,
+      "low_quality": false,
+      "rotation": 90,
+      "skew": 1.5
+    }
+  ],
+  "ocr_note": "Pages labelled OCR were read from a scanned image; their quotes are verified against the OCR text, and values OCR was unsure of show as [?]. Check the cited page image before relying on a value. Pages with no usable text are never used for a verdict."
+}

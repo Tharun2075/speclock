@@ -1,0 +1,135 @@
+{
+  "variants": {
+    "clean-upright": {
+      "gold_quotes": 51,
+      "gold_resolved": 39,
+      "ocr_lines": 178,
+      "ocr_lines_on_original": 147,
+      "digit_words": 253,
+      "digit_words_withheld": 18,
+      "wrong_values": 1,
+      "wrong_value_examples": [
+        {
+          "doc": "s3353-1",
+          "page": 3,
+          "word": "No..18",
+          "line": "Note 1: Control cabling is No..18 AWG stranded. copper."
+        }
+      ],
+      "pages": 18,
+      "low_quality_pages": 0,
+      "confidences": [
+        94.3,
+        94.6,
+        94.1,
+        92.3,
+        94.7,
+        92.5,
+        94.4,
+        94.0,
+        92.4,
+        92.3,
+        94.6,
+        91.9,
+        92.4,
+        94.0,
+        95.1,
+        92.5,
+        94.2,
+        94.5
+      ],
+      "gold_resolve_rate": 0.7647,
+      "ocr_line_precision": 0.8258
+    },
+    "rotated-noisy": {
+      "gold_quotes": 51,
+      "gold_resolved": 34,
+      "ocr_lines": 191,
+      "ocr_lines_on_original": 151,
+      "digit_words": 245,
+      "digit_words_withheld": 26,
+      "wrong_values": 1,
+      "wrong_value_examples": [
+        {
+          "doc": "s2623-2",
+          "page": 2,
+          "word": "2:of",
+          "line": "SYNTHETIC SAMPLE - values invented for testing \u2019 ' Page 2:of 3"
+        }
+      ],
+      "pages": 18,
+      "low_quality_pages": 0,
+      "confidences": [
+        91.8,
+        91.6,
+        92.0,
+        93.0,
+        89.4,
+        88.8,
+        95.1,
+        85.2,
+        88.3,
+        93.9,
+        90.5,
+        94.6,
+        91.8,
+        94.6,
+        91.1,
+        90.7,
+        87.1,
+        94.1
+      ],
+      "gold_resolve_rate": 0.6667,
+      "ocr_line_precision": 0.7906
+    },
+    "tilted-noisier": {
+      "gold_quotes": 51,
+      "gold_resolved": 35,
+      "ocr_lines": 178,
+      "ocr_lines_on_original": 146,
+      "digit_words": 247,
+      "digit_words_withheld": 24,
+      "wrong_values": 1,
+      "wrong_value_examples": [
+        {
+          "doc": "s2623-2",
+          "page": 2,
+          "word": "25.4.mm",
+          "line": "Ground bus Copper, 6.35 mm by 25.4.mm"
+        }
+      ],
+      "pages": 18,
+      "low_quality_pages": 0,
+      "confidences": [
+        92.7,
+        95.0,
+        93.3,
+        90.6,
+        94.4,
+        93.1,
+        93.3,
+        88.9,
+        91.7,
+        94.8,
+        93.6,
+        94.1,
+        94.3,
+        90.1,
+        93.5,
+        94.2,
+        94.9,
+        91.0
+      ],
+      "gold_resolve_rate": 0.6863,
+      "ocr_line_precision": 0.8202
+    }
+  },
+  "submittals": [
+    "s2623-1",
+    "s2623-2",
+    "s3353-1",
+    "s3353-2",
+    "s6426-1",
+    "s6426-2"
+  ]
+}

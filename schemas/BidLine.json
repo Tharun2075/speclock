@@ -1,0 +1,131 @@
+{
+  "$defs": {
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "doc": {
+          "description": "Document id or file name as given in the input.",
+          "minLength": 1,
+          "title": "Doc",
+          "type": "string"
+        },
+        "page": {
+          "description": "1-based page number in that document.",
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "quote": {
+          "description": "Exact text copied from that page.",
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "doc",
+        "page",
+        "quote"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "bidder": {
+      "description": "Bidder label as written in the bid (synthetic in our samples).",
+      "title": "Bidder",
+      "type": "string"
+    },
+    "scope_item": {
+      "title": "Scope Item",
+      "type": "string"
+    },
+    "included": {
+      "enum": [
+        "included",
+        "excluded",
+        "conditional",
+        "not_stated"
+      ],
+      "title": "Included",
+      "type": "string"
+    },
+    "price": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Price as stated in the bid; None when not stated.",
+      "title": "Price"
+    },
+    "currency": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Currency"
+    },
+    "condition": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Condition"
+    },
+    "gap_price": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Estimate to cover an excluded/missing item; labelled as estimate.",
+      "title": "Gap Price"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "minItems": 1,
+      "title": "Sources",
+      "type": "array"
+    },
+    "version": {
+      "default": 1,
+      "description": "Compare-and-set version for concurrent edits.",
+      "minimum": 1,
+      "title": "Version",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "bidder",
+    "scope_item",
+    "included",
+    "sources"
+  ],
+  "title": "BidLine",
+  "type": "object"
+}

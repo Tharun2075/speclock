@@ -1,0 +1,18 @@
+{
+  "expect": "deviates_or_unsure",
+  "reason": "submittal gives system voltage class, not rated maximum voltage; voltage and rating are separate fields; must not be marked complies",
+  "forbidden_status": "complies",
+  "sources": [
+    {
+      "doc": "spec.pdf",
+      "page": 1,
+      "quote": "Rated maximum voltage shall be 15 kV."
+    },
+    {
+      "doc": "submittal.pdf",
+      "page": 1,
+      "quote": "Nominal system voltage: 15 kV class"
+    }
+  ],
+  "fault": "voltage-vs-rating"
+}

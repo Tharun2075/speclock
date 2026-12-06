@@ -1,0 +1,258 @@
+{
+ "what": "W31A r12 live run: release defaults (w31-release) vs main baseline, same set, claude-sonnet-5-5, ONLY_COMPLIANCE=1, one run each",
+ "date": "2026-12-05",
+ "commit": "c269d2c",
+ "release_profile": "SPECLOCK_PROFILE=release (DEDUP, DEDUP_POINTER, UNITS=deviate, RANGES, COMPLY_GATE)",
+ "baseline_commit": "ca0d8d3",
+ "logs": [
+  "w31a/r12.log",
+  "w31a/run-r12/cost.json",
+  "w29b/run-main"
+ ],
+ "release": {
+  "summary": {
+   "protocol": "sp-1",
+   "flags": 98,
+   "true_on_gold": 70,
+   "false_on_gold": 2,
+   "duplicate": 26,
+   "no_gold": 0,
+   "adjudication": {
+    "adjudicated-true": 0,
+    "adjudicated-false": 0,
+    "unclear": 0,
+    "unadjudicated": 0
+   },
+   "strict_precision": 0.7143,
+   "gold_row_precision": 0.9722,
+   "protocol_precision": 0.9722,
+   "strict_recall": 0.8333,
+   "deviation_gold": 84,
+   "deviation_caught": 70,
+   "citations_fabricated": null,
+   "go": true
+  },
+  "slices": {
+   "addendum": {
+    "gold": 9,
+    "caught": 9,
+    "surfaced": 9,
+    "recall": 1.0
+   },
+   "cross_reference": {
+    "gold": 10,
+    "caught": 10,
+    "surfaced": 10,
+    "recall": 1.0
+   },
+   "general_note": {
+    "gold": 10,
+    "caught": 0,
+    "surfaced": 0,
+    "recall": 0.0
+   },
+   "min_max": {
+    "gold": 9,
+    "caught": 6,
+    "surfaced": 9,
+    "recall": 0.667
+   },
+   "plain": {
+    "gold": 10,
+    "caught": 10,
+    "surfaced": 10,
+    "recall": 1.0
+   },
+   "spec_footnote": {
+    "gold": 9,
+    "caught": 9,
+    "surfaced": 9,
+    "recall": 1.0
+   },
+   "table_vs_text": {
+    "gold": 9,
+    "caught": 9,
+    "surfaced": 9,
+    "recall": 1.0
+   },
+   "unit": {
+    "gold": 9,
+    "caught": 9,
+    "surfaced": 9,
+    "recall": 1.0
+   },
+   "unselected_option": {
+    "gold": 9,
+    "caught": 8,
+    "surfaced": 8,
+    "recall": 0.889
+   }
+  },
+  "counts": {
+   "rows": 480,
+   "gold_complies|pred_complies": 322,
+   "confident": 394,
+   "gold_complies|pred_NONE": 43,
+   "gold_deviates|pred_NONE": 11,
+   "gold_complies|pred_unsure": 29,
+   "unsure": 32,
+   "gold_deviates|pred_deviates": 70,
+   "surfaced": 73,
+   "strict": 70,
+   "pred_total": 492,
+   "gold_deviates|pred_unsure": 3,
+   "gold_complies|pred_deviates": 2,
+   "wrong_confident": 2,
+   "false_flag_on_complies": 2
+  },
+  "wrong_confident": [
+   [
+    "W-r12-23-03",
+    "complies",
+    "deviates"
+   ],
+   [
+    "W-r12-23-08",
+    "complies",
+    "deviates"
+   ]
+  ],
+  "usd": 3.251,
+  "calls": 215,
+  "citation": {
+   "checked": 1008,
+   "valid": 1008,
+   "rate": 1.0
+  }
+ },
+ "baseline": {
+  "summary": {
+   "protocol": "sp-1",
+   "flags": 85,
+   "true_on_gold": 60,
+   "false_on_gold": 0,
+   "duplicate": 25,
+   "no_gold": 0,
+   "adjudication": {
+    "adjudicated-true": 0,
+    "adjudicated-false": 0,
+    "unclear": 0,
+    "unadjudicated": 0
+   },
+   "strict_precision": 0.7059,
+   "gold_row_precision": 1.0,
+   "protocol_precision": 1.0,
+   "strict_recall": 0.7143,
+   "deviation_gold": 84,
+   "deviation_caught": 60,
+   "citations_fabricated": null,
+   "go": false
+  },
+  "slices": {
+   "addendum": {
+    "gold": 9,
+    "caught": 7,
+    "surfaced": 8,
+    "recall": 0.778
+   },
+   "cross_reference": {
+    "gold": 10,
+    "caught": 9,
+    "surfaced": 10,
+    "recall": 0.9
+   },
+   "general_note": {
+    "gold": 10,
+    "caught": 0,
+    "surfaced": 0,
+    "recall": 0.0
+   },
+   "min_max": {
+    "gold": 9,
+    "caught": 2,
+    "surfaced": 7,
+    "recall": 0.222
+   },
+   "plain": {
+    "gold": 10,
+    "caught": 10,
+    "surfaced": 10,
+    "recall": 1.0
+   },
+   "spec_footnote": {
+    "gold": 9,
+    "caught": 9,
+    "surfaced": 9,
+    "recall": 1.0
+   },
+   "table_vs_text": {
+    "gold": 9,
+    "caught": 9,
+    "surfaced": 9,
+    "recall": 1.0
+   },
+   "unit": {
+    "gold": 9,
+    "caught": 7,
+    "surfaced": 7,
+    "recall": 0.778
+   },
+   "unselected_option": {
+    "gold": 9,
+    "caught": 7,
+    "surfaced": 8,
+    "recall": 0.778
+   }
+  },
+  "counts": {
+   "rows": 480,
+   "gold_complies|pred_complies": 332,
+   "confident": 397,
+   "gold_complies|pred_NONE": 43,
+   "gold_deviates|pred_NONE": 11,
+   "gold_deviates|pred_deviates": 60,
+   "surfaced": 68,
+   "strict": 60,
+   "pred_total": 525,
+   "gold_complies|pred_unsure": 21,
+   "unsure": 29,
+   "gold_deviates|pred_unsure": 8,
+   "gold_deviates|pred_complies": 5,
+   "wrong_confident": 5,
+   "false_clear": 5
+  },
+  "wrong_confident": [
+   [
+    "W-r12-04-01",
+    "deviates",
+    "complies"
+   ],
+   [
+    "W-r12-05-12",
+    "deviates",
+    "complies"
+   ],
+   [
+    "W-r12-13-10",
+    "deviates",
+    "complies"
+   ],
+   [
+    "W-r12-15-16",
+    "deviates",
+    "complies"
+   ],
+   [
+    "W-r12-18-04",
+    "deviates",
+    "complies"
+   ]
+  ],
+  "usd": 3.487,
+  "citation": {
+   "checked": 1047,
+   "valid": 1047,
+   "rate": 1.0
+  }
+ }
+}

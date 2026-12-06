@@ -1,0 +1,96 @@
+{
+ "what": "W31A h12 scanned-submittal live run: release defaults vs main baseline, same 10 pairs, one run each",
+ "date": "2026-12-05",
+ "commit": "c269d2c",
+ "baseline_commit": "051b6f5",
+ "release": {
+  "strict_recall": [
+   12,
+   70
+  ],
+  "surfaced": [
+   49,
+   70
+  ],
+  "flags": 15,
+  "true_on_gold": 12,
+  "false_on_gold": 0,
+  "duplicate": 3,
+  "strict_precision": 0.8,
+  "gold_row_precision": 1.0,
+  "false_clears": 1,
+  "wrong_confident": 1,
+  "unsure": [
+   109,
+   200
+  ],
+  "citations": [
+   235,
+   235
+  ],
+  "usd": 0.834,
+  "calls": 50,
+  "slices": {
+   "SCANNED": "1/38/56",
+   "addendum": "2/6/8",
+   "cross_reference": "2/6/8",
+   "general_note": "0/0/8",
+   "min_max": "1/5/7",
+   "plain": "1/6/8",
+   "spec_footnote": "2/7/8",
+   "table_vs_text": "3/8/8",
+   "unit": "1/6/8",
+   "unselected_option": "0/5/7"
+  }
+ },
+ "baseline": {
+  "strict_recall": [
+   11,
+   70
+  ],
+  "surfaced": [
+   49,
+   70
+  ],
+  "flags": 16,
+  "true_on_gold": 11,
+  "false_on_gold": 0,
+  "duplicate": 5,
+  "strict_precision": 0.6875,
+  "gold_row_precision": 1.0,
+  "false_clears": 1,
+  "wrong_confident": 1,
+  "unsure": [
+   106,
+   200
+  ],
+  "citations": [
+   244,
+   244
+  ],
+  "usd": 0.899,
+  "slices": {
+   "SCANNED": "2/38/56",
+   "addendum": "1/6/8",
+   "cross_reference": "2/6/8",
+   "general_note": "0/0/8",
+   "min_max": "0/5/7",
+   "plain": "1/6/8",
+   "spec_footnote": "2/7/8",
+   "table_vs_text": "3/8/8",
+   "unit": "1/6/8",
+   "unselected_option": "1/5/7"
+  }
+ },
+ "slice_format": "caught/surfaced/gold",
+ "release_caveats": [
+  "synthetic data; error bar about +/-10 points",
+  "scanned pages are not solved: strict recall 17.1% (12/70), unsure on 109 of 200 rows",
+  "no real change from the main baseline (11/70); the release defaults do not help scans",
+  "one false clear, same as the baseline"
+ ],
+ "logs": [
+  "w31a/h12scan.log",
+  "w31a/run-h12scan"
+ ]
+}

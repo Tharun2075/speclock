@@ -1,0 +1,66 @@
+## S0 hook
+The spec says the weather module may weigh at most 2748 pounds. The submittal says 3092.
+SpecLock caught it, with the page and the exact quote from both documents.
+
+## S1 problem
+A procurement engineer gets a spec section, a vendor submittal, and several bids.
+Today they read every line by hand and compare.
+Miss one line, like this weight, and the wrong equipment gets bought.
+
+## S2 tools
+SpecLock is an MCP server with three tools.
+Extract requirements. Check a submittal. Level bids.
+Every answer carries a page, an exact quote, a confidence, and a hand-off when it is not sure.
+
+## S3 client
+Here a stock MCP client, the official Python SDK, connects over standard input and output.
+It never imports SpecLock. It only speaks MCP. Everything you see next is a real run on our synthetic example files.
+
+## S4 extract
+First, extract requirements on the spec.
+It returns twenty-five requirements, each tied to a page and a quote.
+
+## S5 check
+Now check the submittal against them. Twenty-two findings.
+Five deviations. Besides the weight, the rain sensor is rated for 134 psi, and the spec asks for at least 160.
+The housing colour is RAL 7035, and the spec selects RAL 9003.
+Fourteen comply, five deviate, three are unsure.
+
+## S6 unsure
+Here is one it was unsure about. The spec allows no more than 78 amps. The submittal prints minus 3 amps, which makes no sense.
+SpecLock does not guess.
+Three items like this are handed to the engineer of record.
+
+## S7 bids
+Last, level bids. Three fictional bids go in.
+One bid prints a total of 71,000 for four battery cabinets at 19,250 each. The true product is 77,000.
+That moves its total from 240,800 to 246,800.
+Another bid leaves start-up and commissioning to others.
+Twelve issues in all, each with its quote.
+
+## S8 approval
+It recommends a bidder. It never awards one.
+The state is recommendation for human approval, and approval is required from the buyer's authorised signatory.
+The code has no awarded state at all.
+
+## S9 proof
+Now the evidence, from our claims file, on 480 synthetic gold rows, text PDFs, one scored run.
+Strict recall is 86.9 percent, seventy-three of eighty-four deviations. Strict means unsure counts as a miss.
+Every one of 1003 citations has its quote on the page, and there were no false clears. The earlier build had five.
+Strict precision is 89.0 percent. That clears our 85 percent target, on text.
+It works because the spec says whether the table or the paragraph governs, and we fold the duplicate flag into that. On the second text set, recall is 91.7 percent and precision 91.7. On a fresh holdout, run once and not tuned on, recall is 84.5 percent and precision 91.0.
+
+## S10 limits
+Here is where it is weak.
+Scans were our weakest spot, at 18.6 percent. With page vision on, strict recall is 78.6 percent, at 90.2 percent precision. The older 75.3 came from a mis-indexed scorer.
+Half the scan rows are still unsure.
+We read twelve vision quotes on the page image. All twelve were right.
+On five real public pairs, text only, no gold key, so no recall: 745 of 747 citations check out, 29 percent unsure. Scans are not covered, and review time is still assumed.
+General notes: five of ten caught.
+Offline Assist is experimental, and human review is required.
+The data is synthetic, with an error bar of about ten points. The false-clear guard saw zero in 342 clears.
+
+## S11 close
+SpecLock. Every requirement locked to a page and a quote.
+It is open source, under the MIT licence.
+Link in the description.

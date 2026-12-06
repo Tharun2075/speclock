@@ -1,0 +1,1747 @@
+{
+ "set": "heldout7",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.8985,
+  "extraction_precision": 1.0,
+  "compliance_accuracy": 0.3654,
+  "deviation_recall": 0.4714,
+  "deviation_caught": 33,
+  "deviation_surfaced": 42,
+  "surfaced_deviation_recall": 0.6,
+  "deviation_precision": 0.6346,
+  "deviation_flagged": 52,
+  "deviation_flagged_true": 33,
+  "deviation_flagged_on_gold_rows": 52,
+  "deviation_gold": 70,
+  "compliance_rows": 320,
+  "accuracy_by_status": {
+   "complies": {
+    "gold": 144,
+    "right": 90,
+    "accuracy": 0.625
+   },
+   "deviates": {
+    "gold": 70,
+    "right": 33,
+    "accuracy": 0.4714
+   },
+   "not_applicable": {
+    "gold": 93,
+    "right": 0,
+    "accuracy": 0.0
+   },
+   "missing": {
+    "gold": 13,
+    "right": 5,
+    "accuracy": 0.3846
+   }
+  },
+  "wrong_but_confident": 27,
+  "unsure": 32,
+  "not_returned": 116,
+  "bid_trap_recall": null,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 589,
+   "sources_valid": 589,
+   "rate": 1.0
+  }
+ },
+ "cost": {
+  "tokens": 457778,
+  "usd": 1.8114199999999998,
+  "seconds": 344.7
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 38,
+    "pred": 29,
+    "pred_on_labelled_pages": 29,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 13,
+    "pred": 6,
+    "pred_on_labelled_pages": 6,
+    "recall": 0.6154,
+    "precision": 1.0
+   },
+   {
+    "gold": 29,
+    "pred": 18,
+    "pred_on_labelled_pages": 18,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 29,
+    "pred": 22,
+    "pred_on_labelled_pages": 22,
+    "recall": 0.8966,
+    "precision": 1.0
+   },
+   {
+    "gold": 51,
+    "pred": 41,
+    "pred_on_labelled_pages": 41,
+    "recall": 0.9804,
+    "precision": 1.0
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 38,
+    "accuracy": 0.3684,
+    "right": 14,
+    "wrong": 7,
+    "wrong_but_confident": 5,
+    "unsure": 8,
+    "not_returned": 9,
+    "deviation_gold": 8,
+    "deviation_caught": 2,
+    "deviation_recall": 0.25,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.5,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 6,
+    "deviation_precision": 0.3333,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 18,
+      "right": 12
+     },
+     "deviates": {
+      "gold": 8,
+      "right": 2
+     },
+     "not_applicable": {
+      "gold": 11,
+      "right": 0
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide a typeset printed or typewritten instruction card"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 13 18-2.1.6-r1",
+      "reason": "frame: requires stainless steel or aluminum, submittal states painted carbon steel frame (Frame is carbon steel, not stainless or aluminum.)",
+      "gold_text": "mounted behind a Lexan plastic or glass cover",
+      "gold_quote": "mounted behind a Lexan plastic cover",
+      "pred_quote": "Provide a typeset printed or typewritten instruction card mounted behind a Lexan plastic o"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "in a stainless steel or aluminum frame."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "21 13 18-2.1.6-r2",
+      "reason": "the submittal does not address this requirement (Installation is by others; no RCU interior installation stated.)",
+      "gold_text": "Install the instructions on the interior of the RCU.",
+      "gold_quote": "",
+      "pred_quote": "Install the instructions on the interior of the RCU."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "21 13 18-2.1.6-r3",
+      "reason": "the submittal does not address this requirement (Location not stated; installation by others.)",
+      "gold_text": "Install the frame in a conspicuous location observable from the RCU.",
+      "gold_quote": "",
+      "pred_quote": "Install the frame in a conspicuous location observable from the RCU."
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "as well as the functional operation of the system under all conditions, normal, alarm, sup"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "21 13 18-2.1.6-r5",
+      "reason": "model could not decide with enough confidence",
+      "gold_text": "The instructions and their mounting location must be approved by the Contracting Officer b",
+      "gold_quote": "",
+      "pred_quote": "The instructions and their mounting location must be approved by the Contracting Officer b"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 13 18-2.2.1-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Minimum pipe size is [100 mm4 inches][150 mm6 inches].",
+      "gold_quote": "Underground pipe is offered in nominal sizes 80 mm through 300 mm",
+      "pred_quote": "Minimum pipe size is [100 mm4 inches][150"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 13 18-2.2.2-r1",
+      "reason": "lining: requires cement mortar per AWWA C104/A21.4, submittal states Cement mortar, AWWA C104/A21.4 (see Note 2), Cement mortar lining is supplied on fittings 3",
+      "gold_text": "Fittings must be ductile-iron conforming to AWWA C110/A21.10",
+      "gold_quote": "Fittings are ductile iron conforming to AWWA C110/A21.10",
+      "pred_quote": "Fittings must be ductile-iron conforming to AWWA C110/A21.10 with cement mortar lining con"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "with cement mortar lining conforming to AWWA C104/A21.4."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 13 18-2.2.2-r3",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Gaskets for ductile-iron pipe joints must conform to AWWA C111/A21.11.",
+      "gold_quote": "SBR, ASTM F477 only",
+      "pred_quote": "Gaskets for ductile-iron pipe joints must conform to AWWA C111/A21.11."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "21 13 18-2.2.3-r1",
+      "reason": "standard VantaFlow UG-24 pipe is furnished in accordance with NFPA 24. meets NFPA 24 (The pipe is furnished per NFPA 24, but the submittal states installation i",
+      "gold_text": "Installation must comply with NFPA 24.",
+      "gold_quote": "",
+      "pred_quote": "Installation must comply with NFPA 24."
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "21 13 18-2.2.4-r1",
+      "reason": "evidence depends on a document that was not supplied: Valve\nboxes are not included in this submittal.",
+      "gold_text": "Except where indicator posts are provided, for each buried valve, provide a cast-iron, duc",
+      "gold_quote": "",
+      "pred_quote": "for each buried valve, provide a cast-iron, ductile-iron, or plastic valve box of a suitab"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "21 13 18-2.2.4-r2",
+      "reason": "evidence depends on a document that was not supplied: Valve\nboxes are not included in this submittal.",
+      "gold_text": "Plastic boxes must be constructed of acrylonitrile-butadiene-styrene (ABS) or inorganic fi",
+      "gold_quote": "",
+      "pred_quote": "Plastic boxes must be constructed of acrylonitrile-butadiene-styrene (ABS) or inorganic fi"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "21 13 18-2.2.4-r3",
+      "reason": "evidence depends on a document that was not supplied: Valve\nboxes are not included in this submittal.",
+      "gold_text": "Provide cast-iron, ductile-iron, or plastic cover for valve box",
+      "gold_quote": "",
+      "pred_quote": "Provide cast-iron, ductile-iron, or plastic cover for valve box with the word \"WATER\" cast"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "with the word \"WATER\" cast on the cover."
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "21 13 18-2.2.4-r4",
+      "reason": "evidence depends on a document that was not supplied: Valve\nboxes are not included in this submittal.",
+      "gold_text": "The minimum box shaft diameter must be 133 mm5.25 inches.",
+      "gold_quote": "",
+      "pred_quote": "The minimum box shaft diameter must be 133 mm5.25 inches."
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Coat cast-iron and ductile-iron boxes with bituminous paint"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "21 13 18-2.2.4-r5",
+      "reason": "evidence depends on a document that was not supplied: Valve\nboxes are not included in this submittal.",
+      "gold_text": "applied to a minimum dry-film thickness of 0.254 mm10 mils.",
+      "gold_quote": "",
+      "pred_quote": "Coat cast-iron and ductile-iron boxes with bituminous paint applied to a minimum dry-film "
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Provide tape, 80 mm3 inches minimum width,"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "color coded for the utility involved"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 13 18-2.2.5-r3",
+      "reason": "tape width: requires 80 mm minimum, submittal states 50 mm (2 in), furnished at the specified minimum width (The data table gives a 50 mm width, which is below ",
+      "gold_text": "with warning and identification imprinted in bold block letters continuously and repeatedl",
+      "gold_quote": "imprinted in bold block letters continuously and repeatedly over the entire tape length",
+      "pred_quote": "Provide tape, 80 mm3 inches minimum width, color coded for the utility involved with warni"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Except as modified herein, steel pipe must be black as permitted by NFPA 13"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 13 18-2.3.1.1-r1",
+      "reason": "pipe finish: requires black steel pipe, submittal states AG-40 aboveground steel pipe is hot-dip galvanized (The standard is acceptable, but the pipe is hot-dip",
+      "gold_text": "conform to the applicable provisions of ASTM A53/A53M, ASTM A135/A135M or ASTM A153/A153M.",
+      "gold_quote": "conforms to ASTM A53/A53M",
+      "pred_quote": "steel pipe must be black as permitted by NFPA 13 and conform to the applicable provisions "
+     }
+    ]
+   },
+   {
+    "gold": 38,
+    "accuracy": 0.3947,
+    "right": 15,
+    "wrong": 7,
+    "wrong_but_confident": 3,
+    "unsure": 7,
+    "not_returned": 9,
+    "deviation_gold": 8,
+    "deviation_caught": 1,
+    "deviation_recall": 0.125,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.625,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.3333,
+    "accuracy_by_status": {
+     "not_applicable": {
+      "gold": 6,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 8,
+      "right": 1
+     },
+     "complies": {
+      "gold": 22,
+      "right": 13
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "21 13 18-2.1.4-r1",
+      "reason": "evidence depends on a document that was not supplied: Keys, locks and\nkey mastering are not included in this submittal; the RCU supplier furnishes them.",
+      "gold_text": "Master all keys and locks to a single key as required by the [Installation Fire Department",
+      "gold_quote": "",
+      "pred_quote": "Master all keys and locks to a single key as required by the"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "21 13 18-2.1.4-r2",
+      "reason": "evidence depends on a document that was not supplied: Keys, locks and\nkey mastering are not included in this submittal; the RCU supplier furnishes them.",
+      "gold_text": "Keys must be CAT [60][_____].",
+      "gold_quote": "",
+      "pred_quote": "Keys must be CAT [60][_____]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 13 18-2.1.5-r1",
+      "reason": "conflicting pressure rating values in the submittal: 11 bar, 11 bar working; required not less than 1207 or 1724 kPa (175 or 250 psi)",
+      "gold_text": "Valves, fittings, couplings, alarm switches, and similar devices must be rated for the max",
+      "gold_quote": "rated working pressure of 11 bar",
+      "pred_quote": "Valves, fittings, couplings, alarm switches, and similar devices must be rated for the max"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide a typeset printed or typewritten instruction card"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 13 18-2.1.6-r1",
+      "reason": "frame material: requires stainless steel or aluminum, submittal states powder-coated carbon steel frame (The frame is carbon steel, not stainless steel or alumi",
+      "gold_text": "mounted behind a Lexan plastic or glass cover",
+      "gold_quote": "behind a clear Lexan plastic cover",
+      "pred_quote": "Provide a typeset printed or typewritten instruction card mounted behind a Lexan plastic o"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "in a stainless steel or aluminum frame."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "21 13 18-2.1.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal does not state where the card is installed; installation is left to the contractor.)",
+      "gold_text": "Install the instructions on the interior of the RCU.",
+      "gold_quote": "",
+      "pred_quote": "Install the instructions on the interior of the RCU."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "21 13 18-2.1.6-r3",
+      "reason": "the submittal does not address this requirement (No mounting location is given.)",
+      "gold_text": "Install the frame in a conspicuous location observable from the RCU.",
+      "gold_quote": "",
+      "pred_quote": "Install the frame in a conspicuous location observable from the RCU."
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "as well as the functional operation of the system under all conditions, normal, alarm, sup"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "21 13 18-2.1.6-r5",
+      "reason": "the submittal does not address this requirement (Contracting Officer approval is not mentioned; field approval is left to the installing contractor.)",
+      "gold_text": "The instructions and their mounting location must be approved by the Contracting Officer b",
+      "gold_quote": "",
+      "pred_quote": "The instructions and their mounting location must be approved by the Contracting Officer b"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "21 13 18-2.2.1-r2",
+      "reason": "minimum pipe size: submittal states 6 in (152 mm) nominal, a qualified value, while the spec requires 100 mm (4 in) or 150 mm (6 in)",
+      "gold_text": "Minimum pipe size is [100 mm4 inches][150 mm6 inches].",
+      "gold_quote": "6 in (152 mm) nominal, NFPA 24",
+      "pred_quote": "Minimum pipe size is [100 mm4 inches][150"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Fittings must be ductile-iron conforming to AWWA C110/A21.10"
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "21 13 18-2.2.3-r1",
+      "reason": "standard Underground pipe supplied for the lead-in complies with NFPA 24 meets NFPA 24 (Submittal states NFPA 24 compliance; installation is by the contractor, ",
+      "gold_text": "Installation must comply with NFPA 24.",
+      "gold_quote": "",
+      "pred_quote": "Installation must comply with NFPA 24."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 13 18-2.2.3-r4",
+      "reason": "evidence depends on a document that was not supplied: IP-7 indicator posts ship with factory primer only; the two red enamel finish coats are by others in the f",
+      "gold_text": "Provide each indicator post with one coat of primer and two coats of red enamel paint.",
+      "gold_quote": "IP-7 indicator posts ship with factory primer only; the two red enamel finish coats are by",
+      "pred_quote": "Provide each indicator post with one coat of primer and two coats of red enamel paint."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide cast-iron, ductile-iron, or plastic cover for valve box"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 13 18-2.2.4-r4",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "The minimum box shaft diameter must be 133 mm5.25 inches.",
+      "gold_quote": "133 mm (5.25 in) maximum",
+      "pred_quote": "The minimum box shaft diameter must be 133 mm5.25 inches."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Coat cast-iron and ductile-iron boxes with bituminous paint"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 13 18-2.2.4-r5",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "applied to a minimum dry-film thickness of 0.254 mm10 mils.",
+      "gold_quote": "applied to a maximum dry-film thickness of 0.254 mm (10 mils)",
+      "pred_quote": "Coat cast-iron and ductile-iron boxes with bituminous paint applied to a minimum dry-film "
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "21 13 18-2.2.5-r2",
+      "reason": "electronic detectability detectable magnetic plastic tape meets detectable by electronic detection instrument (Tape is stated detectable. Note 3 limits detectio",
+      "gold_text": "Tape must be detectable by an electronic detection instrument.",
+      "gold_quote": "TW-3M magnetic tape is detectable by electronic detection instruments only where buried 30",
+      "pred_quote": "Tape must be detectable by an electronic detection instrument."
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Provide tape, 80 mm3 inches minimum width,"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "color coded for the utility involved"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 13 18-2.2.5-r3",
+      "reason": "tape width: requires 80 mm minimum, submittal states Tape width 7.0 cm (70 mm width is below the 80 mm minimum.)",
+      "gold_text": "with warning and identification imprinted in bold block letters continuously and repeatedl",
+      "gold_quote": "imprinted in bold block letters continuously and repeatedly over the entire tape length",
+      "pred_quote": "Provide tape, 80 mm3 inches minimum width, color coded for the utility involved with warni"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Except as modified herein, steel pipe must be black as permitted by NFPA 13"
+     }
+    ]
+   },
+   {
+    "gold": 29,
+    "accuracy": 0.3448,
+    "right": 10,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 16,
+    "deviation_gold": 6,
+    "deviation_caught": 4,
+    "deviation_recall": 0.6667,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.6667,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "not_applicable": {
+      "gold": 15,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 6,
+      "right": 4
+     },
+     "complies": {
+      "gold": 7,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "For explosives facilities, the rolling sphere must be superimposed in elevation drawings, "
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "For explosives facilities, record drawings with materials description (wire size, air term"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Testing of Surge Protective Devices must comply with UL 1449"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "annual inspection of Surge Protective Devices should be included on Figures A7.6 and A7.7"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Provide an approved third-party inspector who meets training certification requirements fo"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Inspection and certification of the LPS must be completed and certified in writing, before"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Compliance requirements are in UFC 3-575-01[ and DAFMAN 32-1065, paragraphs 4.2 and 4.3]."
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Signed Certificate of Qualifications must be placed in the LPS records."
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "the Contracting Officer may not accept the LPS system without a recommendation from a qual"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Lightning protection system installer must submit installer qualifications including evide"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Confirm all details of work"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "verify all dimensions in the field"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "advise the Contracting Officer of any discrepancy before starting any work, if known at th"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Obtain prior approval of the BCE or BCE-designated representative with LPS training certif"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 41 00-2.1-r5",
+      "reason": "model judgement without field breakdown (Bonding to metallic conduit is not addressed. Clamp connectors are listed only generally.)",
+      "gold_text": "conduit or tubing is provided, electrically bond conductor to conduit or tubing at the upp",
+      "gold_quote": "",
+      "pred_quote": "electrically bond conductor to conduit or\ntubing at the upper and lower ends by clamp type"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 41 00-2.1.1-r2",
+      "reason": "explosives Class II: submittal states Class II materials for explosives facilities are in accordance with NFPA 780, Chapter 8., a qualified value, while the spe",
+      "gold_text": "For explosives, Class II materials are in accordance with NFPA 780, Chapter 8.",
+      "gold_quote": "Class II materials for explosives facilities are in accordance with NFPA 780, Chapter 8",
+      "pred_quote": "For explosives, Class II materials are in\naccordance with NFPA 780, Chapter 8."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Tubular air terminals are not permitted."
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 41 00-2.2.1-r2",
+      "reason": "model could not decide with enough confidence",
+      "gold_text": "Support air terminals more than 600 mm 24 inches in length by suitable brace, supported at",
+      "gold_quote": "",
+      "pred_quote": "Support air terminals more than 600 mm 24 inches in length by suitable\nbrace, supported at"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "2440 mm 8 feet in length."
+     }
+    ]
+   },
+   {
+    "gold": 29,
+    "accuracy": 0.3793,
+    "right": 11,
+    "wrong": 2,
+    "wrong_but_confident": 1,
+    "unsure": 0,
+    "not_returned": 16,
+    "deviation_gold": 6,
+    "deviation_caught": 4,
+    "deviation_recall": 0.6667,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.6667,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "not_applicable": {
+      "gold": 15,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 6,
+      "right": 4
+     },
+     "complies": {
+      "gold": 7,
+      "right": 6
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "For explosives facilities, the rolling sphere must be superimposed in elevation drawings, "
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "For explosives facilities, record drawings with materials description (wire size, air term"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Testing of Surge Protective Devices must comply with UL 1449"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "annual inspection of Surge Protective Devices should be included on Figures A7.6 and A7.7"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Provide an approved third-party inspector who meets training certification requirements fo"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Inspection and certification of the LPS must be completed and certified in writing, before"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Compliance requirements are in UFC 3-575-01[ and DAFMAN 32-1065, paragraphs 4.2 and 4.3]."
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Signed Certificate of Qualifications must be placed in the LPS records."
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "the Contracting Officer may not accept the LPS system without a recommendation from a qual"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Lightning protection system installer must submit installer qualifications including evide"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Confirm all details of work"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "verify all dimensions in the field"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "advise the Contracting Officer of any discrepancy before starting any work, if known at th"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Obtain prior approval of the BCE or BCE-designated representative with LPS training certif"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 41 00-2.1-r5",
+      "reason": "the submittal does not address this requirement (Not addressed; installation is by others.)",
+      "gold_text": "conduit or tubing is provided, electrically bond conductor to conduit or tubing at the upp",
+      "gold_quote": "",
+      "pred_quote": "electrically bond conductor to conduit or\ntubing at the upper and lower ends by clamp type"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide solid air terminals."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 41 00-2.2.1-r2",
+      "reason": "the submittal does not address this requirement (The 600 mm terminal is not over the threshold and bracing is not stated; installation is by others.)",
+      "gold_text": "Support air terminals more than 600 mm 24 inches in length by suitable brace, supported at",
+      "gold_quote": "",
+      "pred_quote": "Support air terminals more than 600 mm 24 inches in length by suitable\nbrace, supported at"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "2440 mm 8 feet in length."
+     }
+    ]
+   },
+   {
+    "gold": 29,
+    "accuracy": 0.2069,
+    "right": 6,
+    "wrong": 3,
+    "wrong_but_confident": 3,
+    "unsure": 6,
+    "not_returned": 14,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.7143,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 0.6,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 6,
+      "right": 3
+     },
+     "not_applicable": {
+      "gold": 15,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Include sufficient metering components to measure the electrical parameters identified and"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Verify that the metering system installed on any building site is compatible with the faci"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Contractor must connect the metering system to the facility-wide energy and utility monito"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 27 13-2.1.1-r1",
+      "reason": "evidence depends on a document that was not supplied: Metering System Schedule",
+      "gold_text": "Install metering system components according to the Metering System Schedule shown[ in thi",
+      "gold_quote": "",
+      "pred_quote": "a. Install metering system components according to the Metering System Schedule shown[ in "
+     },
+     {
+      "want": "not_applicable",
+      "got": "deviates",
+      "id": "26 27 13-2.1.1-r3",
+      "reason": "mounting design: requires panel-mounted, semi-flush, back-connected, dustproof, draw-out switchboard type, submittal states Excluded from this submittal: panel-",
+      "gold_text": "Power meter must be panel-mounted design.",
+      "gold_quote": "",
+      "pred_quote": "c. Power meter must be panel-mounted design. Furnish meters that are semi-flush, back-conn"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Furnish meters that are semi-flush"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "back-connected"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "dustproof, draw-out switchboard type"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "draw-out switchboard type"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Provide cases with window removable covers"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 27 13-2.1.1-r4",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 27 13-2.1.1-r6; check whether it also affects this requirement",
+      "gold_text": "capable of being sealed against tampering",
+      "gold_quote": "",
+      "pred_quote": "Provide cases with window removable covers capable of being sealed against tampering."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 27 13-2.1.1-r5",
+      "reason": "the submittal does not address this requirement (Draw-out meters are excluded, and withdrawability is not stated.)",
+      "gold_text": "Meters must be of a type that can be withdrawn through approved sliding contacts from fron",
+      "gold_quote": "",
+      "pred_quote": "Meters must be of a type that can be withdrawn through approved sliding contacts from fron"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Incorporate necessary test devices within each meter"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 27 13-2.1.1-r6",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "provide means for testing either from an external source of electric power or from associa",
+      "gold_quote": "",
+      "pred_quote": "Incorporate necessary test devices within each meter and provide means for testing either "
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "If existing meter base is usable, the meter base determines meter form factor."
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 27 13-2.1.1-r8",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Use Class 200 meters for direct current reading without current transformers.",
+      "gold_quote": "",
+      "pred_quote": "e. Use Class 200 meters for direct current reading without current transformers.]"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "transformer rated design"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "enclosure for surface mounting"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 27 13-2.1.1-r12",
+      "reason": "conflicting surge withstand standard values in the submittal: IEEE C37.90.1 (see Note 2), fast transient test of IEEE C37.90.1 has not been performed; required ",
+      "gold_text": "Surge withstand must conform to IEEE C37.90.1.",
+      "gold_quote": "Note 2: Surge withstand tested with the oscillatory waveform only; the fast transient test",
+      "pred_quote": "i. Surge withstand must conform to IEEE C37.90.1."
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "26 27 13-2.1.1-r14",
+      "reason": "certification by qualified third-party test laboratory: requires third party test laboratory, submittal states Accuracy verification is performed by the Varnhol",
+      "gold_text": "Provide meter in compliance with IEC 62053-22 (Part 21: Static Meter for Active Energy, cl",
+      "gold_quote": "Metrology complies with IEC 62053-22 accuracy class 0.5S",
+      "pred_quote": "k. Provide meter in compliance with IEC 62053-22 (Part 21: Static Meter for Active Energy,"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "certified by a qualified third party test laboratory"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 27 13-2.1.2-r1",
+      "reason": "conflicting service voltage/phase connection values in the submittal: 57 to 300 V line-to-line maximum, Services monitored are 480Y/277 V, 3-phase, 4-wire; requ",
+      "gold_text": "Furnish meter that is capable of connection to the service voltage phases and magnitude be",
+      "gold_quote": "57 to 300 V line-to-line maximum",
+      "pred_quote": "a. Furnish meter that is capable of connection to the service voltage phases and magnitude"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "If the meter is not rated for the service voltage, provide suitable potential transformers"
+     }
+    ]
+   },
+   {
+    "gold": 29,
+    "accuracy": 0.2069,
+    "right": 6,
+    "wrong": 5,
+    "wrong_but_confident": 5,
+    "unsure": 4,
+    "not_returned": 14,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.5714,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.75,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 6,
+      "right": 3
+     },
+     "not_applicable": {
+      "gold": 15,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Include sufficient metering components to measure the electrical parameters identified and"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Verify that the metering system installed on any building site is compatible with the faci"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Contractor must connect the metering system to the facility-wide energy and utility monito"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 27 13-2.1.1-r1",
+      "reason": "evidence depends on a document that was not supplied: Installation, site connection and network commissioning are by others.",
+      "gold_text": "Install metering system components according to the Metering System Schedule shown[ in thi",
+      "gold_quote": "",
+      "pred_quote": "a. Install metering system components according to the Metering System Schedule shown[ in "
+     },
+     {
+      "want": "not_applicable",
+      "got": "deviates",
+      "id": "26 27 13-2.1.1-r3",
+      "reason": "panel-mounted semi-flush draw-out switchboard type: requires panel-mounted, semi-flush, back-connected, dustproof, draw-out, submittal states Panel-mounted, dra",
+      "gold_text": "Power meter must be panel-mounted design.",
+      "gold_quote": "",
+      "pred_quote": "c. Power meter must be panel-mounted design. Furnish meters that are semi-flush, back-conn"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Furnish meters that are semi-flush"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "back-connected"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "dustproof, draw-out switchboard type"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "draw-out switchboard type"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Provide cases with window removable covers"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 27 13-2.1.1-r4",
+      "reason": "the submittal does not address this requirement (No mention of cases, covers or sealing.)",
+      "gold_text": "capable of being sealed against tampering",
+      "gold_quote": "",
+      "pred_quote": "Provide cases with window removable covers capable of being sealed against tampering."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 27 13-2.1.1-r5",
+      "reason": "the submittal does not address this requirement (Not mentioned; draw-out meters not offered.)",
+      "gold_text": "Meters must be of a type that can be withdrawn through approved sliding contacts from fron",
+      "gold_quote": "",
+      "pred_quote": "Meters must be of a type that can be withdrawn through approved sliding contacts from fron"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Incorporate necessary test devices within each meter"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 27 13-2.1.1-r6",
+      "reason": "the submittal does not address this requirement (No test devices mentioned.)",
+      "gold_text": "provide means for testing either from an external source of electric power or from associa",
+      "gold_quote": "",
+      "pred_quote": "Incorporate necessary test devices within each meter and provide means for testing either "
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "If existing meter base is usable, the meter base determines meter form factor."
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 27 13-2.1.1-r8",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Use Class 200 meters for direct current reading without current transformers.",
+      "gold_quote": "",
+      "pred_quote": "e. Use Class 200 meters for direct current reading without current transformers.]"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "transformer rated design"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "enclosure for surface mounting"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 27 13-2.1.1-r12",
+      "reason": "surge withstand standard IEEE C37.90.1 oscillatory, tested to 1.5 kV peak maximum meets IEEE C37.90.1 (Standard named.)",
+      "gold_text": "Surge withstand must conform to IEEE C37.90.1.",
+      "gold_quote": "IEEE C37.90.1 oscillatory, tested to 1.5 kV peak maximum",
+      "pred_quote": "i. Surge withstand must conform to IEEE C37.90.1."
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Provide meter in compliance with IEC 62053-22 (Part 21: Static Meter for Active Energy, cl"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 27 13-2.1.1-r14",
+      "reason": "evidence depends on a document that was not supplied: Third-party test laboratory certificate showing IEC 62053-22 compliance",
+      "gold_text": "certified by a qualified third party test laboratory",
+      "gold_quote": "certified by an independent ISO/IEC 17025 accredited third-party test laboratory",
+      "pred_quote": "k. Provide meter in compliance with IEC 62053-22 (Part 21: Static Meter for Active Energy,"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 27 13-2.1.2-r1",
+      "reason": "conflicting service voltage / phases values in the submittal: The monitored services are 480Y/277 V, 3-phase, 4-wire., Voltage input 0.24 kV L-N maximum, 3-phas",
+      "gold_text": "Furnish meter that is capable of connection to the service voltage phases and magnitude be",
+      "gold_quote": "0.24 kV L-N maximum",
+      "pred_quote": "a. Furnish meter that is capable of connection to the service voltage phases and magnitude"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "If the meter is not rated for the service voltage, provide suitable potential transformers"
+     }
+    ]
+   },
+   {
+    "gold": 13,
+    "accuracy": 0.3077,
+    "right": 4,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 7,
+    "deviation_gold": 5,
+    "deviation_caught": 3,
+    "deviation_recall": 0.6,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.6,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.75,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 12 21-2.2-r2",
+      "reason": "evidence depends on a document that was not supplied: Attached component data pages (manufacturer's information for each component, device, fluid, accessory)",
+      "gold_text": "Submit manufacturer's information for each component, device, insulating fluid, and access",
+      "gold_quote": "Manufacturer's information for each component, device, insulating fluid and accessory furn",
+      "pred_quote": "Submit manufacturer's information for each component, device, insulating fluid, and access"
+     },
+     {
+      "want": "not_applicable",
+      "got": "deviates",
+      "id": "26 12 21-2.2.1-r1",
+      "reason": "single compartment Type 1 combination, clam shell, lockable cover, single-point latch: requires Provided, submittal states Single-compartment (Type 1 combinatio",
+      "gold_text": "Single compartment: Provide Type 1 combination high- and low-voltage",
+      "gold_quote": "",
+      "pred_quote": "[ a. Single compartment: Provide Type 1 combination high- and low-voltage"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Two compartment: Provide high- and low-voltage compartments"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "three-point latching"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "High-voltage portion contains: the incoming line"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "insulated high-voltage [load-break ][dead-break ]connectors"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "connectors, bushing well inserts"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "feed-through inserts"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "[two][four] high-voltage bushing wells configured for loop feed"
+     }
+    ]
+   },
+   {
+    "gold": 13,
+    "accuracy": 0.3077,
+    "right": 4,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 7,
+    "deviation_gold": 5,
+    "deviation_caught": 3,
+    "deviation_recall": 0.6,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.6,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.75,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 4,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 3,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 12 21-2.2-r2",
+      "reason": "evidence depends on a document that was not supplied: Individual component cut sheets (referenced as following the data table but not included)",
+      "gold_text": "Submit manufacturer's information for each component, device, insulating fluid, and access",
+      "gold_quote": "This submittal includes manufacturer's information for each component, device, insulating ",
+      "pred_quote": "Submit manufacturer's information for each component, device, insulating fluid, and access"
+     },
+     {
+      "want": "not_applicable",
+      "got": "deviates",
+      "id": "26 12 21-2.2.1-r1",
+      "reason": "single compartment Type 1 clam shell: requires Type 1 combination HV/LV compartment, clam shell, lockable hinged cover, single-point latching, submittal states ",
+      "gold_text": "Single compartment: Provide Type 1 combination high- and low-voltage",
+      "gold_quote": "",
+      "pred_quote": "[ a. Single compartment: Provide Type 1 combination high- and low-voltage"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Two compartment: Provide high- and low-voltage compartments"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "three-point latching"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "High-voltage portion contains: the incoming line"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "insulated high-voltage [load-break ][dead-break ]connectors"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "connectors, bushing well inserts"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "feed-through inserts"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "[two][four] high-voltage bushing wells configured for loop feed"
+     }
+    ]
+   },
+   {
+    "gold": 51,
+    "accuracy": 0.5686,
+    "right": 29,
+    "wrong": 8,
+    "wrong_but_confident": 4,
+    "unsure": 2,
+    "not_returned": 12,
+    "deviation_gold": 9,
+    "deviation_caught": 5,
+    "deviation_recall": 0.5556,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.5556,
+    "deviation_predicted": 9,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 9,
+    "deviation_precision": 0.5556,
+    "accuracy_by_status": {
+     "not_applicable": {
+      "gold": 6,
+      "right": 0
+     },
+     "complies": {
+      "gold": 34,
+      "right": 23
+     },
+     "deviates": {
+      "gold": 9,
+      "right": 5
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "28 31 76-2.2.2-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Major components of equipment must have the manufacturer's name, address, type or style, m",
+      "gold_quote": "",
+      "pred_quote": "Major components of equipment must have the manufacturer's name, address, type or style, m"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "permanently attached by screws to control units or adjacent walls"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide a typeset printed or typewritten instruction card"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "in a stainless steel or aluminum frame."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "28 31 76-2.2.4-r3",
+      "reason": "the submittal does not address this requirement (The submittal supplies the frame but states that installation and mounting location are outside its scope. No l",
+      "gold_text": "[Install the instructions on the interior of the FMCU.][Install the frame in a conspicuous",
+      "gold_quote": "",
+      "pred_quote": "[Install the frame in a conspicuous location observable from the FMCU.]"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "28 31 76-2.2.4-r6",
+      "reason": "the submittal does not address this requirement (Contracting Officer approvals are explicitly outside the submittal, so it makes no statement on approval before",
+      "gold_text": "The instructions and their mounting location must be approved by the Contracting Officer b",
+      "gold_quote": "",
+      "pred_quote": "The instructions and their mounting location must be approved by the Contracting Officer b"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "fully enclosed in a lockable steel cabinet as specified herein."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "28 31 76-2.3-r4",
+      "reason": "the submittal does not address this requirement (Notification is an installation duty, declared outside the submittal; nothing stated.)",
+      "gold_text": "[ If more than a single unit is required, and is located in the lobby/entrance, notify the",
+      "gold_quote": "",
+      "pred_quote": "[ If more than a single unit is required, and is located in the lobby/entrance, notify the"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "or as a supervisory module, and reporting supervisory short, supervisory open or loss of p"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "28 31 76-2.3-r10",
+      "reason": "display characters: requires minimum 80, submittal states 64 characters maximum (64 < 80.)",
+      "gold_text": "Visual indication of alarm, supervisory, or trouble initiation on the FMCU must be by liqu",
+      "gold_quote": "shown on a liquid crystal display",
+      "pred_quote": "Visual indication of alarm, supervisory, or trouble initiation on the FMCU must be by liqu"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "with a minimum of 80 characters"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide local diagnostic information display"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "28 31 76-2.3.1-r1",
+      "reason": "submittal addresses the item but does not state cabinet size with ample gutter space",
+      "gold_text": "Install control unit components in cabinets large enough to accommodate all components and",
+      "gold_quote": "",
+      "pred_quote": "Install control unit components in cabinets large enough to accommodate all components and"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "The cabinet must be a sturdy steel housing"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "complete with back box"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "28 31 76-2.3.1-r2",
+      "reason": "mounting: requires surface or semi-recessed, submittal states flush (fully recessed) only (Fully recessed only does not meet surface or semi-recessed.)",
+      "gold_text": "hinged steel door with cylinder lock",
+      "gold_quote": "hinged steel door with cylinder lock",
+      "pred_quote": "The cabinet must be a sturdy steel housing, complete with back box, hinged steel door with"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "[surface][semi-recessed] mounting provisions"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "28 31 76-2.3.1-r4",
+      "reason": "lettering height: requires at least 25 mm, submittal states 2.0 cm cap height (20 mm is less than 25 mm.)",
+      "gold_text": "Lettering on the nameplate must say \"Fire Alarm and Mass Notification control unit\"",
+      "gold_quote": "Reads: Fire Alarm and Mass Notification control unit",
+      "pred_quote": "Lettering on the nameplate must say \"Fire Alarm and Mass Notification control unit\" and mu"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "must not be less than 25 mm 1-inch high"
+     },
+     {
+      "want": "missing",
+      "got": "complies",
+      "id": "28 31 76-2.3.1-r5",
+      "reason": "identification plates material etched anodized metal meets rigid plastic or metal (Equipment nameplates are metal, but plates for lamps, circuits, meters, fuses",
+      "gold_text": "Provide prominent rigid plastic or metal identification plates for lamps, circuits, meters",
+      "gold_quote": "",
+      "pred_quote": "Provide prominent rigid plastic or metal identification plates for lamps, circuits, meters"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "28 31 76-2.3.2.2-r1",
+      "reason": "visual indicator not silenced: requires visual indicator remains, submittal states trouble LED extinguished while silenced (The trouble LED is extinguished when",
+      "gold_text": "Provide supervisory and trouble silencing switch(es) that must silence the audible trouble",
+      "gold_quote": "silence the audible trouble and supervisory signals",
+      "pred_quote": "Provide supervisory and trouble silencing switch(es) that must silence the audible trouble"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "but not extinguish the visual indicator."
+     }
+    ]
+   },
+   {
+    "gold": 51,
+    "accuracy": 0.5686,
+    "right": 29,
+    "wrong": 9,
+    "wrong_but_confident": 6,
+    "unsure": 1,
+    "not_returned": 12,
+    "deviation_gold": 9,
+    "deviation_caught": 5,
+    "deviation_recall": 0.5556,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.5556,
+    "deviation_predicted": 9,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 9,
+    "deviation_precision": 0.5556,
+    "accuracy_by_status": {
+     "not_applicable": {
+      "gold": 5,
+      "right": 0
+     },
+     "complies": {
+      "gold": 35,
+      "right": 23
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     },
+     "deviates": {
+      "gold": 9,
+      "right": 5
+     }
+    },
+    "misses": [
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "28 31 76-2.2.2-r1",
+      "reason": "the submittal line cited here is already counted as a deviation against 28 31 76-2.3.1-r4; check whether it also affects this requirement",
+      "gold_text": "Major components of equipment must have the manufacturer's name, address, type or style, m",
+      "gold_quote": "",
+      "pred_quote": "Major components of equipment must have the manufacturer's name, address, type or style, m"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Nameplates must be etched metal or plastic"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide a typeset printed or typewritten instruction card"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "in a stainless steel or aluminum frame."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "28 31 76-2.2.4-r3",
+      "reason": "the submittal does not address this requirement (No mounting location for the frame is stated.)",
+      "gold_text": "[Install the instructions on the interior of the FMCU.][Install the frame in a conspicuous",
+      "gold_quote": "",
+      "pred_quote": "[Install the frame in a conspicuous location observable from the FMCU.]"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "28 31 76-2.2.4-r6",
+      "reason": "the submittal does not address this requirement (Approvals are excluded from this submittal and Contracting Officer approval of the instructions is not stated.)",
+      "gold_text": "The instructions and their mounting location must be approved by the Contracting Officer b",
+      "gold_quote": "",
+      "pred_quote": "The instructions and their mounting location must be approved by the Contracting Officer b"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "28 31 76-2.3.1-r1",
+      "reason": "the submittal does not address this requirement (Cabinet is described but no gutter space or sizing is stated.)",
+      "gold_text": "fully enclosed in a lockable steel cabinet as specified herein.",
+      "gold_quote": "fully enclosed in a lockable steel cabinet",
+      "pred_quote": "Install control unit components in cabinets large enough to accommodate all components and"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "28 31 76-2.3-r4",
+      "reason": "the submittal does not address this requirement (The submittal excludes installation and site work and says nothing about COR notification.)",
+      "gold_text": "[ If more than a single unit is required, and is located in the lobby/entrance, notify the",
+      "gold_quote": "",
+      "pred_quote": "[ If more than a single unit is required, and is located in the lobby/entrance, notify the"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "or as a supervisory module, and reporting supervisory short, supervisory open or loss of p"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "28 31 76-2.3-r10",
+      "reason": "display characters: requires minimum 80, submittal states 32 to 64 characters visible (A maximum of 64 characters is below the 80 minimum.)",
+      "gold_text": "Visual indication of alarm, supervisory, or trouble initiation on the FMCU must be by liqu",
+      "gold_quote": "Backlit LCD showing alarm, supervisory and trouble text",
+      "pred_quote": "Visual indication of alarm, supervisory, or trouble initiation on the FMCU must be by liqu"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "with a minimum of 80 characters"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide local diagnostic information display"
+     },
+     {
+      "want": "not_applicable",
+      "got": null,
+      "gold_text": "Install control unit components in cabinets large enough to accommodate all components and"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "28 31 76-2.3.1-r2",
+      "reason": "mounting: requires surface or semi-recessed, submittal states Flush (fully recessed) mounting only (Fully recessed only; spec requires surface or semi-recessed.",
+      "gold_text": "The cabinet must be a sturdy steel housing",
+      "gold_quote": "a sturdy steel housing",
+      "pred_quote": "The cabinet must be a sturdy steel housing, complete with back box, hinged steel door with"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "complete with back box"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "hinged steel door with cylinder lock"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "[surface][semi-recessed] mounting provisions"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "28 31 76-2.3.1-r4",
+      "reason": "lettering height: requires at least 25 mm, submittal states 1.9 cm cap height (19 mm is less than 25 mm.)",
+      "gold_text": "Lettering on the nameplate must say \"Fire Alarm and Mass Notification control unit\"",
+      "gold_quote": "reads \"Fire Alarm and Mass Notification control unit\"",
+      "pred_quote": "Lettering on the nameplate must say \"Fire Alarm and Mass Notification control unit\" and mu"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "must not be less than 25 mm 1-inch high"
+     },
+     {
+      "want": "missing",
+      "got": "complies",
+      "id": "28 31 76-2.3.1-r5",
+      "reason": "identification plates Etched stainless steel, screw-fastened meets rigid plastic or metal (Metal component nameplates; the items they cover are not listed.)",
+      "gold_text": "Provide prominent rigid plastic or metal identification plates for lamps, circuits, meters",
+      "gold_quote": "",
+      "pred_quote": "Provide prominent rigid plastic or metal identification plates for lamps, circuits, meters"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "28 31 76-2.3.2.2-r1",
+      "reason": "silence audible signals, not visual indicator: requires silences audible signals but not the visual indicator, submittal states silences the audible trouble and",
+      "gold_text": "Provide supervisory and trouble silencing switch(es) that must silence the audible trouble",
+      "gold_quote": "silences the audible trouble and supervisory signals",
+      "pred_quote": "Provide supervisory and trouble silencing switch(es) that must silence the audible trouble"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "but not extinguish the visual indicator."
+     }
+    ]
+   }
+  ],
+  "bids": []
+ }
+}

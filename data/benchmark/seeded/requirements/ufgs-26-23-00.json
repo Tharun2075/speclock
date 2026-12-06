@@ -1,0 +1,4723 @@
+{
+ "doc": "ufgs-26-23-00",
+ "section": "26 23 00",
+ "method": "pdftotext -layout draft, see HANDCHECK.md",
+ "count": 362,
+ "requirements": [
+  {
+   "id": "26 23 00-2.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.1",
+   "text": "Products and materials not considered to be switchgear and related accessories are specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION, and Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "Products and materials not considered to be switchgear and related accessories are specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION, and Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2",
+   "text": "IEEE C37.20.1 and UL 1558.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "IEEE C37.20.1 and UL 1558."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Provide equipment with the following ratings:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "Provide equipment with the following ratings:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Voltage rating: [480Y/277][208Y/120][_____] volts AC, [3][4]-wire [three-phase, [3][4]-wire][as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "Voltage rating: [480Y/277][208Y/120][_____] volts AC, [3][4]-wire [three-phase, [3][4]-wire][as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Continuous current rating of the main bus: [_____ amperes][as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "Continuous current rating of the main bus: [_____ amperes][as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Short-circuit current rating: [_____ rms symmetrical amperes][as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "Short-circuit current rating: [_____ rms symmetrical amperes][as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "The assembly must be rated to withstand mechanical forces exerted during short-circuit conditions when connected directly to a power source having available fault current of [_____] amperes symmetrical at rated voltage[ as shown on the drawings].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "The assembly must be rated to withstand mechanical forces exerted during short-circuit conditions when connected directly to a power source having available fault current of [_____] amperes symmetrical at rated voltage[ as shown on the drawings]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-e-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "The bus system must have a minimum ANSI short-circuit withstand rating of [_____] amperes symmetrical tested in accordance with IEEE C37.20.1, CSA C22.2 No. 31, and UL 1558.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "The bus system must have a minimum ANSI short-circuit withstand rating of [_____] amperes symmetrical tested in accordance with IEEE C37.20.1, CSA C22.2 No. 31, and UL 1558."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-f-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "UL listed and labeled[ for its intended use][ as service entrance equipment].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "UL listed and labeled[ for its intended use][ as service entrance equipment]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Provide the following:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "Provide the following:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Switchgear: consisting of vertical sections bolted together to form a rigid assembly and [rear][front and rear] aligned[ as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "Switchgear: consisting of vertical sections bolted together to form a rigid assembly and [rear][front and rear] aligned[ as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "All circuit breakers: front accessible with rear load connections.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "All circuit breakers: front accessible with rear load connections."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Compartmentalized switchgear: vertical insulating barriers between the front device section, the main bus section, and the cable compartment[ with full front to rear vertical insulating barriers between adjacent sections].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "Compartmentalized switchgear: vertical insulating barriers between the front device section, the main bus section, and the cable compartment[ with full front to rear vertical insulating barriers between adjacent sections].",
+     "continues_to_page": 15
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Where indicated, \"space for future\" or \"space\" means to include all necessary components and hardware to be fully equipped for racking in a circuit breaker element.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Where indicated, \"space for future\" or \"space\" means to include all necessary components and hardware to be fully equipped for racking in a circuit breaker element."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-e-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-f-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Moisture resistant coating: applied to all rough-cut edges of barriers.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Moisture resistant coating: applied to all rough-cut edges of barriers."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-g-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Switchgear: Arc-resistant[ Type 1[B][C]][ Type 2[B][C]], tested in accordance with IEEE C37.20.7.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Switchgear: Arc-resistant[ Type 1[B][C]][ Type 2[B][C]], tested in accordance with IEEE C37.20.7."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Provide the following:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Provide the following:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Enclosure: [ outdoor] NEMA ICS 6 Type [3R][1][_____][as indicated][fabricated entirely of 12 gauge ASTM A240/A240M type 304 or 304L stainless steel].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Enclosure: [ outdoor] NEMA ICS 6 Type [3R][1][_____][as indicated][fabricated entirely of 12 gauge ASTM A240/A240M type 304 or 304L stainless steel]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Enclosure: bolted together with removable bolt-on side and[ hinged] rear covers[, and sloping roof downward toward rear].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Enclosure: bolted together with removable bolt-on side and[ hinged] rear covers[, and sloping roof downward toward rear]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Front[ and rear] doors: provided with[ stainless steel] padlockable vault handles with a three point catch.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Front[ and rear] doors: provided with[ stainless steel] padlockable vault handles with a three point catch.",
+     "continues_to_page": 16
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Bases, frames and channels of enclosure: corrosion resistant and fabricated of[ ASTM A240/A240M type 304 or 304L stainless steel][ or][ galvanized steel].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Bases, frames and channels of enclosure: corrosion resistant and fabricated of[ ASTM A240/A240M type 304 or 304L stainless steel][ or][ galvanized steel]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-e-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Base: includes any part of enclosure that is within 75 mm 3 inches of concrete pad.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Base: includes any part of enclosure that is within 75 mm 3 inches of concrete pad."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-f-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and ASTM A153/A153M, as applicable.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and ASTM A153/A153M, as applicable."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-f-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Galvanize after fabrication where practicable.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Galvanize after fabrication where practicable."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-g-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-h-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Paint coating system: comply with[ IEEE C57.12.28 for galvanized steel][ and][ IEEE C57.12.29 for stainless steel].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Paint coating system: comply with[ IEEE C57.12.28 for galvanized steel][ and][ IEEE C57.12.29 for stainless steel]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-i-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Infrared viewing windows: install to allow the use of an infrared camera or thermal imager direct line of site to inspect electrical connections without requiring the opening of panels and doors.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Infrared viewing windows: install to allow the use of an infrared camera or thermal imager direct line of site to inspect electrical connections without requiring the opening of panels and doors."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-i-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "These windows are intended to allow thermographers the ability to inspect the electrical equipment without directly exposing themselves to live electrical components and energized devices.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "These windows are intended to allow thermographers the ability to inspect the electrical equipment without directly exposing themselves to live electrical components and energized devices."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-i.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "The infrared viewing window must be a UL recognized component.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "The infrared viewing window must be a UL recognized component."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-i.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Switchgear must include solid infrared transmitting media viewports to be used with an infrared camera.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Switchgear must include solid infrared transmitting media viewports to be used with an infrared camera."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-i.2-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Provide viewing windows to allowing viewing of all termination locations.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Provide viewing windows to allowing viewing of all termination locations."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-i.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Viewing window must maintaina the NEMA 250 environmental rating of the switchgear enclosure.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Viewing window must maintaina the NEMA 250 environmental rating of the switchgear enclosure."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-i.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Provide a metallic cover with the viewing window.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Provide a metallic cover with the viewing window."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-i.4-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Cover and fastener must be permanently attached.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Cover and fastener must be permanently attached."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-j-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Provide a continuous thermal monitoring sensors and system for cable and bus bolted connections.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Provide a continuous thermal monitoring sensors and system for cable and bus bolted connections."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "Provide low-voltage metal enclosed, draw-out switchgear constructed to IEEE C37.20.1 standards and designed to contain the effects of arc flash events inside the switchgear per IEEE C37.20.7.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Provide low-voltage metal enclosed, draw-out switchgear constructed to IEEE C37.20.1 standards and designed to contain the effects of arc flash events inside the switchgear per IEEE C37.20.7."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\"",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\""
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "[ Provide switchgear with a ventilation system that allows exhaust of arc gases regardless of the origination location of the arc event.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "[ Provide switchgear with a ventilation system that allows exhaust of arc gases regardless of the origination location of the arc event."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "The ventilation system must be designed to exhaust arc events originating in the circuit breaker cell, bus compartment, and rear cable compartment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "The ventilation system must be designed to exhaust arc events originating in the circuit breaker cell, bus compartment, and rear cable compartment."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s5",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "][ Arc resistant switchgear must not have an arc plenum, and must require 3 meters 10 feet minimum floor-to-ceiling height for arc exhaust, with no obstructions in the space above the switchgear.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "][ Arc resistant switchgear must not have an arc plenum, and must require 3 meters 10 feet minimum floor-to-ceiling height for arc exhaust, with no obstructions in the space above the switchgear."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s6",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "][ Provide Arc resistant switchgear with an arc plenum included that has been tested according to IEEE C37.20.7 from the same manufacture as the switchgear.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "][ Provide Arc resistant switchgear with an arc plenum included that has been tested according to IEEE C37.20.7 from the same manufacture as the switchgear."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s7",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "Provide external connections to an arc duct.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Provide external connections to an arc duct."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s8",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "Coordinate exterior location to ensure duct exhausts are free from obstructions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Coordinate exterior location to ensure duct exhausts are free from obstructions."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Provide the following:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Provide the following:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Bus bars: [copper with silver-plated contact surfaces][ or ][aluminum with tin-plated contact surfaces].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Bus bars: [copper with silver-plated contact surfaces][ or ][aluminum with tin-plated contact surfaces]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Phase bus bars: [uninsulated][insulated with an epoxy finish coating powder or insulating sleeve providing a minimum breakdown voltage of 16,000 volts per ASTM D149].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Phase bus bars: [uninsulated][insulated with an epoxy finish coating powder or insulating sleeve providing a minimum breakdown voltage of 16,000 volts per ASTM D149]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-a.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Neutral bus: rated [100][_____] percent of the main bus continuous current rating[ as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Neutral bus: rated [100][_____] percent of the main bus continuous current rating[ as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Make bus connections and joints with hardened steel bolts.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Make bus connections and joints with hardened steel bolts."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Main-bus (through bus): rated at the full ampacity of the main throughout the switchgear.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Main-bus (through bus): rated at the full ampacity of the main throughout the switchgear."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchgear.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchgear."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.4",
+   "text": "Provide the main section consisting of[ main lugs only][ an individually mounted][ drawout][ air power circuit breaker[ with current-limiting fuses]][ and a separate vertical section for the utility transformer meter compartment].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Provide the main section consisting of[ main lugs only][ an individually mounted][ drawout][ air power circuit breaker[ with current-limiting fuses]][ and a separate vertical section for the utility transformer meter compartment]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.5-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.5",
+   "text": "Provide the distribution section[s] consisting of[ [individually mounted,][drawout,]][ air power circuit breakers[ with current-limiting fuses]][ and utility transformer compartments] as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Provide the distribution section[s] consisting of[ [individually mounted,][drawout,]][ air power circuit breakers[ with current-limiting fuses]][ and utility transformer compartments] as indicated."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.6-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.6",
+   "text": "Provide auxiliary sections consisting of indicated[ instruments,][ metering equipment,][ control equipment,][ transformer,][ and][ current transformer compartments] as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Provide auxiliary sections consisting of indicated[ instruments,][ metering equipment,][ control equipment,][ transformer,][ and][ current transformer compartments] as indicated."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.7-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.7",
+   "text": "Provide handles for individually mounted devices of the same design and method of external operation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Provide handles for individually mounted devices of the same design and method of external operation."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.7-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.7",
+   "text": "Label handles prominently to indicate device ampere rating, color coded for device type.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Label handles prominently to indicate device ampere rating, color coded for device type."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.7-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.7",
+   "text": "Identify ON-OFF indication by handle position and by prominent marking.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Identify ON-OFF indication by handle position and by prominent marking."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.8-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.8",
+   "text": "Equipment must be Seismic Qualified and Certified by 3rd party testing to meet ASCE 7/IBC.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "Equipment must be Seismic Qualified and Certified by 3rd party testing to meet ASCE 7/IBC."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.8-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.8",
+   "text": "Equipment capacity must be determined from tri-axial seismic shake table test results as defined in the International Code Council Evaluation Service (ICC ES) Acceptance Criteria for Seismic Qualification Testing of Nonstructural Components (AC156).",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "Equipment capacity must be determined from tri-axial seismic shake table test results as defined in the International Code Council Evaluation Service (ICC ES) Acceptance Criteria for Seismic Qualification Testing of Nonstructural Components (AC156)."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.8-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.8",
+   "text": "Apply an equipment importance factor of 1.5 for seismic test.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "Apply an equipment importance factor of 1.5 for seismic test."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.8-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.8",
+   "text": "See 26 05 48 SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT for additional requirements.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "See 26 05 48 SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT for additional requirements."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.8-s5",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.8",
+   "text": "[ Equipment must have Pre-approval (OSP) under California Office of Statewide Health Planning & Development (OSHPD) Special Seismic Certification program for California Healthcare Facilities.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "[ Equipment must have Pre-approval (OSP) under California Office of Statewide Health Planning & Development (OSHPD) Special Seismic Certification program for California Healthcare Facilities."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide[ main and] branch protective devices as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "Provide[ main and] branch protective devices as indicated."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide the following:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "Provide the following:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "IEEE C37.13.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "IEEE C37.13."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-a-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "[120 Vac][ electrically][ manually] operated drawout, [unfused][fused], low-voltage power circuit breaker with a short-circuit current rating[ of [_____] rms amperes symmetrical][ as indicated] at [_____] volts.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "[120 Vac][ electrically][ manually] operated drawout, [unfused][fused], low-voltage power circuit breaker with a short-circuit current rating[ of [_____] rms amperes symmetrical][ as indicated] at [_____] volts."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Breaker frame size: [ as indicated][[_____] amperes].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Breaker frame size: [ as indicated][[_____] amperes]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Equip electrically operated breakers with motor-charged, stored-energy closing mechanism to permit rapid and safe closing of the breaker against fault currents within the short time rating of the breaker, independent of the operator's strength or effort in closing the handle.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Equip electrically operated breakers with motor-charged, stored-energy closing mechanism to permit rapid and safe closing of the breaker against fault currents within the short time rating of the breaker, independent of the operator's strength or effort in closing the handle."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide relays capable of communicating with [Modbus RTU][Modbus TCP][RS485][_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide relays capable of communicating with [Modbus RTU][Modbus TCP][RS485][_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Relays must be equipped with self-checking diagnostics.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Relays must be equipped with self-checking diagnostics."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Coordinate relay requirements with instrument transformers for proper operation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Coordinate relay requirements with instrument transformers for proper operation."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide a microprocessor-based relay equipped with the following combination of functions including protection, monitoring, control, automation, and reporting functions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide a microprocessor-based relay equipped with the following combination of functions including protection, monitoring, control, automation, and reporting functions."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d-s5",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide test switches for testing or protective relay.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide test switches for testing or protective relay."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d-s6",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide a switch for each function.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide a switch for each function."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Overcurrent protection with time overcurrent elements for phase, neutral, and ground.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Overcurrent protection with time overcurrent elements for phase, neutral, and ground."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Under- and overvoltage elements for protection and control schemes.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Under- and overvoltage elements for protection and control schemes."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-d.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Frequency protection with under and overfrequency elements for detection of power system frequency disturbances.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Frequency protection with under and overfrequency elements for detection of power system frequency disturbances."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-e.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide a transformer terminal unit which monitors the transformer's running state in real time.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide a transformer terminal unit which monitors the transformer's running state in real time."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-e.1-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Monitoring must include voltage, current, power factor, load unbalance, and temperature.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Monitoring must include voltage, current, power factor, load unbalance, and temperature."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-e.1-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Monitoring must provide data necessary to conduct preventive maintenance and planning.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Monitoring must provide data necessary to conduct preventive maintenance and planning."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-e.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide with flexible input and output for connection and disconnection of transformer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide with flexible input and output for connection and disconnection of transformer."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Equip drawout breakers with disconnecting contacts, wheels, and interlocks for drawout application.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Equip drawout breakers with disconnecting contacts, wheels, and interlocks for drawout application."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Provide main, auxiliary, and control disconnecting contacts with silver-plated, multifinger, positive pressure, self-aligning type.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide main, auxiliary, and control disconnecting contacts with silver-plated, multifinger, positive pressure, self-aligning type."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Provide drawout compartment shutters to protect operators from accidental contact with breaker stabs when the breaker is withdrawn from its cubicle.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide drawout compartment shutters to protect operators from accidental contact with breaker stabs when the breaker is withdrawn from its cubicle."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Provide each drawout breaker with four-position operation with each position clearly identified by an indicator on the circuit breaker front panel as follows.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Provide each drawout breaker with four-position operation with each position clearly identified by an indicator on the circuit breaker front panel as follows."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Connected Position: Primary and secondary contacts are fully engaged.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Connected Position: Primary and secondary contacts are fully engaged."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-a-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Breaker must be tripped before racking into or out of position.[ Red Indicator][ Manufacture standard indicator].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Breaker must be tripped before racking into or out of position.[ Red Indicator][ Manufacture standard indicator]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Test Position: Primary contacts are disconnected but secondary contacts remain fully engaged.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Test Position: Primary contacts are disconnected but secondary contacts remain fully engaged."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-b-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "This position allows complete test and operation of the breaker without energizing the primary circuit.[ Yellow Indicator][ Manufacture standard indicator].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "This position allows complete test and operation of the breaker without energizing the primary circuit.[ Yellow Indicator][ Manufacture standard indicator]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Disconnected Position: Primary and secondary contacts are disconnected.[ Blue Indicator][ Manufacture standard indicator].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 20,
+     "quote": "Disconnected Position: Primary and secondary contacts are disconnected.[ Blue Indicator][ Manufacture standard indicator]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Withdrawn (Removed) Position: Places breaker completely out of compartment, ready for removal.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Withdrawn (Removed) Position: Places breaker completely out of compartment, ready for removal."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-d-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "Removal of the breaker actuates assembly that isolates the primary stabs.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Removal of the breaker actuates assembly that isolates the primary stabs."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.4-d-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.4",
+   "text": "No indicator is required when the breaker is fully withdrawn.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "No indicator is required when the breaker is fully withdrawn."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Arc Flash Limiting Feeder breakers",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Arc Flash Limiting Feeder breakers"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Equip circuit breakers with Flash Limiting Feeder option for arc flash limiting.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Equip circuit breakers with Flash Limiting Feeder option for arc flash limiting."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-a.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Circuit breakers must be suitable for 200kA short circuit rating without the use of current limiting fuses.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Circuit breakers must be suitable for 200kA short circuit rating without the use of current limiting fuses."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-a.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide circuit breaker published testing data and IEEE 1584 equations to support the reduction of arc flash incident energy and flash protection boundary.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Provide circuit breaker published testing data and IEEE 1584 equations to support the reduction of arc flash incident energy and flash protection boundary."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-b.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Preserve desired selective coordination between main(s), ties(s), and feeder(s) protective devices.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Preserve desired selective coordination between main(s), ties(s), and feeder(s) protective devices."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-b.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide wired connections between relays or protective devices.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Provide wired connections between relays or protective devices."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Energy Reduction Maintenance Setting Switch.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "Energy Reduction Maintenance Setting Switch."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-c.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "For each [Main][Tie][ or Feeder] circuit breaker, provide a maintenance OFF-ON selector switch on the breaker compartment door to temporarily switch the circuit breaker to ERMS-mode tripping characteristics during maintenance activities.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 21,
+     "quote": "For each [Main][Tie][ or Feeder] circuit breaker, provide a maintenance OFF-ON selector switch on the breaker compartment door to temporarily switch the circuit breaker to ERMS-mode tripping characteristics during maintenance activities."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-c.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide trip unit with a separate trip curve for the arc energy-reducing maintenance setting.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Provide trip unit with a separate trip curve for the arc energy-reducing maintenance setting."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-c.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Operate trip unit in fast instantaneous trip mode (25 to 30 ms), when ERMS trip curve is active.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Operate trip unit in fast instantaneous trip mode (25 to 30 ms), when ERMS trip curve is active."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-c.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide a lock feature so that the ERMS may be locked in the ON position.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Provide a lock feature so that the ERMS may be locked in the ON position."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-c.5-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide a blue indicating light to indicate the ERMS is enabled.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Provide a blue indicating light to indicate the ERMS is enabled."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-c.6-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide ERMS mode indication via remote communication network to plant control system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Provide ERMS mode indication via remote communication network to plant control system."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-d.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide an arc flash detection system to satisfy NFPA 70 Article 240.87 requirements.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Provide an arc flash detection system to satisfy NFPA 70 Article 240.87 requirements."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-d.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide a system consisting of an arc flash detection relay, point light sensors and current transformers per source bus.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Provide a system consisting of an arc flash detection relay, point light sensors and current transformers per source bus."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-d.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Place relay light sensors in the cable, bus and circuit breaker compartments to provide comprehensive switchgear protection.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Place relay light sensors in the cable, bus and circuit breaker compartments to provide comprehensive switchgear protection."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-d.3-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Switchgear manufacturer must test and prove effective the locations of point sensors.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Switchgear manufacturer must test and prove effective the locations of point sensors."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-d.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "For the arc flash detection system, utilize techniques to prevent nuisance tripping from the light emitted when an air circuit breaker interrupts a fault downstream from the switchgear during normal operation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "For the arc flash detection system, utilize techniques to prevent nuisance tripping from the light emitted when an air circuit breaker interrupts a fault downstream from the switchgear during normal operation."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-d.5-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Install the arc flash detection system at the factory.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Install the arc flash detection system at the factory."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.5-d.6-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.5",
+   "text": "Provide control power for the arc flash detection system from[ a power source internal to the switchgear][ an external power source].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Provide control power for the arc flash detection system from[ a power source internal to the switchgear][ an external power source]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.6-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.6",
+   "text": "Provide a remote racking mechanism to allow an operator to rack a circuit breaker in or out from at least 20 feet away from the front of the equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 22,
+     "quote": "Provide a remote racking mechanism to allow an operator to rack a circuit breaker in or out from at least 20 feet away from the front of the equipment.",
+     "continues_to_page": 23
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Equip[ main and][ distribution] breakers[ as indicated] with a solid-state tripping system consisting of three current sensors and a microprocessor-based trip unit that provides true rms sensing adjustable time-current circuit protection.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "Equip[ main and][ distribution] breakers[ as indicated] with a solid-state tripping system consisting of three current sensors and a microprocessor-based trip unit that provides true rms sensing adjustable time-current circuit protection."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Include the following:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "Include the following:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Current sensors ampere rating: [ as indicated][ [_____] amperes][ the same as the breaker frame rating].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "Current sensors ampere rating: [ as indicated][ [_____] amperes][ the same as the breaker frame rating]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Trip unit ampere rating: [ as indicated][ [_____] amperes].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "Trip unit ampere rating: [ as indicated][ [_____] amperes]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Ground fault protection: [ as indicated][ zero sequence sensing][ residual type sensing].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "Ground fault protection: [ as indicated][ zero sequence sensing][ residual type sensing]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Electronic trip units: provide additional features[ as indicated]: ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "Electronic trip units: provide additional features[ as indicated]: ]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "[Indicated ]Breakers: include long delay pick-up and time settings, and indication of cause of circuit breaker trip.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "[Indicated ]Breakers: include long delay pick-up and time settings, and indication of cause of circuit breaker trip."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Main breakers: include[ short delay pick-up and time settings][ and][, instantaneous settings][ and][ ground fault settings][ as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "Main breakers: include[ short delay pick-up and time settings][ and][, instantaneous settings][ and][ ground fault settings][ as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Distribution breakers: include[ short delay pick-up and time settings][, instantaneous settings][, and ground fault settings][ as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 23,
+     "quote": "Distribution breakers: include[ short delay pick-up and time settings][, instantaneous settings][, and ground fault settings][ as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "[Main ]Breakers: include a digital display for phase and ground current.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "[Main ]Breakers: include a digital display for phase and ground current."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.5-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "[Main ]Breakers: include a digital display for watts, vars, VA, kWh, kvarh, and kVAh.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "[Main ]Breakers: include a digital display for watts, vars, VA, kWh, kvarh, and kVAh."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.6-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "[Main ]Breakers: include a digital display for phase voltage, and percent THD voltage and current.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "[Main ]Breakers: include a digital display for phase voltage, and percent THD voltage and current."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.7-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "[Main ]Breakers: include provisions for communication via a network twisted pair cable for remote monitoring and control.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "[Main ]Breakers: include provisions for communication via a network twisted pair cable for remote monitoring and control."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.7-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "Provide the following communications protocol:[DNP3][Modbus][IEC 61850].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "Provide the following communications protocol:[DNP3][Modbus][IEC 61850]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.7-d.8-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.7",
+   "text": "For electronic trip units that are rated for or can be adjusted to [1,200][_____] amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "For electronic trip units that are rated for or can be adjusted to [1,200][_____] amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "IEEE C37.90.1 for surge withstand.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "IEEE C37.90.1 for surge withstand."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide true rms, plus/minus one percent accuracy, programmable, microprocessor-based meter enclosed in a sealed case with the following features.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "Provide true rms, plus/minus one percent accuracy, programmable, microprocessor-based meter enclosed in a sealed case with the following features."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Multi-Function Meter: Display a selected phase to neutral voltage, phase to phase voltage, percent phase to neutral voltage THD, percent phase to phase voltage THD; a selected phase current, neutral current, percent phase current THD, percent neutral current; selected total PF, kW, KVA, kVAR, FREQ, kVAh, kWh.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "Multi-Function Meter: Display a selected phase to neutral voltage, phase to phase voltage, percent phase to neutral voltage THD, percent phase to phase voltage THD; a selected phase current, neutral current, percent phase current THD, percent neutral current; selected total PF, kW, KVA, kVAR, FREQ, kVAh, kWh."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.1-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Detected alarm conditions include over/under current, over/under voltage, over/under KVA, over/under frequency, over/under selected PF/kVAR, voltage phase reversal, voltage imbalance, reverse power, over percent THD.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "Detected alarm conditions include over/under current, over/under voltage, over/under KVA, over/under frequency, over/under selected PF/kVAR, voltage phase reversal, voltage imbalance, reverse power, over percent THD."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.1-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Include a Form C KYZ pulse output relay on the meter.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "Include a Form C KYZ pulse output relay on the meter."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Power Meter: Display Watts, VARs, and selected KVA/PF.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "Power Meter: Display Watts, VARs, and selected KVA/PF."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.2-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Detected alarm conditions include over/under KVA, over/under PF, over/under VARs, over/under reverse power.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 24,
+     "quote": "Detected alarm conditions include over/under KVA, over/under PF, over/under VARs, over/under reverse power.",
+     "continues_to_page": 25
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Volt Meter: Provide capability to be selectable between display of the three phases of phase to neutral voltages and simultaneous display of the three phases of the phase to phase voltages.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Volt Meter: Provide capability to be selectable between display of the three phases of phase to neutral voltages and simultaneous display of the three phases of the phase to phase voltages."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.3-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Detected alarm conditions include over/under voltage, over/under voltage imbalance, over percent THD.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Detected alarm conditions include over/under voltage, over/under voltage imbalance, over percent THD."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Ammeter: Display phase A, B, and C currents.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Ammeter: Display phase A, B, and C currents."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.4-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Detected alarm conditions include over/under current, over percent THD.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Detected alarm conditions include over/under current, over percent THD."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.5-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Digital Watthour Meter: Provide a single selectable display for watts, total kilowatt hours (kWh) and watt demand (Wd).",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Digital Watthour Meter: Provide a single selectable display for watts, total kilowatt hours (kWh) and watt demand (Wd)."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-a.5-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Include a Form C KYZ pulse output relay on the meter.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Include a Form C KYZ pulse output relay on the meter."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Design meters to accept[ input from standard 5A secondary instrument transformers][ and][ direct voltage monitoring range to [300][600] volts, phase to phase].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Design meters to accept[ input from standard 5A secondary instrument transformers][ and][ direct voltage monitoring range to [300][600] volts, phase to phase]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide programming via a front panel display and a communication interface accessible by a computer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Provide programming via a front panel display and a communication interface accessible by a computer."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide password secured programming stored in non-volatile EEPROM memory.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Provide password secured programming stored in non-volatile EEPROM memory."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-e-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide digital communications in a Modbus [RTU] protocol via a [RS232C][RS485] serial port[ and an independently addressable [RS232C][RS485] serial port].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Provide digital communications in a Modbus [RTU] protocol via a [RS232C][RS485] serial port[ and an independently addressable [RS232C][RS485] serial port]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-f-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide meter that calculates and stores average max/min demand values with time and date for all readings based on a user selectable sliding window averaging period.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Provide meter that calculates and stores average max/min demand values with time and date for all readings based on a user selectable sliding window averaging period."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-g-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide meter with programmable hi/low set limits with two Form C dry contact relays when exceeding alarm conditions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Provide meter with programmable hi/low set limits with two Form C dry contact relays when exceeding alarm conditions."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-h-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide meter with a display of Total Harmonic Distortion (THD) measurement to a minimum of the thirty-first order.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Provide meter with a display of Total Harmonic Distortion (THD) measurement to a minimum of the thirty-first order."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-i-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Include historical trend logging capability with the ability to store up to 100,000 data points with intervals of 1 second to 180 minutes.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Include historical trend logging capability with the ability to store up to 100,000 data points with intervals of 1 second to 180 minutes."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-i-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide a unit that can store and time stamp up to 1000 programmable triggered conditions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Provide a unit that can store and time stamp up to 1000 programmable triggered conditions."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-j-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Provide event waveform recording triggered by the rms of 2 cycles of voltage or current exceeding programmable set points.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Provide event waveform recording triggered by the rms of 2 cycles of voltage or current exceeding programmable set points."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.1-j-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.1",
+   "text": "Store waveforms for all 6 channels of voltage and current for a minimum of 10 cycles prior to the event and 50 cycles past the event.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 25,
+     "quote": "Store waveforms for all 6 channels of voltage and current for a minimum of 10 cycles prior to the event and 50 cycles past the event."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "[ Provide as specified in Section 26 27 14.00 20 ELECTRICITY METERING 26 27 13.10 30 ELECTRIC METERS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "[ Provide as specified in Section 26 27 14.00 20 ELECTRICITY METERING 26 27 13.10 30 ELECTRIC METERS."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "][ANSI C12.1.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "][ANSI C12.1."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Provide a switchgear style electronic programmable watthour meter, semi-flush mounted, as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Provide a switchgear style electronic programmable watthour meter, semi-flush mounted, as indicated."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Coordinate meter to system requirements.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Coordinate meter to system requirements."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Design: Provide meter designed for use on a 3-phase, 4-wire, [208Y/120][480Y/277] volt system with 3 current transformers.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Design: Provide meter designed for use on a 3-phase, 4-wire, [208Y/120][480Y/277] volt system with 3 current transformers."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-a-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Include necessary KYZ pulse initiation hardware for Energy Monitoring and Control System (EMCS).",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Include necessary KYZ pulse initiation hardware for Energy Monitoring and Control System (EMCS)."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Coordination: Provide meter coordinated with ratios of current transformers and transformer secondary voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Coordination: Provide meter coordinated with ratios of current transformers and transformer secondary voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Accuracy: plus or minus 1.0 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Accuracy: plus or minus 1.0 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Kilowatt-hour Register: five digit electronic programmable type.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Kilowatt-hour Register: five digit electronic programmable type."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-e.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Provide solid state.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Provide solid state."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-e.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Display actual values and readings of the metered circuit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Display actual values and readings of the metered circuit."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-e.2-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "No multipliers must be required.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "No multipliers must be required."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-e.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Demand interval length: programmed for [15][30][60] minutes with rolling demand up to six subintervals per interval.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Demand interval length: programmed for [15][30][60] minutes with rolling demand up to six subintervals per interval."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-f-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Meter fusing: Provide a fuse block mounted in the metering compartment containing one fuse per phase to protect the voltage input to the watthour meter.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Meter fusing: Provide a fuse block mounted in the metering compartment containing one fuse per phase to protect the voltage input to the watthour meter."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-f-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Size fuses as recommended by the meter manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Size fuses as recommended by the meter manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-g-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Provide meter with a communications port, RS485, with Modbus RTU serial or Ethernet, Modbus-TCP communications.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 26,
+     "quote": "Provide meter with a communications port, RS485, with Modbus RTU serial or Ethernet, Modbus-TCP communications."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-g-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "IEEE C57.13.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 27,
+     "quote": "IEEE C57.13."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-g-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Provide single ratio transformers, 60 hertz, [_____] to 5-ampere ratio, [_____] rating factor, with a metering accuracy class of 0.3 through [_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 27,
+     "quote": "Provide single ratio transformers, 60 hertz, [_____] to 5-ampere ratio, [_____] rating factor, with a metering accuracy class of 0.3 through [_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-g-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "[ Provide a fuse block mounted in the metering compartment containing one fuse per phase to protect the voltage input to voltage sensing meters.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 27,
+     "quote": "[ Provide a fuse block mounted in the metering compartment containing one fuse per phase to protect the voltage input to voltage sensing meters."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.2-g-s5",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.2",
+   "text": "Size fuses as recommended by the meter manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 27,
+     "quote": "Size fuses as recommended by the meter manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.3",
+   "text": "ASHRAE 90.1 - IP.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 27,
+     "quote": "ASHRAE 90.1 - IP."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.8.3-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.8.3",
+   "text": "Provide submetering for [Interior lighting][, ][Exterior lighting][, ][HVAC equipment][, ][Plug loads][, ][Electric vehicle supply equipment] [_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 27,
+     "quote": "Provide submetering for [Interior lighting][, ][Exterior lighting][, ][HVAC equipment][, ][Plug loads][, ][Electric vehicle supply equipment] [_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.9-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.9",
+   "text": "Provide transformer section in switchgear in accordance with UL 1558 and as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 27,
+     "quote": "Provide transformer section in switchgear in accordance with UL 1558 and as indicated.",
+     "continues_to_page": 28
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.9-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.9",
+   "text": "Provide the transformer and section that is suitable for the installation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide the transformer and section that is suitable for the installation."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.9-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.9",
+   "text": "Provide a transformer conforming to the requirements of Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide a transformer conforming to the requirements of Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.10-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.10",
+   "text": "Provide 120-volt heaters in each switchgear section.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide 120-volt heaters in each switchgear section."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.10-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.10",
+   "text": "Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat[ and humidistat] located in the section.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat[ and humidistat] located in the section."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.10-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.10",
+   "text": "Provide industrial type thermostat, high limit, to maintain sections within the range of 15 to 32 degrees C 60 to 90 degrees F.[ Provide humidistat with a range of 30 to 60 percent relative humidity.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide industrial type thermostat, high limit, to maintain sections within the range of 15 to 32 degrees C 60 to 90 degrees F.[ Provide humidistat with a range of 30 to 60 percent relative humidity.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.10-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.10",
+   "text": "If heater voltage is different than switchgear voltage, provide transformer rated to carry 125 percent of heater full load rating.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "If heater voltage is different than switchgear voltage, provide transformer rated to carry 125 percent of heater full load rating."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.10-s5",
+   "section": "26 23 00",
+   "paragraph": "2.2.10",
+   "text": "Provide transformer with a 220 degrees C insulation system with a temperature rise not exceeding 115 degrees C and conforming to NEMA ST 20.[ Energize electric heaters in switchgear assemblies while the equipment is in storage or in place prior to being placed in service.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide transformer with a 220 degrees C insulation system with a temperature rise not exceeding 115 degrees C and conforming to NEMA ST 20.[ Energize electric heaters in switchgear assemblies while the equipment is in storage or in place prior to being placed in service."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.10-s6",
+   "section": "26 23 00",
+   "paragraph": "2.2.10",
+   "text": "Provide method for easy connection of heater to external power source.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide method for easy connection of heater to external power source."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.10-s7",
+   "section": "26 23 00",
+   "paragraph": "2.2.10",
+   "text": "Provide temporary, reliable external power source if commercial power at rated voltage is not available on site.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide temporary, reliable external power source if commercial power at rated voltage is not available on site.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.11-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.11",
+   "text": "Provide with engraved plastic terminal strips and screw type terminals for external wiring between components and for internal wiring between removable assemblies.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide with engraved plastic terminal strips and screw type terminals for external wiring between components and for internal wiring between removable assemblies."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.11-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.11",
+   "text": "Provide short-circuiting type terminal boards associated with current transformer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide short-circuiting type terminal boards associated with current transformer."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.11-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.11",
+   "text": "Provide terminal board identification that is identical in similar units.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide terminal board identification that is identical in similar units."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.11-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.11",
+   "text": "Provide color coded external wiring that is color coded consistently for similar terminal boards.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide color coded external wiring that is color coded consistently for similar terminal boards."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.12-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.12",
+   "text": "Provide indicator lights[ showing on, off, stand-by, automatic, manual depending on the application][ as indicated on the plans].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Provide indicator lights[ showing on, off, stand-by, automatic, manual depending on the application][ as indicated on the plans]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.12-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.12",
+   "text": "Indicator lights must comply with NEMA ICS 1, NEMA ICS 2, and UL 508A.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Indicator lights must comply with NEMA ICS 1, NEMA ICS 2, and UL 508A."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.12-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.12",
+   "text": "Lights must be heavy duty, round, [metal bezel ]and must mount in a 22.5 mm 0.875 inch mounting hole.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Lights must be heavy duty, round, [metal bezel ]and must mount in a 22.5 mm 0.875 inch mounting hole."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.12-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.12",
+   "text": "Indicator lights must be LED type and must operate at [120 VAC][24 VDC][125VDC].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Indicator lights must be LED type and must operate at [120 VAC][24 VDC][125VDC]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.12-s5",
+   "section": "26 23 00",
+   "paragraph": "2.2.12",
+   "text": "Long life bulbs must be used.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Long life bulbs must be used."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.12-s6",
+   "section": "26 23 00",
+   "paragraph": "2.2.12",
+   "text": "Lens color must be as indicated on the drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Lens color must be as indicated on the drawings."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.12-s7",
+   "section": "26 23 00",
+   "paragraph": "2.2.12",
+   "text": "Lights must be push-to-test type.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Lights must be push-to-test type."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.13-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.13",
+   "text": "Mark control and metering conductors at each end.[ Provide factory installed, white, plastic tubing, heat stamped with black block type letters.][ Each control wire must be marked to the origin zone/wire name/destination zone over the entire length of the wire using a cured ink process] on factory-installed wiring.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Mark control and metering conductors at each end.[ Provide factory installed, white, plastic tubing, heat stamped with black block type letters.][ Each control wire must be marked to the origin zone/wire name/destination zone over the entire length of the wire using a cured ink process] on factory-installed wiring."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.13-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.13",
+   "text": "[For all shipping split control wires, provide plug-in terminal blocks.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "[For all shipping split control wires, provide plug-in terminal blocks."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.13-s3",
+   "section": "26 23 00",
+   "paragraph": "2.2.13",
+   "text": "Terminal connections to remote devices or sources must be front accessible via doors near each circuit breaker.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 28,
+     "quote": "Terminal connections to remote devices or sources must be front accessible via doors near each circuit breaker.]",
+     "continues_to_page": 29
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.13-s4",
+   "section": "26 23 00",
+   "paragraph": "2.2.13",
+   "text": "Provide a single letter or number on each sleeve, elliptically shaped to securely grip the wire, and keyed in such a manner to ensure alignment with adjacent sleeves.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide a single letter or number on each sleeve, elliptically shaped to securely grip the wire, and keyed in such a manner to ensure alignment with adjacent sleeves."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.13-s5",
+   "section": "26 23 00",
+   "paragraph": "2.2.13",
+   "text": "Provide specific wire markings using the appropriate combination of individual sleeves.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide specific wire markings using the appropriate combination of individual sleeves."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.3",
+   "text": "Provide a nameplate on each item of equipment bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent is not acceptable.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide a nameplate on each item of equipment bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent is not acceptable."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.4",
+   "text": "Provide laminated plastic nameplates for each switchgear, equipment enclosure, relay, switch, and device; as specified in this section or as indicated on the drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide laminated plastic nameplates for each switchgear, equipment enclosure, relay, switch, and device; as specified in this section or as indicated on the drawings."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.4-s2",
+   "section": "26 23 00",
+   "paragraph": "2.4",
+   "text": "Identify on each nameplate inscription the function and, when applicable, the position.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Identify on each nameplate inscription the function and, when applicable, the position."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.4-s3",
+   "section": "26 23 00",
+   "paragraph": "2.4",
+   "text": "Provide nameplates of melamine plastic, 3 mm 0.125 inch thick, white with [black][_____] center core.[ Provide red laminated plastic label with white center core where indicated.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide nameplates of melamine plastic, 3 mm 0.125 inch thick, white with [black][_____] center core.[ Provide red laminated plastic label with white center core where indicated.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.4-s4",
+   "section": "26 23 00",
+   "paragraph": "2.4",
+   "text": "Provide matte finish surface.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide matte finish surface."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.4-s5",
+   "section": "26 23 00",
+   "paragraph": "2.4",
+   "text": "Provide square corners.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide square corners."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.4-s6",
+   "section": "26 23 00",
+   "paragraph": "2.4",
+   "text": "Provide nameplates with minimum size of 25 by 65 mm one by 2.5 inches.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide nameplates with minimum size of 25 by 65 mm one by 2.5 inches."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.4-s7",
+   "section": "26 23 00",
+   "paragraph": "2.4",
+   "text": "Provide lettering that is a minimum of 6.35 mm 0.25 inch high normal block style.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide lettering that is a minimum of 6.35 mm 0.25 inch high normal block style."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Provide equipment test schedules for tests to be performed at the manufacturer's test facility.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide equipment test schedules for tests to be performed at the manufacturer's test facility."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-s2",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Submit required test schedule and location, and notify the Contracting Officer 30 calendar days before scheduled test date.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Submit required test schedule and location, and notify the Contracting Officer 30 calendar days before scheduled test date."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-s3",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Notify Contracting Officer 15 calendar days in advance of changes to scheduled date.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Notify Contracting Officer 15 calendar days in advance of changes to scheduled date."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-s4",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Provide the following as part of test equipment calibration:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide the following as part of test equipment calibration:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Provide a calibration program which assures that all applicable test instruments are maintained within rated accuracy.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Provide a calibration program which assures that all applicable test instruments are maintained within rated accuracy."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-b-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Accuracy: Traceable to the National Institute of Standards and Technology.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Accuracy: Traceable to the National Institute of Standards and Technology."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Instrument calibration frequency schedule: less than or equal to 12 months for both test floor instruments and leased specialty equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 29,
+     "quote": "Instrument calibration frequency schedule: less than or equal to 12 months for both test floor instruments and leased specialty equipment.",
+     "continues_to_page": 30
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Dated calibration labels: visible on all test equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Dated calibration labels: visible on all test equipment."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-e-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Calibrating standard: higher accuracy than that of the instrument tested.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Calibrating standard: higher accuracy than that of the instrument tested."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-f-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Keep up-to-date records that indicate dates and test results of instruments calibrated or tested.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Keep up-to-date records that indicate dates and test results of instruments calibrated or tested."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-f-s2",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "For instruments calibrated by the manufacturer on a routine basis, in lieu of third party calibration, include the following:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "For instruments calibrated by the manufacturer on a routine basis, in lieu of third party calibration, include the following:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-f.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Maintain up-to-date instrument calibration instructions and procedures for each test instrument.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Maintain up-to-date instrument calibration instructions and procedures for each test instrument."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.1-f.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.1",
+   "text": "Identify the third party/laboratory calibrated instrument to verify that calibrating standard is met.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Identify the third party/laboratory calibrated instrument to verify that calibrating standard is met."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.2",
+   "text": "[IEEE C37.20.1 and UL 1558][IEEE C37.20.1, IEEE C37.20.7, and UL 1558].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "[IEEE C37.20.1 and UL 1558][IEEE C37.20.1, IEEE C37.20.7, and UL 1558]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.2.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.2.1",
+   "text": "Furnish documentation showing the results of design tests on a product of the same series and rating as that provided by this specification.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Furnish documentation showing the results of design tests on a product of the same series and rating as that provided by this specification."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.2.1-s2",
+   "section": "26 23 00",
+   "paragraph": "2.5.2.1",
+   "text": "Submit UL certification documents to show compliance.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Submit UL certification documents to show compliance."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.2.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.2.2",
+   "text": "Furnish reports which include results of design tests performed on the actual equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Furnish reports which include results of design tests performed on the actual equipment."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.3-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.3",
+   "text": "IEEE C37.20.1 and UL 1558.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "IEEE C37.20.1 and UL 1558."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.3-s2",
+   "section": "26 23 00",
+   "paragraph": "2.5.3",
+   "text": "Furnish reports which include results of production tests performed on the actual equipment for this project.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 30,
+     "quote": "Furnish reports which include results of production tests performed on the actual equipment for this project.",
+     "continues_to_page": 31
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.3-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.3",
+   "text": "60-hertz dielectric tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 31,
+     "quote": "60-hertz dielectric tests."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.3-c-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.3",
+   "text": "Electrical operation and control wiring tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 31,
+     "quote": "Electrical operation and control wiring tests."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.3-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.3",
+   "text": "Ground fault sensing equipment tests of continuity and polarity.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 31,
+     "quote": "Ground fault sensing equipment tests of continuity and polarity."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.5.4-s1",
+   "section": "26 23 00",
+   "paragraph": "2.5.4",
+   "text": "Furnish cybersecurity documentation as outlined in Section 25 05 11 CYBERSECURITY FOR FACILITY_RELATED CONTROL SYSTEMS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 31,
+     "quote": "Furnish cybersecurity documentation as outlined in Section 25 05 11 CYBERSECURITY FOR FACILITY_RELATED CONTROL SYSTEMS."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.6-s1",
+   "section": "26 23 00",
+   "paragraph": "2.6",
+   "text": "Provide a power system study as specified in Section 26 05 73 POWER SYSTEM STUDIES.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 31,
+     "quote": "Provide a power system study as specified in Section 26 05 73 POWER SYSTEM STUDIES."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.7-s1",
+   "section": "26 23 00",
+   "paragraph": "2.7",
+   "text": "Provide warning label for switchgear.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "Provide warning label for switchgear."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.7-s2",
+   "section": "26 23 00",
+   "paragraph": "2.7",
+   "text": "Provide label format as indicated.[ Provide warning label data from Section 26 05 73 POWER SYSTEM STUDIES.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "Provide label format as indicated.[ Provide warning label data from Section 26 05 73 POWER SYSTEM STUDIES.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.8-s1",
+   "section": "26 23 00",
+   "paragraph": "2.8",
+   "text": "Provide label on exterior of switchgear used as service equipment listing the maximum available fault current at that location.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "Provide label on exterior of switchgear used as service equipment listing the maximum available fault current at that location."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.8-s2",
+   "section": "26 23 00",
+   "paragraph": "2.8",
+   "text": "Include on the label the date that the fault calculation was performed and the contact information for the organization that completed the calculation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "Include on the label the date that the fault calculation was performed and the contact information for the organization that completed the calculation."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.8-s3",
+   "section": "26 23 00",
+   "paragraph": "2.8",
+   "text": "Provide label format as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "Provide label format as indicated."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.9-s1",
+   "section": "26 23 00",
+   "paragraph": "2.9",
+   "text": "Provide a mimic bus on the front of the equipment to diagrammatically show the internal bus structure of the lineup.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "Provide a mimic bus on the front of the equipment to diagrammatically show the internal bus structure of the lineup."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.9-s2",
+   "section": "26 23 00",
+   "paragraph": "2.9",
+   "text": "]PART 3 EXECUTION",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "]PART 3 EXECUTION"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.1",
+   "text": "Conform to [IEEE C2][NFPA 70] and to the requirements specified herein.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "Conform to [IEEE C2][NFPA 70] and to the requirements specified herein."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.1-s2",
+   "section": "26 23 00",
+   "paragraph": "3.1",
+   "text": "Provide new equipment and materials unless indicated or specified otherwise.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 32,
+     "quote": "Provide new equipment and materials unless indicated or specified otherwise."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.2",
+   "text": "[NFPA 70][IEEE C2], except maximum resistance-to-ground of grounding electrode system must be [5][25] ohms under dry conditions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "[NFPA 70][IEEE C2], except maximum resistance-to-ground of grounding electrode system must be [5][25] ohms under dry conditions."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.2-s2",
+   "section": "26 23 00",
+   "paragraph": "3.2",
+   "text": "Where the resistance obtained per NFPA 70 exceeds [5][25] ohms, contact the Contracting officer for further instructions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "Where the resistance obtained per NFPA 70 exceeds [5][25] ohms, contact the Contracting officer for further instructions."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.2.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.2.1",
+   "text": "Provide driven ground rods as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "Provide driven ground rods as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.2.1-s2",
+   "section": "26 23 00",
+   "paragraph": "3.2.1",
+   "text": "Connect ground conductors to the upper end of the ground rods by exothermic weld or compression connector.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "Connect ground conductors to the upper end of the ground rods by exothermic weld or compression connector."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.2.1-s3",
+   "section": "26 23 00",
+   "paragraph": "3.2.1",
+   "text": "Provide compression connectors at equipment end of ground conductors.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "Provide compression connectors at equipment end of ground conductors."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.2.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.2.2",
+   "text": "Provide bare copper cable not smaller than No. 4/0 AWG not less than 610 mm 24 inches below grade connecting to the indicated ground rods.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "Provide bare copper cable not smaller than No. 4/0 AWG not less than 610 mm 24 inches below grade connecting to the indicated ground rods."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.2.3-s1",
+   "section": "26 23 00",
+   "paragraph": "3.2.3",
+   "text": "Install exothermic welds and compression connectors as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "Install exothermic welds and compression connectors as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.2.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.2.4",
+   "text": "UL 467, except as indicated or specified otherwise.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "UL 467, except as indicated or specified otherwise."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.3-s1",
+   "section": "26 23 00",
+   "paragraph": "3.3",
+   "text": "Install and connect equipment furnished under this section as indicated on project drawings, the approved shop drawings, and as specified herein.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "Install and connect equipment furnished under this section as indicated on project drawings, the approved shop drawings, and as specified herein."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.3.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.3.1",
+   "text": "IEEE C37.20.1.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 33,
+     "quote": "IEEE C37.20.1."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.3.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.3.4",
+   "text": "Repair damage to galvanized coatings using ASTM A780/A780M, zinc rich paint, for galvanizing damaged by handling, transporting, cutting, welding, or bolting.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Repair damage to galvanized coatings using ASTM A780/A780M, zinc rich paint, for galvanizing damaged by handling, transporting, cutting, welding, or bolting."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.3.5-s1",
+   "section": "26 23 00",
+   "paragraph": "3.3.5",
+   "text": "Provide number, location, and letter designation of nameplates as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Provide number, location, and letter designation of nameplates as indicated."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Mount switchgear on concrete slab as follows:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Mount switchgear on concrete slab as follows:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-a-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Unless otherwise indicated, provide the slab with dimensions at least 200 mm 8 inches thick, reinforced with a 150 by 150 mm 6 by 6 inch No. 6 mesh placed uniformly 100 mm 4 inches from the top of the slab.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Unless otherwise indicated, provide the slab with dimensions at least 200 mm 8 inches thick, reinforced with a 150 by 150 mm 6 by 6 inch No. 6 mesh placed uniformly 100 mm 4 inches from the top of the slab."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-b-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Place slab on a 150 mm 6 inch thick, well-compacted gravel base.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Place slab on a 150 mm 6 inch thick, well-compacted gravel base."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-c-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Install slab such that the top of the concrete slab is approximately 100 mm 4 inches above the finished grade.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Install slab such that the top of the concrete slab is approximately 100 mm 4 inches above the finished grade."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-d-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Provide edges above grade with 15 mm 1/2 inch chamfer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Provide edges above grade with 15 mm 1/2 inch chamfer."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-e-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Provide slab of adequate size to project at least 200 mm 8 inches beyond the equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Provide slab of adequate size to project at least 200 mm 8 inches beyond the equipment."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-f-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Provide conduit turnups and cable entrance space required by the equipment to be mounted.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Provide conduit turnups and cable entrance space required by the equipment to be mounted."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-g-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Seal voids around conduit openings in slab with water- and oil-resistant caulking or sealant.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Seal voids around conduit openings in slab with water- and oil-resistant caulking or sealant."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-h-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Cut off and bush conduits 75 mm 3 inches above slab surface.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Cut off and bush conduits 75 mm 3 inches above slab surface."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.1-i-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.1",
+   "text": "Provide concrete work as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 34,
+     "quote": "Provide concrete work as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Mount switchgear on concrete slab as follows:",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Mount switchgear on concrete slab as follows:"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-a-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Unless otherwise indicated, provide the slab with dimensions at least 100 mm 4 inches thick.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Unless otherwise indicated, provide the slab with dimensions at least 100 mm 4 inches thick."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-b-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Install slab such that the top of the concrete slab is approximately 100 mm 4 inches above the finished grade.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Install slab such that the top of the concrete slab is approximately 100 mm 4 inches above the finished grade."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-c-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Provide edges above grade with 15 mm 1/2 inch chamfer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Provide edges above grade with 15 mm 1/2 inch chamfer."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-d-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Provide slab of adequate size to project at least 200 mm 8 inches beyond the equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Provide slab of adequate size to project at least 200 mm 8 inches beyond the equipment."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-e-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Provide conduit turnups and cable entrance space required by the equipment to be mounted.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Provide conduit turnups and cable entrance space required by the equipment to be mounted."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-f-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Seal voids around conduit openings in slab with water- and oil-resistant caulking or sealant.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Seal voids around conduit openings in slab with water- and oil-resistant caulking or sealant."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-g-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Cut off and bush conduits 75 mm 3 inches above slab surface.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Cut off and bush conduits 75 mm 3 inches above slab surface."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.4.2-h-s1",
+   "section": "26 23 00",
+   "paragraph": "3.4.2",
+   "text": "Provide concrete work as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Provide concrete work as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5",
+   "text": "[ Submit request for settings of breakers to the Contracting Officer after approval of switchgear and at least 30 days in advance of their requirement.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "[ Submit request for settings of breakers to the Contracting Officer after approval of switchgear and at least 30 days in advance of their requirement."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5",
+   "text": "][Submit Required Settings of breakers to the Contracting Officer after approval of switchgear and at least 30 days in advance of their requirement.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "][Submit Required Settings of breakers to the Contracting Officer after approval of switchgear and at least 30 days in advance of their requirement."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1",
+   "text": "Perform in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections and electrical tests, performed in accordance with NETA ATS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 35,
+     "quote": "Perform in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections and electrical tests, performed in accordance with NETA ATS."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Visual and Mechanical Inspection[ per NETA ATS 7.1 A and values per 7.1 C.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Visual and Mechanical Inspection[ per NETA ATS 7.1 A and values per 7.1 C.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Compare equipment nameplate data with specifications and approved shop drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Compare equipment nameplate data with specifications and approved shop drawings."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Inspect physical, electrical, and mechanical condition.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Inspect physical, electrical, and mechanical condition."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.3-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Verify appropriate anchorage, required area clearances, and correct alignment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Verify appropriate anchorage, required area clearances, and correct alignment."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Clean switchgear and verify shipping bracing, loose parts, and documentation shipped inside cubicles have been removed.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Clean switchgear and verify shipping bracing, loose parts, and documentation shipped inside cubicles have been removed."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.5-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Inspect all doors, panels, and sections for paint, dents, scratches, fit, and missing hardware.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Inspect all doors, panels, and sections for paint, dents, scratches, fit, and missing hardware."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.6-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Verify that[ fuse and] circuit breaker sizes and types correspond to approved shop drawings as well as to the circuit breaker’s address for microprocessor-communication packages.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Verify that[ fuse and] circuit breaker sizes and types correspond to approved shop drawings as well as to the circuit breaker’s address for microprocessor-communication packages."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.7-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Verify that current transformer ratios correspond to approved shop drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Verify that current transformer ratios correspond to approved shop drawings."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.8-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Confirm correct operation and sequencing of electrical and mechanical interlock systems.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Confirm correct operation and sequencing of electrical and mechanical interlock systems."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "(10) Confirm correct application of manufacturer's recommended lubricants.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "(10) Confirm correct application of manufacturer's recommended lubricants."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s3",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "(11) Inspect insulators for evidence of physical damage or contaminated surfaces.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "(11) Inspect insulators for evidence of physical damage or contaminated surfaces."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s4",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "(12) Verify correct barrier and shutter installation[ and operation].",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "(12) Verify correct barrier and shutter installation[ and operation]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s5",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "(13) Exercise all active components.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "(13) Exercise all active components."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s6",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "(14) Inspect all mechanical indicating devices for correct operation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "(14) Inspect all mechanical indicating devices for correct operation."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s7",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "(15) Verify that filters are in place and vents are clear.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "(15) Verify that filters are in place and vents are clear."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s8",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "(16) Test operation, alignment, and penetration of instrument transformer withdrawal disconnects.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "(16) Test operation, alignment, and penetration of instrument transformer withdrawal disconnects."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-a.9-s9",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "(17) Inspect control power transformers.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "(17) Inspect control power transformers."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Electrical Tests[ per NETA ATS 7.1 B and values per 7.1 D.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 36,
+     "quote": "Electrical Tests[ per NETA ATS 7.1 B and values per 7.1 D.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Perform insulation-resistance tests on each bus section.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Perform insulation-resistance tests on each bus section."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Perform dielectric withstand voltage tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Perform dielectric withstand voltage tests."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b.3-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Perform insulation-resistance test on control wiring;",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Perform insulation-resistance test on control wiring;"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b.3-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Do not perform this test on wiring connected to solid-state components.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Do not perform this test on wiring connected to solid-state components."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Perform control wiring performance test.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Perform control wiring performance test."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b.5-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Perform primary current injection tests on the entire current circuit in each section of assembly.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Perform primary current injection tests on the entire current circuit in each section of assembly."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b.6-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Perform phasing check on double-ended switchgear to ensure correct bus phasing from each source.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Perform phasing check on double-ended switchgear to ensure correct bus phasing from each source."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.1-b.7-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.1",
+   "text": "Verify operation of switchgear heaters.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Verify operation of switchgear heaters."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Visual and Mechanical Inspection[ per NETA ATS 7.6.1.2 A and values 7.6.1.2 C.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Visual and Mechanical Inspection[ per NETA ATS 7.6.1.2 A and values 7.6.1.2 C.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Compare nameplate data with specifications and approved shop drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Compare nameplate data with specifications and approved shop drawings."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Inspect physical and mechanical condition.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Inspect physical and mechanical condition."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.3-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Inspect anchorage, alignment, and grounding.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Inspect anchorage, alignment, and grounding."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Verify that all maintenance devices are available for servicing and operating the breaker.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Verify that all maintenance devices are available for servicing and operating the breaker."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.6-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Inspect moving and stationary contacts for condition, wear, and alignment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Inspect moving and stationary contacts for condition, wear, and alignment."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.7-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Verify that primary and secondary contact wipe and other dimensions vital to satisfactory operation of the breaker are correct.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Verify that primary and secondary contact wipe and other dimensions vital to satisfactory operation of the breaker are correct."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.8-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Perform all mechanical operator and contact alignment tests on both the breaker and its operating mechanism.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Perform all mechanical operator and contact alignment tests on both the breaker and its operating mechanism."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.9-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.9-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "(10) Verify cell fit and element alignment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "(10) Verify cell fit and element alignment."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.9-s3",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "(11) Verify racking mechanism.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "(11) Verify racking mechanism."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-a.9-s4",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "(12) Confirm correct application of manufacturer's recommended lubricants.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "(12) Confirm correct application of manufacturer's recommended lubricants."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Electrical Tests[ per NETA ATS 7.6.1.2 B and values 7.6.1.2 D.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 37,
+     "quote": "Electrical Tests[ per NETA ATS 7.6.1.2 B and values 7.6.1.2 D.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Perform contact-resistance tests on each breaker.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Perform contact-resistance tests on each breaker."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Perform insulation-resistance tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Perform insulation-resistance tests."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.3-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Adjust Breaker(s) for final settings in accordance with Government provided settings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Adjust Breaker(s) for final settings in accordance with Government provided settings."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Determine long-time minimum pickup current by primary current injection.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Determine long-time minimum pickup current by primary current injection."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.5-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Determine long-time delay by primary current injection.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Determine long-time delay by primary current injection."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.6-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Determine short-time pickup and delay by primary current injection.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Determine short-time pickup and delay by primary current injection."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.7-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Determine ground-fault pickup and delay by primary current injection.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Determine ground-fault pickup and delay by primary current injection."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.8-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Determine instantaneous pickup value by primary current injection.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Determine instantaneous pickup value by primary current injection."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.9-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Activate auxiliary protective devices, such as ground-fault or undervoltage relays, to ensure operation of shunt trip devices;",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Activate auxiliary protective devices, such as ground-fault or undervoltage relays, to ensure operation of shunt trip devices;"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.9-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "Check the operation of electrically-operated breakers in their cubicle.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Check the operation of electrically-operated breakers in their cubicle."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.9-s3",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "] (10) Verify correct operation of any auxiliary features such as trip and pickup indicators, zone interlocking, electrical close and trip operation, trip-free, and antipump function.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "] (10) Verify correct operation of any auxiliary features such as trip and pickup indicators, zone interlocking, electrical close and trip operation, trip-free, and antipump function."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.2-b.9-s4",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.2",
+   "text": "(11) Verify operation of charging mechanism.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "(11) Verify operation of charging mechanism."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-a-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Visual and Mechanical Inspection[ per NETA ATS 7.10.1 A and values 7.10.1 C.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Visual and Mechanical Inspection[ per NETA ATS 7.10.1 A and values 7.10.1 C.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Compare equipment nameplate data with specifications and approved shop drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Compare equipment nameplate data with specifications and approved shop drawings."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-a.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Inspect physical and mechanical condition.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Inspect physical and mechanical condition."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-a.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Verify that adequate clearances exist between primary and secondary circuit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Verify that adequate clearances exist between primary and secondary circuit."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-a.5-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-a.6-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Verify that all required grounding and shorting connections provide good contact.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Verify that all required grounding and shorting connections provide good contact."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-b-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Electrical Tests[ per NETA ATS 7.10.1 B and values 7.10.1 D.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 38,
+     "quote": "Electrical Tests[ per NETA ATS 7.10.1 B and values 7.10.1 D.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-b.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Perform resistance measurements through all bolted connections with low-resistance ohmmeter, if applicable.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Perform resistance measurements through all bolted connections with low-resistance ohmmeter, if applicable."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-b.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Perform insulation-resistance tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Perform insulation-resistance tests."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-b.3-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Perform polarity tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Perform polarity tests."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.3-b.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.3",
+   "text": "Perform ratio-verification tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Perform ratio-verification tests."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.4-a-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.4",
+   "text": "Visual and Mechanical Inspection[ per NETA ATS 7.11.2 A and values 7.11.2 C.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Visual and Mechanical Inspection[ per NETA ATS 7.11.2 A and values 7.11.2 C.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.4-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.4",
+   "text": "Compare equipment nameplate data with specifications and approved shop drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Compare equipment nameplate data with specifications and approved shop drawings."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.4-a.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.4",
+   "text": "Inspect physical and mechanical condition.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Inspect physical and mechanical condition."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.4-a.3-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.4",
+   "text": "Verify tightness of electrical connections.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Verify tightness of electrical connections."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.4-b-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.4",
+   "text": "Electrical Tests[ per NETA ATS 7.11.2 B and values 7.11.2 D.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Electrical Tests[ per NETA ATS 7.11.2 B and values 7.11.2 D.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.4-b.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.4",
+   "text": "Determine accuracy of meters at 25, 50, 75, and 100 percent of full scale.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Determine accuracy of meters at 25, 50, 75, and 100 percent of full scale."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.4-b.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.4",
+   "text": "Calibrate watthour meters according to manufacturer's published data.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Calibrate watthour meters according to manufacturer's published data."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.4-b.4-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.4",
+   "text": "Electrically confirm that current transformer and voltage transformer secondary circuits are intact.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Electrically confirm that current transformer and voltage transformer secondary circuits are intact."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-a-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Visual and Mechanical Inspection[ per NETA ATS 7.13 A and values 7.13 C.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Visual and Mechanical Inspection[ per NETA ATS 7.13 A and values 7.13 C.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Inspect ground system for compliance with contract plans and specifications.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Inspect ground system for compliance with contract plans and specifications."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Electrical Tests[ per NETA ATS 7.13 B and values 7.13 D.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Electrical Tests[ per NETA ATS 7.13 B and values 7.13 D.]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b.1-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Perform ground-impedance measurements utilizing the fall-of-potential method.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Perform ground-impedance measurements utilizing the fall-of-potential method."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b.1-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "On systems consisting of interconnected ground rods, perform tests after interconnections are complete.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "On systems consisting of interconnected ground rods, perform tests after interconnections are complete."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b.1-s3",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "On systems consisting of a single ground rod perform tests before any wire is connected.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "On systems consisting of a single ground rod perform tests before any wire is connected."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b.1-s4",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Take measurements in normally dry weather, not less than 48 hours after rainfall.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Take measurements in normally dry weather, not less than 48 hours after rainfall."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b.1-s5",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Use a portable ground resistance tester in accordance with manufacturer's instructions to test each ground or group of grounds.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Use a portable ground resistance tester in accordance with manufacturer's instructions to test each ground or group of grounds."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b.1-s6",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Use an instrument equipped with a meter reading directly in ohms or fractions thereof to indicate the ground value of the ground rod or grounding systems under test.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Use an instrument equipped with a meter reading directly in ohms or fractions thereof to indicate the ground value of the ground rod or grounding systems under test."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Submit the measured ground resistance of each ground rod and grounding system, indicating the location of the rod and grounding system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 39,
+     "quote": "Submit the measured ground resistance of each ground rod and grounding system, indicating the location of the rod and grounding system.",
+     "continues_to_page": 40
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.5-b.2-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.5",
+   "text": "Include the test method and test setup (i.e., pin location) used to determine ground resistance and soil conditions at the time the measurements were made.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 40,
+     "quote": "Include the test method and test setup (i.e., pin location) used to determine ground resistance and soil conditions at the time the measurements were made."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.6-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.6",
+   "text": "Provide product information for all components in switchgear that need cybersecurity documentation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 40,
+     "quote": "Provide product information for all components in switchgear that need cybersecurity documentation."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.1.6-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5.1.6",
+   "text": "See Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 40,
+     "quote": "See Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.2-s1",
+   "section": "26 23 00",
+   "paragraph": "3.5.2",
+   "text": "Test each item to perform its function not less than three times.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 40,
+     "quote": "Test each item to perform its function not less than three times."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-3.5.2-s2",
+   "section": "26 23 00",
+   "paragraph": "3.5.2",
+   "text": "As an exception to requirements stated elsewhere in the contract, provide the Contracting Officer 5 working days advance notice of the dates and times for checks, settings, and tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 40,
+     "quote": "As an exception to requirements stated elsewhere in the contract, provide the Contracting Officer 5 working days advance notice of the dates and times for checks, settings, and tests."
+    }
+   ]
+  }
+ ]
+}

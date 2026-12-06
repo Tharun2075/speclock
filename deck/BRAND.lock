@@ -1,0 +1,55 @@
+{
+  "app": "kaya-ai-grand-challenge-edition-2",
+  "kind": "SELL",
+  "status": "approved",
+  "version": 1,
+  "approved_by": "chair:study-look:/Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/fable/LOOK-PICK.md",
+  "approved_at": "",
+  "method_run": "/Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/LOOK.md",
+  "lane": {
+    "accent": "#3B4A63",
+    "highlight": "#CDD175"
+  },
+  "light": {
+    "bg": "#F7F5EF",
+    "surface": "#FCFBF7",
+    "ink": "#14120F",
+    "muted": "#5C584F",
+    "line": "#8F8879",
+    "accent": "#3B4A63",
+    "tint": "#E3E7EE",
+    "highlight": "#CDD175",
+    "success": "#2F6B3E",
+    "warn": "#855A00",
+    "error": "#A3302A"
+  },
+  "dark": {
+    "bg": "#13110E",
+    "surface": "#1E1B17",
+    "ink": "#F3F0E8",
+    "muted": "#A9A397",
+    "line": "#6B655A",
+    "accent": "#C2CDE0",
+    "tint": "#252C38",
+    "highlight": "#CDD175",
+    "success": "#7FC08E",
+    "warn": "#D9AE5C",
+    "error": "#F08C80"
+  },
+  "chart": [
+    "#5B6E90",
+    "#7C8A3A",
+    "#B0624A",
+    "#6F90B8",
+    "#8A7D6A"
+  ],
+  "type": {
+    "display": "Instrument Serif",
+    "body": "Geist",
+    "mono": "Geist Mono"
+  },
+  "motion": {},
+  "print": {},
+  "allow_external": [],
+  "tolerance_de00": 1.0
+}

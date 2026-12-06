@@ -1,0 +1,76 @@
+{
+ "set": "heldout",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 1.0,
+  "extraction_precision": 0.075,
+  "compliance_accuracy": 1.0,
+  "deviation_recall": 1.0,
+  "wrong_but_confident": 0,
+  "unsure": 0,
+  "not_returned": 0,
+  "bid_trap_recall": 0.5,
+  "citation_validity": {
+   "sources_checked": 977,
+   "sources_valid": 973,
+   "rate": 0.9959
+  }
+ },
+ "cost": {
+  "tokens": 261985,
+  "usd": 1.348474,
+  "seconds": 150.7
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 12,
+    "pred": 284,
+    "recall": 1.0,
+    "precision": 0.0775
+   },
+   {
+    "gold": 4,
+    "pred": 111,
+    "recall": 1.0,
+    "precision": 0.0721
+   },
+   {
+    "gold": 16,
+    "pred": 277,
+    "recall": 1.0,
+    "precision": 0.1047
+   },
+   {
+    "gold": 4,
+    "pred": 110,
+    "recall": 1.0,
+    "precision": 0.0455
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 7,
+    "accuracy": 1.0,
+    "right": 7,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "misses": []
+   }
+  ],
+  "bids": [
+   {
+    "traps": 6,
+    "caught": 3,
+    "recall": 0.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+| Run | Extraction recall | Extraction precision | Comply/deviate/missing accuracy | Deviation recall (strict) | Surfaced deviation recall | Deviation precision (true/flagged) | Citation validity | Wrong but confident | Unsure | Bid-trap recall | Tokens | Cost | Time |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T8g-compliance (cloud) | 100% | 100% | 85% | 69% | 99% | 100% (116/116) | 100% | 2 | 61 | n/a | 904524 | $3.56 | 670s |
+
+Notes: extraction precision counts only predictions citing a page that carries gold labels (a hit on an unlabelled page is unknown, not wrong). Bid-trap recall excludes control rows (bids with nothing wrong); a control left unflagged is a true negative, reported as bid_controls in the JSON. Deviation precision = flagged deviations aligned to a gold deviates row / all findings flagged deviates (a flag on a requirement with no gold row counts as wrong). Deviation recall (strict) = gold deviations answered deviates / gold deviations. Surfaced deviation recall = gold deviations answered deviates or unsure-with-hand-off / gold deviations (never complies, missing or absent).

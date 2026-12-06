@@ -1,0 +1,30 @@
+{
+ "thresholds": {
+  "extraction_recall": {
+   "value": 0.9218,
+   "min": 0.9,
+   "pass": true
+  },
+  "compliance_accuracy": {
+   "value": 0.9333,
+   "min": 0.85,
+   "pass": true
+  },
+  "deviation_recall": {
+   "value": 0.9565,
+   "min": 0.9,
+   "pass": true
+  },
+  "bid_trap_recall": {
+   "value": 1.0,
+   "min": 0.9,
+   "pass": true
+  }
+ },
+ "cost": {
+  "tokens": 1156073,
+  "usd": 5.535938000000001,
+  "seconds": 558.3
+ },
+ "at": "2026-12-04T11:23:43Z"
+}

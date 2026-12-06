@@ -1,0 +1,306 @@
+{
+ "set": "seeded",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9225,
+  "extraction_precision": 0.7975,
+  "compliance_accuracy": 0.9333,
+  "deviation_recall": 0.9565,
+  "deviation_precision": 0.7586,
+  "deviation_flagged": 29,
+  "deviation_flagged_true": 22,
+  "deviation_flagged_on_gold_rows": 23,
+  "deviation_gold": 23,
+  "compliance_rows": 63,
+  "accuracy_by_status": {
+   "deviates": {
+    "gold": 23,
+    "right": 22,
+    "accuracy": 0.9565
+   },
+   "complies": {
+    "gold": 28,
+    "right": 25,
+    "accuracy": 0.8929
+   },
+   "missing": {
+    "gold": 12,
+    "right": 12,
+    "accuracy": 1.0
+   }
+  },
+  "wrong_but_confident": 1,
+  "unsure": 1,
+  "not_returned": 0,
+  "bid_trap_recall": null,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 3680,
+   "sources_valid": 3680,
+   "rate": 1.0
+  }
+ },
+ "cost": {
+  "tokens": 1229911,
+  "usd": 5.884886000000002,
+  "seconds": 540.3
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 376,
+    "pred": 554,
+    "pred_on_labelled_pages": 512,
+    "recall": 0.9814,
+    "precision": 0.75
+   },
+   {
+    "gold": 362,
+    "pred": 346,
+    "pred_on_labelled_pages": 304,
+    "recall": 0.8453,
+    "precision": 0.9342
+   },
+   {
+    "gold": 406,
+    "pred": 694,
+    "pred_on_labelled_pages": 607,
+    "recall": 0.9409,
+    "precision": 0.7084
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 10,
+    "accuracy": 0.9,
+    "right": 9,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 4,
+      "right": 4
+     },
+     "complies": {
+      "gold": 4,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 23 00-2.2.3-r2",
+      "reason": "submittal addresses the item but does not state short-circuit current rating",
+      "gold_text": "IEEE C37.13.",
+      "gold_quote": "IEEE C37.13",
+      "pred_quote": "a. IEEE C37.13. [120 Vac][ electrically][ manually] operated drawout, [unfused][fused], lo"
+     }
+    ]
+   },
+   {
+    "gold": 11,
+    "accuracy": 1.0,
+    "right": 11,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 5
+     },
+     "deviates": {
+      "gold": 4,
+      "right": 4
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 10,
+    "accuracy": 0.9,
+    "right": 9,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.75,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 3,
+      "right": 3
+     },
+     "complies": {
+      "gold": 5,
+      "right": 4
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "26 33 53-2.3.2-r1",
+      "reason": "FCC standard: requires FCC Part 15, Subclass B, Class A, submittal states FCC Part 15, Class A (The submittal omits Subclass B, which may be only an abbreviatio",
+      "gold_text": "Provide a UPS that complies with and is labeled compliant, with FCC Part 15, Subclass B, C",
+      "gold_quote": "FCC Part 15, Class A",
+      "pred_quote": "Provide a UPS that complies with and is labeled compliant, with FCC Part 15,"
+     }
+    ]
+   },
+   {
+    "gold": 10,
+    "accuracy": 0.8,
+    "right": 8,
+    "wrong": 2,
+    "wrong_but_confident": 1,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 3,
+    "deviation_recall": 0.75,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 4,
+      "right": 3
+     },
+     "complies": {
+      "gold": 4,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 33 53-2.4.6-r1",
+      "reason": "the submittal does not address this requirement (Only output voltage stated (and inconsistent); input voltage not stated.)",
+      "gold_text": "Voltage [208][240][480][_____] volts line-to-line.",
+      "gold_quote": "208 volts line-to-line",
+      "pred_quote": "a. Voltage [208][240][480][_____] volts line-to-line."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 33 53-2.8.2-r12",
+      "reason": "the submittal does not address this requirement (Page 1 describes automatic bypass behavior but gives no manual control for transferring load to and from the st",
+      "gold_text": "Transfer to bypass does not take place under these conditions: 100 percent stepload; and, ",
+      "gold_quote": "Transfer to bypass does not take place for 100 percent stepload or loss or return of input",
+      "pred_quote": "i. Transfer load to and from static bypass circuit."
+     }
+    ]
+   },
+   {
+    "gold": 11,
+    "accuracy": 1.0,
+    "right": 11,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 5
+     },
+     "deviates": {
+      "gold": 4,
+      "right": 4
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 11,
+    "accuracy": 1.0,
+    "right": 11,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 8,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 4,
+      "right": 4
+     },
+     "complies": {
+      "gold": 5,
+      "right": 5
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": []
+   }
+  ],
+  "bids": []
+ }
+}

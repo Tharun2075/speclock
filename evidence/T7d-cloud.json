@@ -1,0 +1,572 @@
+{
+ "set": "heldout4",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9706,
+  "extraction_precision": 0.2269,
+  "compliance_accuracy": 0.7396,
+  "deviation_recall": 0.6,
+  "deviation_caught": 24,
+  "deviation_surfaced": 38,
+  "surfaced_deviation_recall": 0.95,
+  "deviation_precision": 0.48,
+  "deviation_flagged": 50,
+  "deviation_flagged_true": 24,
+  "deviation_flagged_on_gold_rows": 25,
+  "deviation_gold": 40,
+  "compliance_rows": 96,
+  "accuracy_by_status": {
+   "complies": {
+    "gold": 48,
+    "right": 39,
+    "accuracy": 0.8125
+   },
+   "deviates": {
+    "gold": 40,
+    "right": 24,
+    "accuracy": 0.6
+   },
+   "missing": {
+    "gold": 8,
+    "right": 8,
+    "accuracy": 1.0
+   }
+  },
+  "wrong_but_confident": 1,
+  "unsure": 19,
+  "not_returned": 4,
+  "bid_trap_recall": null,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 6599,
+   "sources_valid": 6599,
+   "rate": 1.0
+  }
+ },
+ "cost": {
+  "tokens": 2499272,
+  "usd": 11.583007999999996,
+  "seconds": 974.7
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 21,
+    "pred": 374,
+    "pred_on_labelled_pages": 80,
+    "recall": 1.0,
+    "precision": 0.3
+   },
+   {
+    "gold": 17,
+    "pred": 660,
+    "pred_on_labelled_pages": 117,
+    "recall": 0.9412,
+    "precision": 0.1966
+   },
+   {
+    "gold": 20,
+    "pred": 1103,
+    "pred_on_labelled_pages": 150,
+    "recall": 1.0,
+    "precision": 0.1467
+   },
+   {
+    "gold": 17,
+    "pred": 257,
+    "pred_on_labelled_pages": 87,
+    "recall": 0.9412,
+    "precision": 0.2644
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 12,
+    "accuracy": 0.75,
+    "right": 9,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 2,
+    "deviation_recall": 0.4,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.3333,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 6,
+      "right": 6
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 2
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 21 23-2.3.4.3-r1",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 21 23-2.3.3.6-r2; check whether it also affects this requirement",
+      "gold_text": "Incorporate maintenance free, permanently lubricated and sealed bearings in the pump beari",
+      "gold_quote": "* Sealed, permanently lubricated bearings are an option; the standard frame is regreasable",
+      "pred_quote": "Incorporate maintenance free, permanently lubricated and sealed bearings"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 21 23-2.3.4.4-r3",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 21 23-2.3.6-r1; check whether it also affects this requirement",
+      "gold_text": "Seal assembly must be rated up to 107 degrees C 225 degrees F.",
+      "gold_quote": "Seal temperature rating 200 deg F (93 deg C)",
+      "pred_quote": "Seal assembly must be rated up to"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 21 23-2.3.4.1-r1",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 21 23-2.3.6-r1; check whether it also affects this requirement",
+      "gold_text": "Provide radially split pump casing ASTM A48/A48M Class 30 cast iron",
+      "gold_quote": "Casing material ASTM A48 Class 25 cast iron",
+      "pred_quote": "Provide radially split pump casing ASTM A48/A48M Class 30 cast iron"
+     }
+    ]
+   },
+   {
+    "gold": 12,
+    "accuracy": 0.8333,
+    "right": 10,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 4,
+    "deviation_recall": 0.8,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 10,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 0.4,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 5,
+      "right": 4
+     },
+     "complies": {
+      "gold": 6,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "23 21 23-2.3.6.1-r1",
+      "reason": "working pressure: requires 1204 kPa, submittal states Working pressure at 107 deg C 8.6 bar (8.6 bar = 860 kPa, below 1204 kPa.)",
+      "gold_text": "Provide pump casing complying with ASTM A48/A48M Class 30 cast iron,",
+      "gold_quote": "Casing material ASTM A48 Class 30 cast iron",
+      "pred_quote": "Provide ASTM A48/A48M Class 30 or ASTM A159 cast iron pump casing,"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 21 23-2.3.3.1-r1",
+      "reason": "flanges: submittal states ASME B16.1 Class 125, a qualified value, while the spec requires ASME B16.1",
+      "gold_text": "kPa [175][_____] psig working pressure with integral cast iron flanges drilled for ASME B1",
+      "gold_quote": "Working pressure at 107 deg C 8.6 bar",
+      "pred_quote": "Provide pump casing complying with ASTM A48/A48M Class 30 cast iron, suitable for [1204][_"
+     }
+    ]
+   },
+   {
+    "gold": 12,
+    "accuracy": 0.8333,
+    "right": 10,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 3,
+    "deviation_recall": 0.6,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 9,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.3333,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 5,
+      "right": 3
+     },
+     "complies": {
+      "gold": 6,
+      "right": 6
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 64 10-2.5.3.1-r14",
+      "reason": "evidence depends on a document that was not supplied: Note 1: Cooler heater is an optional item and is not included in the base unit.",
+      "gold_text": "Evaporator must be provided with electric freeze protection type.",
+      "gold_quote": "Note 1: Cooler heater is an optional item and is not included in the base unit.",
+      "pred_quote": "Evaporator must be provided with electric freeze protection type."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 64 10-2.6.12-r11",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 64 10-2.5.3.1-r13; check whether it also affects this requirement",
+      "gold_text": "velocity not less than 0.91 m/s 3 fps and not more than 3.7 m/s 12 fps and a fouling facto",
+      "gold_quote": "Max cooler water velocity 4.1 m/s",
+      "pred_quote": "Performance must be based on water velocities not less than 0.91 m/s 3 fps nor more than 3"
+     }
+    ]
+   },
+   {
+    "gold": 12,
+    "accuracy": 0.8333,
+    "right": 10,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 4,
+    "deviation_recall": 0.8,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 8,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 5,
+      "right": 4
+     },
+     "complies": {
+      "gold": 6,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 64 10-2.6.4.7-r3",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "In addition, the following points must be overridable via the network interface: a. Unit S",
+      "gold_quote": "Note 2: Network start/stop is read-only without the optional BAS control kit.",
+      "pred_quote": "a. Unit Start/Stop"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 64 10-2.6.4-r2",
+      "reason": "model could not decide with enough confidence",
+      "gold_text": "Controls package must contain as a minimum a digital display, an on-auto-off switch,",
+      "gold_quote": "The unit panel carries a digital display and a three-position off-auto-on switch.",
+      "pred_quote": "Controls package must contain as a minimum a digital display, an on-auto-off switch,[ moto"
+     }
+    ]
+   },
+   {
+    "gold": 12,
+    "accuracy": 0.6667,
+    "right": 8,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 2,
+    "deviation_recall": 0.4,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.8,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 5,
+      "right": 2
+     },
+     "complies": {
+      "gold": 6,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 32 15-2.30.2-r23",
+      "reason": "submittal addresses the item but does not state voltage adjustment to rated",
+      "gold_text": "from 90 to 110 percent of the rated voltage over the steady state load range of 0 to 100 p",
+      "gold_quote": "Voltage adjustment range 95 to 105 % of rated",
+      "pred_quote": "(2) Adjust a regulated phase voltage (line-to-neutral) to rated voltage."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 32 15-2.16.1-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Submit certification stating that the flywheel has been statically and dynamically balance",
+      "gold_quote": "Note 2: A flywheel overspeed test certificate is available as an option only.",
+      "pred_quote": "Submit certification stating that the flywheel has been statically and"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 32 15-2.27-r1",
+      "reason": "steel base skid mounted base tank is built of welded steel plate meets steel base (A welded steel skid base tank is stated.)",
+      "gold_text": "3/16 inch steel plate with welded joints and necessary stiffeners on exterior of tank.",
+      "gold_quote": "Base tank plate 4 mm steel",
+      "pred_quote": "Provide a steel base."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 32 15-2.22.3-r4",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 32 15-2.22.2-r4; check whether it also affects this requirement",
+      "gold_text": "throughout a temperature range of minus 20 to plus 65 degrees C minus 4 to 158 degrees F i",
+      "gold_quote": "Instrument temp range -10 to 160 deg F",
+      "pred_quote": "Instrument accuracy less than 98 percent for"
+     }
+    ]
+   },
+   {
+    "gold": 12,
+    "accuracy": 0.6667,
+    "right": 8,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 2,
+    "deviation_recall": 0.4,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 5,
+      "right": 2
+     },
+     "complies": {
+      "gold": 6,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 32 15-2.16.2-r2",
+      "reason": "conflicting single phase 25% load voltage imbalance values in the submittal: 4 % at 25 % load, within the limits of the contract specification; required max 3 p",
+      "gold_text": "the maximum simultaneous difference in line-to-neutral voltage between the phases must not",
+      "gold_quote": "1-phase load V imbalance 4 % at 25 % load",
+      "pred_quote": "the maximum simultaneous difference in line-to-neutral voltage between the"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 32 15-2.30.2-r23",
+      "reason": "submittal addresses the item but does not state adjust to rated voltage",
+      "gold_text": "from 90 to 110 percent of the rated voltage over the steady state load range of 0 to 100 p",
+      "gold_quote": "Voltage adjustment 90 to 110 % of rated",
+      "pred_quote": "(2) Adjust a regulated phase voltage (line-to-neutral) to rated voltage."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 32 15-2.6.4-r20",
+      "reason": "evidence depends on a document that was not supplied: Note 2: The critical low level shutoff float switch is a dealer-installed option and is not included.",
+      "gold_text": "Critical low level float switch which must activate at 5 percent of normal liquid level mu",
+      "gold_quote": "Note 2: The critical low level shutoff float switch is a dealer-installed option and is no",
+      "pred_quote": "(1) Critical low level float switch which must activate at 5 percent"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 32 15-2.22.3-r4",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 32 15-2.22.2-r4; check whether it also affects this requirement",
+      "gold_text": "throughout a temperature range of minus 20 to plus 65 degrees C minus 4 to 158 degrees F i",
+      "gold_quote": "Instrument temp range 0 to 140 deg F",
+      "pred_quote": "Instrument accuracy less than 98 percent for"
+     }
+    ]
+   },
+   {
+    "gold": 12,
+    "accuracy": 0.6667,
+    "right": 8,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 2,
+    "deviation_gold": 5,
+    "deviation_caught": 3,
+    "deviation_recall": 0.6,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.8,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 6,
+      "right": 4
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 36 23-2.1-r15",
+      "reason": "submittal addresses the item but does not state rating at 480 VAC",
+      "gold_text": "Minimum UL listed close and withstand ratings at 208 VAC [480 VAC] must be 30 [42] [65]",
+      "gold_quote": "Withstand rating, 208 VAC 42 kA close-on and withstand",
+      "pred_quote": "close and withstand ratings at 208 VAC [480 VAC] must be 30 [42] [65]"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Operating ambient temperature range:-[-4][_____] to [40][_____] degrees C [40][_____] to ["
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Operating altitude: Sea level to 1,000 meters 3,300 ft."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 36 23-2.1.8-r1",
+      "reason": "conflicting contact rating values in the submittal: 5 A at 250 VAC *, rated 1 A at 30 VDC; required 5 A at 250 VAC/30 VDC minimum",
+      "gold_text": "isolated normally open contact that is rated 5 A at 250 VAC/30 VDC minimum.",
+      "gold_quote": "* Engine start contacts are rated 1 A at 30 VDC; 5 A applies at 250 VAC only.",
+      "pred_quote": "Provide [1][2][3][4] isolated normally closed and [1][2][3][4] isolated normally open cont"
+     }
+    ]
+   },
+   {
+    "gold": 12,
+    "accuracy": 0.6667,
+    "right": 8,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 2,
+    "deviation_gold": 5,
+    "deviation_caught": 4,
+    "deviation_recall": 0.8,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 5,
+      "right": 4
+     },
+     "complies": {
+      "gold": 6,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Operating altitude: Sea level to 1,000 meters 3,300 ft."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Operating relative humidity: 0 to 90 percent, without condensation."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 36 23-2.1.1-r3",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 36 23-2.1.3-r3; check whether it also affects this requirement",
+      "gold_text": "Provide sensing circuit with adjustable dropout, 75-98 percent of nominal value and adjust",
+      "gold_quote": "Voltage pickup 84-89 pct",
+      "pred_quote": "Provide sensing circuit with adjustable dropout,"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 36 23-2.1-r23",
+      "reason": "conflicting service entrance rated with integrated breaker and ATS values in the submittal: service entrance rated automatic transfer switch, integrated load ce",
+      "gold_text": "Service Entrance Rated. Provide an integrated circuit breaker and automatic transfer switc",
+      "gold_quote": "An integrated load center with a circuit breaker makes the switch the service disconnect f",
+      "pred_quote": "l. Service Entrance Rated. Provide an integrated circuit breaker and"
+     }
+    ]
+   }
+  ],
+  "bids": []
+ }
+}

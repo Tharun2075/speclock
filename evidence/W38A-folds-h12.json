@@ -1,0 +1,412 @@
+[
+ {
+  "pair": "h12-s01-submittal",
+  "pi": 2,
+  "req": "23 52 16-2.1-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.E Burner assembly design pressure shall be not less than 314 psi."
+ },
+ {
+  "pair": "h12-s01-submittal",
+  "pi": 5,
+  "req": "23 52 16-2.1-r6",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.H Economizer operating weight shall not exceed 3316 lb."
+ },
+ {
+  "pair": "h12-s01-submittal",
+  "pi": 11,
+  "req": "23 52 16-2.1-r12",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.P Burner assembly wall thickness minimum 4.39 in."
+ },
+ {
+  "pair": "h12-s02-submittal",
+  "pi": 18,
+  "req": "26 13 00-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": true,
+  "quote": "Lifting frame flow rate shall be not less than 211 GPM"
+ },
+ {
+  "pair": "h12-s02-submittal",
+  "pi": 19,
+  "req": "26 13 00-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Door interlock service clearance shall be not less than 38 in"
+ },
+ {
+  "pair": "h12-s02-submittal",
+  "pi": 21,
+  "req": "26 13 00-2.9-r6",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Cable termination operating weight shall not exceed 3747 lb"
+ },
+ {
+  "pair": "h12-s03-submittal",
+  "pi": 11,
+  "req": "26 09 23-2.2.N-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Dimming module coil face velocity shall not exceed 333 fpm."
+ },
+ {
+  "pair": "h12-s04-submittal",
+  "pi": 19,
+  "req": "21 30 00-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Base plate airflow shall be not less than 4897 CFM"
+ },
+ {
+  "pair": "h12-s04-submittal",
+  "pi": 20,
+  "req": "21 30 00-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": true,
+  "quote": "Jockey pump coil face velocity shall be no more than 298 fpm"
+ },
+ {
+  "pair": "h12-s05-submittal",
+  "pi": 3,
+  "req": "23 34 23-2.1-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.D Fan wheel full-load current shall not exceed 205 A."
+ },
+ {
+  "pair": "h12-s05-submittal",
+  "pi": 5,
+  "req": "23 34 23-2.1-r6",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.F Wind band seasonal efficiency minimum 111.2 %."
+ },
+ {
+  "pair": "h12-s05-submittal",
+  "pi": 12,
+  "req": "23 34 23-2.1-r13",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.M Bird screen rated capacity shall be not less than 117 MBH."
+ },
+ {
+  "pair": "h12-s06-submittal",
+  "pi": 2,
+  "req": "28 16 00-2.2.D-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Siren driver full-load current maximum 79 A."
+ },
+ {
+  "pair": "h12-s06-submittal",
+  "pi": 7,
+  "req": "28 16 00-2.2.K-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Motion detector coil face velocity shall not exceed 507 fpm."
+ },
+ {
+  "pair": "h12-s06-submittal",
+  "pi": 12,
+  "req": "28 16 00-2.2.R-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Battery backup static pressure drop maximum 1.1 in. w.g.."
+ },
+ {
+  "pair": "h12-s07-submittal",
+  "pi": 3,
+  "req": "22 11 19-2.2.F-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.F Check module service clearance shall be at least 71 in."
+ },
+ {
+  "pair": "h12-s07-submittal",
+  "pi": 4,
+  "req": "22 11 19-2.2.G-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.G Shutoff valve service clearance minimum 46 in."
+ },
+ {
+  "pair": "h12-s09-submittal",
+  "pi": 16,
+  "req": "23 52 16-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Casing panel coil face velocity shall be no more than 401 fpm"
+ },
+ {
+  "pair": "h12-s09-submittal",
+  "pi": 19,
+  "req": "23 52 16-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Feedwater pump airflow shall be not less than 2940 CFM"
+ },
+ {
+  "pair": "h12-s09-submittal",
+  "pi": 21,
+  "req": "23 52 16-2.9-r6",
+  "aligned": true,
+  "gold_status": "deviates",
+  "trap": "addendum",
+  "any_deviates_link": true,
+  "quote": "Burner assembly full-load current shall not exceed 173 A"
+ },
+ {
+  "pair": "h12-s10-submittal",
+  "pi": 18,
+  "req": "26 13 00-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Grounding switch static pressure drop shall be no more than 1.7 in. w.g."
+ },
+ {
+  "pair": "h12-s10-submittal",
+  "pi": 20,
+  "req": "26 13 00-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Cable termination operating weight shall not exceed 3353 lb"
+ },
+ {
+  "pair": "h12-s12-submittal",
+  "pi": 1,
+  "req": "21 30 00-2.2.B-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.B Pump casing flow rate shall be not less than 653 GPM."
+ },
+ {
+  "pair": "h12-s12-submittal",
+  "pi": 6,
+  "req": "21 30 00-2.2.H-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.H Controller panel sound level shall be no more than 65 dB(A)."
+ },
+ {
+  "pair": "h12-s12-submittal",
+  "pi": 8,
+  "req": "21 30 00-2.2.J-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.J Relief valve airflow shall be at least 4365 CFM."
+ },
+ {
+  "pair": "h12-s13-submittal",
+  "pi": 18,
+  "req": "23 34 23-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Bird screen full-load current shall be no more than 19 A"
+ },
+ {
+  "pair": "h12-s13-submittal",
+  "pi": 19,
+  "req": "23 34 23-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Belt guard sound level shall be no more than 53 dB(A)"
+ },
+ {
+  "pair": "h12-s14-submittal",
+  "pi": 16,
+  "req": "28 16 00-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Motion detector wall thickness shall be at least 3.57 in"
+ },
+ {
+  "pair": "h12-s14-submittal",
+  "pi": 18,
+  "req": "28 16 00-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Battery backup wall thickness shall be not less than 4.23 in"
+ },
+ {
+  "pair": "h12-s15-submittal",
+  "pi": 20,
+  "req": "22 11 19-2.9-r6",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Test cock design life shall be at least 34 years"
+ },
+ {
+  "pair": "h12-s16-submittal",
+  "pi": 15,
+  "req": "22 13 29-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Pump impeller wall thickness shall be at least 2.42 in"
+ },
+ {
+  "pair": "h12-s17-submittal",
+  "pi": 14,
+  "req": "23 52 16-2.2.Q-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.Q Steam drum rated capacity minimum 66 MBH."
+ },
+ {
+  "pair": "h12-s19-submittal",
+  "pi": 19,
+  "req": "26 09 23-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Status display flow rate minimum 351 GPM"
+ },
+ {
+  "pair": "h12-s20-submittal",
+  "pi": 15,
+  "req": "21 30 00-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Pump casing static pressure drop shall not exceed 1.9 in. w.g."
+ },
+ {
+  "pair": "h12-s20-submittal",
+  "pi": 18,
+  "req": "21 30 00-2.9-r5",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Suction gauge coil face velocity shall be no more than 286 fpm"
+ },
+ {
+  "pair": "h12-s22-submittal",
+  "pi": 16,
+  "req": "28 16 00-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Zone expander design life shall be at least 19 years"
+ },
+ {
+  "pair": "h12-s23-submittal",
+  "pi": 15,
+  "req": "22 11 19-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Shutoff valve wall thickness minimum 3.50 in"
+ },
+ {
+  "pair": "h12-s24-submittal",
+  "pi": 18,
+  "req": "22 13 29-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Vent connection rated capacity shall be not less than 110 MBH"
+ },
+ {
+  "pair": "h12-s24-submittal",
+  "pi": 19,
+  "req": "22 13 29-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Check valve flow rate shall be not less than 78 GPM"
+ },
+ {
+  "pair": "h12-s24-submittal",
+  "pi": 20,
+  "req": "22 13 29-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Discharge elbow seasonal efficiency shall be at least 96.3 %"
+ },
+ {
+  "pair": "h12-s24-submittal",
+  "pi": 21,
+  "req": "22 13 29-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Float switch seasonal efficiency shall be not less than 110.8 %"
+ }
+]

@@ -1,0 +1,144 @@
+{
+ "set": "d12",
+ "seed": 2812041,
+ "n_submittals": 24,
+ "n_dev": 7,
+ "n_rows": 20,
+ "model_prefix": "QD",
+ "topics": [
+  {
+   "sec": "23 36 00",
+   "title": "Air Terminal Units",
+   "nouns": [
+    "supply damper",
+    "reheat coil",
+    "inlet sensor",
+    "actuator",
+    "silencer plenum",
+    "control board",
+    "airflow station",
+    "casing"
+   ]
+  },
+  {
+   "sec": "22 11 23",
+   "title": "Domestic Water Booster Pumps",
+   "nouns": [
+    "booster pump",
+    "VFD drive",
+    "suction header",
+    "pressure tank",
+    "check valve",
+    "control panel",
+    "motor",
+    "base frame"
+   ]
+  },
+  {
+   "sec": "26 32 13",
+   "title": "Standby Engine Generators",
+   "nouns": [
+    "generator set",
+    "fuel tank",
+    "radiator",
+    "batteries",
+    "exhaust silencer",
+    "transfer switch",
+    "governor",
+    "enclosure"
+   ]
+  },
+  {
+   "sec": "23 57 00",
+   "title": "Heat Exchangers",
+   "nouns": [
+    "plate pack",
+    "frame",
+    "gasket set",
+    "inlet nozzle",
+    "outlet nozzle",
+    "support leg",
+    "insulation jacket",
+    "drain valve"
+   ]
+  },
+  {
+   "sec": "27 41 16",
+   "title": "Conference Room Audio Systems",
+   "nouns": [
+    "ceiling speaker",
+    "amplifier",
+    "mixer",
+    "microphone",
+    "DSP unit",
+    "wall plate",
+    "rack",
+    "cabling"
+   ]
+  },
+  {
+   "sec": "21 13 13",
+   "title": "Wet-Pipe Sprinkler Risers",
+   "nouns": [
+    "riser assembly",
+    "flow switch",
+    "alarm check valve",
+    "pressure gauge",
+    "drain assembly",
+    "hanger set",
+    "sprinkler head",
+    "FDC connection"
+   ]
+  },
+  {
+   "sec": "33 46 00",
+   "title": "Subdrainage Sump Systems",
+   "nouns": [
+    "sump basin",
+    "sump pump",
+    "level float",
+    "discharge pipe",
+    "alarm panel",
+    "basin cover",
+    "backflow valve",
+    "pump rail"
+   ]
+  },
+  {
+   "sec": "12 24 00",
+   "title": "Motorized Window Shades",
+   "nouns": [
+    "shade tube",
+    "roller motor",
+    "bottom bar",
+    "fabric roll",
+    "bracket set",
+    "limit switch",
+    "controller",
+    "fascia"
+   ]
+  }
+ ],
+ "projects": [
+  "Harbor View Medical Annex",
+  "Cedar Ridge Training Center",
+  "North Quay Operations Hall",
+  "Willow Creek Tower B",
+  "Granite Point Clinic",
+  "Ironbridge Logistics Depot"
+ ],
+ "makers": [
+  "Alderwick",
+  "Brantmoor",
+  "Calderfen",
+  "Dunmarrow",
+  "Eskerton",
+  "Farrowdale",
+  "Garthwick",
+  "Holmsey",
+  "Ivelstone",
+  "Jarrowby",
+  "Kettlemoor",
+  "Lanthorn"
+ ]
+}

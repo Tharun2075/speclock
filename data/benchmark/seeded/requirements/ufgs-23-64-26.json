@@ -1,0 +1,4910 @@
+{
+ "doc": "ufgs-23-64-26",
+ "section": "23 64 26",
+ "method": "pdftotext -layout draft, see HANDCHECK.md",
+ "count": 376,
+ "requirements": [
+  {
+   "id": "23 64 26-2.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.1",
+   "text": "Provide the water systems having the minimum service (design) temperature-pressure rating indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 16,
+     "quote": "Provide the water systems having the minimum service (design) temperature-pressure rating indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.1-s2",
+   "section": "23 64 26",
+   "paragraph": "2.1",
+   "text": "Provision of the piping systems, including materials, installation, workmanship, fabrication, assembly, erection, examination, inspection, and testing must be in accordance with the required and advisory provisions of ASME B31.9 except as modified or supplemented by this specification section or design drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 16,
+     "quote": "Provision of the piping systems, including materials, installation, workmanship, fabrication, assembly, erection, examination, inspection, and testing must be in accordance with the required and advisory provisions of ASME B31.9 except as modified or supplemented by this specification section or design drawings."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.1-s3",
+   "section": "23 64 26",
+   "paragraph": "2.1",
+   "text": "This specification section covers the water systems piping which is located within, on, and adjacent to building(s) within the building(s) 1.66 meter 5 foot line and for connections aboveground to cooling towers or air-cooled chillers.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 16,
+     "quote": "This specification section covers the water systems piping which is located within, on, and adjacent to building(s) within the building(s) 1.66 meter 5 foot line and for connections aboveground to cooling towers or air-cooled chillers.",
+     "continues_to_page": 17
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.2",
+   "text": "Provide steel piping with a minimum ANSI/ASME Class 125 service rating, which for 66 degrees C the pressure rating is 1207 kPa 150 degrees F, the pressure rating is 175 psig.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Provide steel piping with a minimum ANSI/ASME Class 125 service rating, which for 66 degrees C the pressure rating is 1207 kPa 150 degrees F, the pressure rating is 175 psig."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.2.1",
+   "text": "Steel pipe, conform to ASTM A53/A53M, Schedule [40][80], Type E or S, Grades A or B.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Steel pipe, conform to ASTM A53/A53M, Schedule [40][80], Type E or S, Grades A or B."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.2.2",
+   "text": "Piping and fittings 25 mm 1 inch and smaller must have threaded connections.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Piping and fittings 25 mm 1 inch and smaller must have threaded connections."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.2.2",
+   "text": "Piping and fittings larger than 25 mm 1 inch and smaller than 80 mm 3 inches may have either threaded[, grooved,] or welded connections.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Piping and fittings larger than 25 mm 1 inch and smaller than 80 mm 3 inches may have either threaded[, grooved,] or welded connections."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2-s3",
+   "section": "23 64 26",
+   "paragraph": "2.2.2",
+   "text": "Piping and fittings 80 mm 3 inches and larger may have[ grooved,] welded, or flanged connections.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Piping and fittings 80 mm 3 inches and larger may have[ grooved,] welded, or flanged connections."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2-s4",
+   "section": "23 64 26",
+   "paragraph": "2.2.2",
+   "text": "The manufacturer of each fitting must be permanently identified on the body of the fitting in accordance with MSS SP-25.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "The manufacturer of each fitting must be permanently identified on the body of the fitting in accordance with MSS SP-25."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.1",
+   "text": "Use threaded valves and pipe connections conforming to ASME B1.20.1.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Use threaded valves and pipe connections conforming to ASME B1.20.1."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.1-s2",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.1",
+   "text": "Use threaded fittings conforming to ASME B16.3.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Use threaded fittings conforming to ASME B16.3."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.1-s3",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.1",
+   "text": "Use threaded unions conforming to ASME B16.39.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Use threaded unions conforming to ASME B16.39."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.1-s4",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.1",
+   "text": "Use threaded pipe nipples conforming to ASTM A733.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Use threaded pipe nipples conforming to ASTM A733."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.2",
+   "text": "Flanges must conform to ASME B16.1, Class 125.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Flanges must conform to ASME B16.1, Class 125."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.2",
+   "text": "Gaskets must be nonasbestos compressed material in accordance with ASME B16.21, 1.59 mm 1/16 inch thickness, full face or self-centering flat ring type.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 17,
+     "quote": "Gaskets must be nonasbestos compressed material in accordance with ASME B16.21, 1.59 mm 1/16 inch thickness, full face or self-centering flat ring type.",
+     "continues_to_page": 18
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.2-s3",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.2",
+   "text": "These gaskets must contain aramid fibers bonded with styrene butadeine rubber (SBR) or nitrile butadeine rubber (NBR).",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "These gaskets must contain aramid fibers bonded with styrene butadeine rubber (SBR) or nitrile butadeine rubber (NBR)."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.2-s4",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.2",
+   "text": "Bolts, nuts, and bolt patterns must conform to ASME B16.1.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Bolts, nuts, and bolt patterns must conform to ASME B16.1."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.3",
+   "text": "Welded valves and pipe connections (both butt-welds and socket-welds types) must conform to ASME B31.9.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Welded valves and pipe connections (both butt-welds and socket-welds types) must conform to ASME B31.9."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.3",
+   "text": "Butt-welded fittings must conform to ASME B16.9.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Butt-welded fittings must conform to ASME B16.9."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.3-s3",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.3",
+   "text": "Socket-welded fittings must conform to ASME B16.11.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Socket-welded fittings must conform to ASME B16.11."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.3-s4",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.3",
+   "text": "Identify welded fittings with the appropriate grade and marking symbol.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Identify welded fittings with the appropriate grade and marking symbol."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s1",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Rigid grooved mechanical connections may only be used in serviceable aboveground locations where the temperature of the circulating medium does not exceed 110 degrees C 230 degrees F.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Rigid grooved mechanical connections may only be used in serviceable aboveground locations where the temperature of the circulating medium does not exceed 110 degrees C 230 degrees F."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s2",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Use flexible grooved connections only as a flexible connector with grooved pipe system.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Use flexible grooved connections only as a flexible connector with grooved pipe system."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s3",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Unless otherwise specified, grooved piping components must meet the corresponding criteria specified for the similar welded, flanged, or threaded component specified herein.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Unless otherwise specified, grooved piping components must meet the corresponding criteria specified for the similar welded, flanged, or threaded component specified herein."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s4",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Each grooved mechanical joint must be a system, including coupling housing, gasket, fasteners, all furnished by the same manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Each grooved mechanical joint must be a system, including coupling housing, gasket, fasteners, all furnished by the same manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s5",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Joint installation must be in compliance with joint manufacturer's written instructions.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Joint installation must be in compliance with joint manufacturer's written instructions."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s6",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Use fitting and coupling houses of malleable iron conforming to ASTM A47/A47M, Grade 32510; ductile iron conforming to ASTM A536, Grade 65-45-12; or steel conforming ASTM A106/A106M, Grade B or ASTM A53/A53M.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Use fitting and coupling houses of malleable iron conforming to ASTM A47/A47M, Grade 32510; ductile iron conforming to ASTM A536, Grade 65-45-12; or steel conforming ASTM A106/A106M, Grade B or ASTM A53/A53M."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s7",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Use gaskets of molded synthetic rubber with central cavity, pressure responsive configuration and conforming to ASTM D2000 Grade No. 2CA615A15B44F17Z for circulating medium up to 110 degrees C 230 degrees F or Grade No.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Use gaskets of molded synthetic rubber with central cavity, pressure responsive configuration and conforming to ASTM D2000 Grade No. 2CA615A15B44F17Z for circulating medium up to 110 degrees C 230 degrees F or Grade No."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s8",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "M3BA610A15B44Z for circulating medium up to 93 degrees C 200 degrees F.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "M3BA610A15B44Z for circulating medium up to 93 degrees C 200 degrees F."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s9",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Grooved mechanical connections must conform to AWWA C606.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Grooved mechanical connections must conform to AWWA C606."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s10",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Coupling nuts and bolts must be steel and must conform to ASTM A183.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Coupling nuts and bolts must be steel and must conform to ASTM A183."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s11",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Pipe connections and fittings must be the product of the same manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Pipe connections and fittings must be the product of the same manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.4-s12",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.4",
+   "text": "Provide joint installation be in compliance with joint manufacturer's written instructions.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Provide joint installation be in compliance with joint manufacturer's written instructions."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.5-s1",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.5",
+   "text": "Provide ASTM F1545 compliant dielectric waterways with a water impervious insulation barrier capable of limiting galvanic current to 1 percent of short circuit current in a corresponding bimetallic joint.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Provide ASTM F1545 compliant dielectric waterways with a water impervious insulation barrier capable of limiting galvanic current to 1 percent of short circuit current in a corresponding bimetallic joint."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.5-s2",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.5",
+   "text": "When dry, insulation barrier must be able to withstand a 600-volt breakdown test.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "When dry, insulation barrier must be able to withstand a 600-volt breakdown test."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.5-s3",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.5",
+   "text": "Provide dielectric waterways constructed of galvanized steel and have threaded end connections to match connecting piping.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Provide dielectric waterways constructed of galvanized steel and have threaded end connections to match connecting piping."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.5-s4",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.5",
+   "text": "Provide dielectric waterways suitable for the required operating pressures and temperatures.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Provide dielectric waterways suitable for the required operating pressures and temperatures."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.2.2.5-s5",
+   "section": "23 64 26",
+   "paragraph": "2.2.2.5",
+   "text": "Provide dielectric flanges with the same pressure ratings as standard flanges and provide complete electrical isolation between connecting pipe [and][or] equipment as described herein for dielectric waterways.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Provide dielectric flanges with the same pressure ratings as standard flanges and provide complete electrical isolation between connecting pipe [and][or] equipment as described herein for dielectric waterways."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.3",
+   "text": "Requirements for stainless steel piping are listed in Section 40 05 13 PIPELINES, LIQUID PROCESS PIPING.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 18,
+     "quote": "Requirements for stainless steel piping are listed in Section 40 05 13 PIPELINES, LIQUID PROCESS PIPING.",
+     "continues_to_page": 19
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.4.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.4.1",
+   "text": "Polypropylene pipe must be Schedule 40, copolymer, and must meet ASTM F2389 and NSF/ANSI 14.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Polypropylene pipe must be Schedule 40, copolymer, and must meet ASTM F2389 and NSF/ANSI 14."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.4.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.4.2",
+   "text": "Fittings must meet ASTM F2389 and NSF/ANSI 14 and must be NSF listed for the service intended.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Fittings must meet ASTM F2389 and NSF/ANSI 14 and must be NSF listed for the service intended."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.4.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.4.2",
+   "text": "Plastic pipe, fittings, and solvent cement must bear the NSF seal \"NSF-PW.\"",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Plastic pipe, fittings, and solvent cement must bear the NSF seal \"NSF-PW.\""
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.4.2-s3",
+   "section": "23 64 26",
+   "paragraph": "2.4.2",
+   "text": "Polypropylene fittings must conform to dimensional requirements of Schedule 40.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Polypropylene fittings must conform to dimensional requirements of Schedule 40."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.4.2-s4",
+   "section": "23 64 26",
+   "paragraph": "2.4.2",
+   "text": "Provide a factory applied UV resistant coating to polypropylene piping that will be exposed to UV light.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Provide a factory applied UV resistant coating to polypropylene piping that will be exposed to UV light."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5-s1",
+   "section": "23 64 26",
+   "paragraph": "2.5",
+   "text": "Provide copper tubing and fittings with a minimum ANSI/ASME Class 125 service rating, which for 66 degrees C, the pressure rating is 1207 kPa 150 degrees F, the pressure rating is 175 psig.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Provide copper tubing and fittings with a minimum ANSI/ASME Class 125 service rating, which for 66 degrees C, the pressure rating is 1207 kPa 150 degrees F, the pressure rating is 175 psig."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.5.1",
+   "text": "Use copper tube conforming to ASTM B88M ASTM B88, Type L or M for aboveground tubing, and Type K for buried tubing.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Use copper tube conforming to ASTM B88M ASTM B88, Type L or M for aboveground tubing, and Type K for buried tubing."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.5.2",
+   "text": "Wrought copper and bronze solder joint pressure fittings, including unions and flanges, must conform to ASME B16.22 and ASTM B75/B75M.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Wrought copper and bronze solder joint pressure fittings, including unions and flanges, must conform to ASME B16.22 and ASTM B75/B75M."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.5.2",
+   "text": "Provide adapters as required.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Provide adapters as required."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.2-s3",
+   "section": "23 64 26",
+   "paragraph": "2.5.2",
+   "text": "Cast copper alloy solder-joint pressure fittings, including unions and flanges, must conform to ASME B16.18.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Cast copper alloy solder-joint pressure fittings, including unions and flanges, must conform to ASME B16.18."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.2-s4",
+   "section": "23 64 26",
+   "paragraph": "2.5.2",
+   "text": "Cast copper alloy fittings for flared copper tube must conform to ASME B16.26 and ASTM B62.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 19,
+     "quote": "Cast copper alloy fittings for flared copper tube must conform to ASME B16.26 and ASTM B62.",
+     "continues_to_page": 20
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.2-s5",
+   "section": "23 64 26",
+   "paragraph": "2.5.2",
+   "text": "ASTM B42 copper pipe nipples with threaded end connections must conform to ASTM B42.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "ASTM B42 copper pipe nipples with threaded end connections must conform to ASTM B42."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.2-s6",
+   "section": "23 64 26",
+   "paragraph": "2.5.2",
+   "text": "Copper tubing of sizes larger than 100 mm 4 inches must have brazed joints.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Copper tubing of sizes larger than 100 mm 4 inches must have brazed joints."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.5.3",
+   "text": "Rigid grooved mechanical connections may only be used in serviceable aboveground locations where the temperature of the circulating medium does not exceed 110 degrees C 230 degrees F.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Rigid grooved mechanical connections may only be used in serviceable aboveground locations where the temperature of the circulating medium does not exceed 110 degrees C 230 degrees F."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.5.3",
+   "text": "Use flexible grooved connections only as a flexible connector with grooved pipe system.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Use flexible grooved connections only as a flexible connector with grooved pipe system."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.3-s3",
+   "section": "23 64 26",
+   "paragraph": "2.5.3",
+   "text": "Unless otherwise specified, grooved piping components must meet the corresponding criteria specified for the similar welded, flanged, or threaded component specified herein.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Unless otherwise specified, grooved piping components must meet the corresponding criteria specified for the similar welded, flanged, or threaded component specified herein."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.3-s4",
+   "section": "23 64 26",
+   "paragraph": "2.5.3",
+   "text": "Each grooved mechanical joint must be a system, including coupling housing, gasket, fasteners, all furnished by the same manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Each grooved mechanical joint must be a system, including coupling housing, gasket, fasteners, all furnished by the same manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.3-s5",
+   "section": "23 64 26",
+   "paragraph": "2.5.3",
+   "text": "Install joints in compliance with joint manufacturer's written instructions.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Install joints in compliance with joint manufacturer's written instructions."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.3-s6",
+   "section": "23 64 26",
+   "paragraph": "2.5.3",
+   "text": "Provide ductile iron grooved fitting and mechanical coupling housing conforming to ASTM A536.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Provide ductile iron grooved fitting and mechanical coupling housing conforming to ASTM A536."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.3-s7",
+   "section": "23 64 26",
+   "paragraph": "2.5.3",
+   "text": "Provide gaskets for use in grooved joints constructed of molded synthetic polymer of pressure responsive design and conforming to ASTM D2000 for circulating medium up to 110 degrees C 230 degrees F.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Provide gaskets for use in grooved joints constructed of molded synthetic polymer of pressure responsive design and conforming to ASTM D2000 for circulating medium up to 110 degrees C 230 degrees F."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.3-s8",
+   "section": "23 64 26",
+   "paragraph": "2.5.3",
+   "text": "Provide grooved joints in conformance with AWWA C606.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Provide grooved joints in conformance with AWWA C606."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.4-s1",
+   "section": "23 64 26",
+   "paragraph": "2.5.4",
+   "text": "Provide solder in conformance with ASTM B32, grade Sb5, tin-antimony alloy.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Provide solder in conformance with ASTM B32, grade Sb5, tin-antimony alloy."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.4-s2",
+   "section": "23 64 26",
+   "paragraph": "2.5.4",
+   "text": "Provide solder flux in non-corrosive liquid or paste form, conforming to ASTM B813.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Provide solder flux in non-corrosive liquid or paste form, conforming to ASTM B813."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.5.5-s1",
+   "section": "23 64 26",
+   "paragraph": "2.5.5",
+   "text": "Filler metal must conform to AWS A5.8/A5.8M, Type BAg-5 with AWS Type 3 flux, except Type BCuP-5 or BCuP-6 may be used for brazing copper-to-copper joints.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 20,
+     "quote": "Filler metal must conform to AWS A5.8/A5.8M, Type BAg-5 with AWS Type 3 flux, except Type BCuP-5 or BCuP-6 may be used for brazing copper-to-copper joints."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6",
+   "text": "Provide valves with a minimum ANSI/ASME Class 125 service rating, which for 66 degrees C, the pressure rating is 1207 kPa 150 degrees F, the pressure rating is 175 psig.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Provide valves with a minimum ANSI/ASME Class 125 service rating, which for 66 degrees C, the pressure rating is 1207 kPa 150 degrees F, the pressure rating is 175 psig."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6",
+   "text": "Valves in sizes larger than 25 mm 1 inch and used on steel pipe systems, may be provided with rigid grooved mechanical joint ends.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Valves in sizes larger than 25 mm 1 inch and used on steel pipe systems, may be provided with rigid grooved mechanical joint ends."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6",
+   "text": "Such grooved end valves are subject to the same requirements as rigid grooved mechanical joints and fittings and must be furnished by the same manufacturer as the grooved pipe joint and fitting system.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Such grooved end valves are subject to the same requirements as rigid grooved mechanical joints and fittings and must be furnished by the same manufacturer as the grooved pipe joint and fitting system."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.1",
+   "text": "Gate valves 65 mm 2-1/2 inches and smaller must conform to MSS SP-80 Class 125 and must be bronze with wedge disc, rising stem and threaded, soldered, or flanged ends.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Gate valves 65 mm 2-1/2 inches and smaller must conform to MSS SP-80 Class 125 and must be bronze with wedge disc, rising stem and threaded, soldered, or flanged ends."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.1-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.1",
+   "text": "Gate valves 80 mm 3 inches and larger must conform to MSS SP-70, Class 125, cast iron with bronze trim, outside screw and yoke, and flanged or threaded ends.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Gate valves 80 mm 3 inches and larger must conform to MSS SP-70, Class 125, cast iron with bronze trim, outside screw and yoke, and flanged or threaded ends."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.2",
+   "text": "Globe and angle valves 65 mm 2-1/2 inches and smaller must conform to MSS SP-80, Class 125.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Globe and angle valves 65 mm 2-1/2 inches and smaller must conform to MSS SP-80, Class 125."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.2",
+   "text": "Globe and angle valves 80 mm 3 inches and larger must conform to MSS SP-85, Class 125.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Globe and angle valves 80 mm 3 inches and larger must conform to MSS SP-85, Class 125."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.3",
+   "text": "Check valves 65 mm 2-1/2 inches and smaller must conform to MSS SP-80.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Check valves 65 mm 2-1/2 inches and smaller must conform to MSS SP-80."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.3",
+   "text": "Check valves 80 mm 3 inches and larger must conform to MSS SP-71, Class 125.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Check valves 80 mm 3 inches and larger must conform to MSS SP-71, Class 125."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.4-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.4",
+   "text": "Provide butterfly valves conforming to MSS SP-67, Type 1 and either the wafer or lug type.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Provide butterfly valves conforming to MSS SP-67, Type 1 and either the wafer or lug type."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.4-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.4",
+   "text": "Valves smaller than 200 mm 8 inches with throttling handles with a minimum of[ two][ seven] locking positions.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Valves smaller than 200 mm 8 inches with throttling handles with a minimum of[ two][ seven] locking positions."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.4-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6.4",
+   "text": "Provide valves 200 mm 8 inches and larger with totally enclosed manual gear operators with adjustable balance return stops and position indicators.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Provide valves 200 mm 8 inches and larger with totally enclosed manual gear operators with adjustable balance return stops and position indicators."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.5-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.5",
+   "text": "Plug valves 50 mm 2 inches and larger must conform to MSS SP-78, have flanged or threaded ends, and have cast iron bodies with bronze trim.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Plug valves 50 mm 2 inches and larger must conform to MSS SP-78, have flanged or threaded ends, and have cast iron bodies with bronze trim."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.5-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.5",
+   "text": "Provide bronze construction for valves 50 mm 2 inches and smaller with NPT connections for black steel pipe and brazed connections for copper tubing.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Provide bronze construction for valves 50 mm 2 inches and smaller with NPT connections for black steel pipe and brazed connections for copper tubing."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.5-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6.5",
+   "text": "Provide valves with resilient, double seated, trunnion mounted with tapered lift plug capable of 2-way shutoff.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Provide valves with resilient, double seated, trunnion mounted with tapered lift plug capable of 2-way shutoff."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.5-s4",
+   "section": "23 64 26",
+   "paragraph": "2.6.5",
+   "text": "Provide valve operation from fully open to fully closed by rotation of the handwheel to lift and turn the plug.[ Provide weatherproof operators with mechanical position indicators.]",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 21,
+     "quote": "Provide valve operation from fully open to fully closed by rotation of the handwheel to lift and turn the plug.[ Provide weatherproof operators with mechanical position indicators.]",
+     "continues_to_page": 22
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.5-s5",
+   "section": "23 64 26",
+   "paragraph": "2.6.5",
+   "text": "Provide valves 200 mm 8 inches or larger with manual gear operators with position indicators.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Provide valves 200 mm 8 inches or larger with manual gear operators with position indicators."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.6-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.6",
+   "text": "Ball valves 15 mm 1/2 inch and larger must conform to MSS SP-72 or MSS SP-110 and be cast iron or bronze construction with threaded, soldered, or flanged ends.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Ball valves 15 mm 1/2 inch and larger must conform to MSS SP-72 or MSS SP-110 and be cast iron or bronze construction with threaded, soldered, or flanged ends."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.6-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.6",
+   "text": "Provide valves 200 mm 8 inches or larger with manual gear operators with position indicators.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Provide valves 200 mm 8 inches or larger with manual gear operators with position indicators."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.7-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.7",
+   "text": "Provide copper alloy or cast-iron body with copper alloy plugs, suitable for 125 psig water working pressure.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Provide copper alloy or cast-iron body with copper alloy plugs, suitable for 125 psig water working pressure."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.8-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.8",
+   "text": "Valves bodies must be composed of copper alloy or cast iron, and valve internal working parts must be composed of copper alloy or stainless steel.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Valves bodies must be composed of copper alloy or cast iron, and valve internal working parts must be composed of copper alloy or stainless steel."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.8-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.8",
+   "text": "Provide valve calibrated so that flow can be determined when the temperature and pressure differential across valve is known.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Provide valve calibrated so that flow can be determined when the temperature and pressure differential across valve is known."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.8-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6.8",
+   "text": "Provide an integral pointer which registers the degree of valve opening.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Provide an integral pointer which registers the degree of valve opening."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.8-s4",
+   "section": "23 64 26",
+   "paragraph": "2.6.8",
+   "text": "Valve must function as a service valve when in fully closed position.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Valve must function as a service valve when in fully closed position."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.8-s5",
+   "section": "23 64 26",
+   "paragraph": "2.6.8",
+   "text": "Provide valve bodies with tapped openings and pipe extensions with positive shutoff valves outside of pipe insulation.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Provide valve bodies with tapped openings and pipe extensions with positive shutoff valves outside of pipe insulation."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.8-s6",
+   "section": "23 64 26",
+   "paragraph": "2.6.8",
+   "text": "Provide with quick connecting hose fittings for a portable differential pressure meter connections to verify the pressure differential.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Provide with quick connecting hose fittings for a portable differential pressure meter connections to verify the pressure differential."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.8-s7",
+   "section": "23 64 26",
+   "paragraph": "2.6.8",
+   "text": "Provide metal tag on each valve showing the liters per second gallons per minute flow for each differential pressure reading.[ In lieu of the balancing valve with integral metering connections, a ball valve or plug valve with a separately installed orifice plate or venturi tube may be used for balancing.]",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 22,
+     "quote": "Provide metal tag on each valve showing the liters per second gallons per minute flow for each differential pressure reading.[ In lieu of the balancing valve with integral metering connections, a ball valve or plug valve with a separately installed orifice plate or venturi tube may be used for balancing.]"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Valve must automatically maintain the constant flow indicated on the design drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Valve must automatically maintain the constant flow indicated on the design drawings."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Valve must modulate by sensing the pressure differential across the valve body with a separate flow measuring device (such as orifice, venturi, or calibrated balancing valve).",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Valve must modulate by sensing the pressure differential across the valve body with a separate flow measuring device (such as orifice, venturi, or calibrated balancing valve)."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Valve must be selected for the flow required and provided with a permanent nameplate or tag carrying a permanent record of the factory-determined flow rate and flow control pressure levels.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Valve must be selected for the flow required and provided with a permanent nameplate or tag carrying a permanent record of the factory-determined flow rate and flow control pressure levels."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s4",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Provide valve that controls the flow within 5 percent of the tag rating.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Provide valve that controls the flow within 5 percent of the tag rating."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s5",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Valve materials must be the same as specified for the ball or plug valves.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Valve materials must be the same as specified for the ball or plug valves."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s6",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Provide a flushing bypass upstream of the valves.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Provide a flushing bypass upstream of the valves."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s7",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Provide valve that are [electric][ or ][pneumatic] type as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Provide valve that are [electric][ or ][pneumatic] type as indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s8",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Valve must be capable of positive shutoff against the system pump head, valve bodies must be provided with tapped openings and pipe extensions with shutoff valves outside of pipe insulation.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Valve must be capable of positive shutoff against the system pump head, valve bodies must be provided with tapped openings and pipe extensions with shutoff valves outside of pipe insulation."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s9",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "The pipe extensions must be provided with quick connecting hose fittings and differential meter, suitable for the operating pressure specified.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "The pipe extensions must be provided with quick connecting hose fittings and differential meter, suitable for the operating pressure specified."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.9-s10",
+   "section": "23 64 26",
+   "paragraph": "2.6.9",
+   "text": "Provide the meter complete with hoses, vent, integral metering connections, and carrying case as recommended by the valve manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Provide the meter complete with hoses, vent, integral metering connections, and carrying case as recommended by the valve manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.10-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.10",
+   "text": "Valve, ASSE 1017 for water service.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Valve, ASSE 1017 for water service."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.11-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.11",
+   "text": "Provide copper alloy body, direct acting, pilot operated, for the intended service.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Provide copper alloy body, direct acting, pilot operated, for the intended service."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.12-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.12",
+   "text": "Valve, ASSE 1003 for water service, copper alloy body.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Valve, ASSE 1003 for water service, copper alloy body."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.13-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.13",
+   "text": "Valve must prevent excessive pressure in the piping system when the piping system reaches its maximum heat buildup.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Valve must prevent excessive pressure in the piping system when the piping system reaches its maximum heat buildup."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.13-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.13",
+   "text": "Provide ANSI Z21.22/CSA 4.4 valves with cast iron bodies and corrosion resistant internal working parts.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 23,
+     "quote": "Provide ANSI Z21.22/CSA 4.4 valves with cast iron bodies and corrosion resistant internal working parts.",
+     "continues_to_page": 24
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.13-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6.13",
+   "text": "The discharge pipe from the relief valve must be the size of the valve outlet unless otherwise indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "The discharge pipe from the relief valve must be the size of the valve outlet unless otherwise indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.14-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.14",
+   "text": "ANSI Z21.22/CSA 4.4, copper alloy body, automatic re-seating, test lever, and discharge capacity based on AGA temperature steam rating.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "ANSI Z21.22/CSA 4.4, copper alloy body, automatic re-seating, test lever, and discharge capacity based on AGA temperature steam rating."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.15-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.15",
+   "text": "[Angle pattern][ and ][ or ][Globe pattern].",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "[Angle pattern][ and ][ or ][Globe pattern]."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.15-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.15",
+   "text": "Construct valve bodies 80 mm 3 inches nominal pipe size and smaller of bronze.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Construct valve bodies 80 mm 3 inches nominal pipe size and smaller of bronze."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.15-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6.15",
+   "text": "Construct valve bodies larger than 80 mm 3 inches of cast iron or bronze.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Construct valve bodies larger than 80 mm 3 inches of cast iron or bronze."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.15-s4",
+   "section": "23 64 26",
+   "paragraph": "2.6.15",
+   "text": "Steel parts must be corrosion resistant.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Steel parts must be corrosion resistant."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.16-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.16",
+   "text": "Valves, MSS SP-80 gate valves.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Valves, MSS SP-80 gate valves."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.16-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.16",
+   "text": "Provide manually-operated valve, 20 mm 3/4 inch pipe size and above with a threaded end connection.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Provide manually-operated valve, 20 mm 3/4 inch pipe size and above with a threaded end connection."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.16-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6.16",
+   "text": "Provide valve with a water hose nipple adapter.[ Freeze-proof type valves must be provided in installations exposed to freezing temperatures.]",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Provide valve with a water hose nipple adapter.[ Freeze-proof type valves must be provided in installations exposed to freezing temperatures.]"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.17-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.17",
+   "text": "[Manually-operated general service type air venting valves, brass or bronze valves that are furnished with threaded plugs or caps. ][Provide ball-float type automatic air venting valves with brass/bronze or brass bodies, 300 series corrosion-resistant steel float, linkage and removable seat. ]Provide air venting valves on water coils with not less than 3 mm 1/8 inch threaded end connections.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "[Manually-operated general service type air venting valves, brass or bronze valves that are furnished with threaded plugs or caps. ][Provide ball-float type automatic air venting valves with brass/bronze or brass bodies, 300 series corrosion-resistant steel float, linkage and removable seat. ]Provide air venting valves on water coils with not less than 3 mm 1/8 inch threaded end connections."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.17-s2",
+   "section": "23 64 26",
+   "paragraph": "2.6.17",
+   "text": "Provide air venting valves on water mains with not less than 20 mm 3/4 inch threaded end connections.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Provide air venting valves on water mains with not less than 20 mm 3/4 inch threaded end connections."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.17-s3",
+   "section": "23 64 26",
+   "paragraph": "2.6.17",
+   "text": "Provide air venting valves on all other applications with not less than 15 mm 1/2 inch threaded end connections.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Provide air venting valves on all other applications with not less than 15 mm 1/2 inch threaded end connections."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.6.18-s1",
+   "section": "23 64 26",
+   "paragraph": "2.6.18",
+   "text": "ANSI Z21.22/CSA 4.4",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "ANSI Z21.22/CSA 4.4"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.1",
+   "text": "Strainer, ASTM F1199, except as modified and supplemented in this specification.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 24,
+     "quote": "Strainer, ASTM F1199, except as modified and supplemented in this specification.",
+     "continues_to_page": 25
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.1-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.1",
+   "text": "Provide blowoff outlet with pipe nipple, gate valve, and discharge pipe nipple.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide blowoff outlet with pipe nipple, gate valve, and discharge pipe nipple."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.1-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.1",
+   "text": "Provide strainer bodies with arrows clearly cast on the sides indicating the direction of flow.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide strainer bodies with arrows clearly cast on the sides indicating the direction of flow."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.1-s4",
+   "section": "23 64 26",
+   "paragraph": "2.7.1",
+   "text": "Provide strainer with removable cover and sediment screen.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide strainer with removable cover and sediment screen."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.1-s5",
+   "section": "23 64 26",
+   "paragraph": "2.7.1",
+   "text": "Provide screen with minimum 0.8 mm 22 gauge[ brass sheet,][ monel,][ corrosion-resistant steel,] with small perforations numbering not less than 60 per square centimeter 400 per square inch to provide a net free area through the basket of at least 3.30 times that of the entering pipe.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide screen with minimum 0.8 mm 22 gauge[ brass sheet,][ monel,][ corrosion-resistant steel,] with small perforations numbering not less than 60 per square centimeter 400 per square inch to provide a net free area through the basket of at least 3.30 times that of the entering pipe."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.1-s6",
+   "section": "23 64 26",
+   "paragraph": "2.7.1",
+   "text": "Provide flow into the screen and out through the perforations.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide flow into the screen and out through the perforations."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.2",
+   "text": "Metal-bodied, with removal capability of removing solids 45 microns/325 mesh in size and heavier than 1.20 specific gravity, maximum pressure drop of 35 kPad 5 psid, with cleanout connection.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Metal-bodied, with removal capability of removing solids 45 microns/325 mesh in size and heavier than 1.20 specific gravity, maximum pressure drop of 35 kPad 5 psid, with cleanout connection."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.3",
+   "text": "Strainer must be in accordance with ASTM F1199, except as modified and supplemented by this specification.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Strainer must be in accordance with ASTM F1199, except as modified and supplemented by this specification."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.3",
+   "text": "Provide unit body with arrows clearly cast on the sides indicating the direction of flow.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide unit body with arrows clearly cast on the sides indicating the direction of flow."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.3-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.3",
+   "text": "Provide strainer screen made of minimum 0.8 mm 22 gauge[ brass sheet,][ monel,][ corrosion-resistant steel,] with small perforations numbering not less than 60 per square centimeter 400 per square inch to provide a net free area through the basket of at least 3.30 times that of the entering pipe.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide strainer screen made of minimum 0.8 mm 22 gauge[ brass sheet,][ monel,][ corrosion-resistant steel,] with small perforations numbering not less than 60 per square centimeter 400 per square inch to provide a net free area through the basket of at least 3.30 times that of the entering pipe."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.3-s4",
+   "section": "23 64 26",
+   "paragraph": "2.7.3",
+   "text": "Provide an auxiliary disposable fine mesh strainer which must be removed 30 days after start-up.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide an auxiliary disposable fine mesh strainer which must be removed 30 days after start-up."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.3-s5",
+   "section": "23 64 26",
+   "paragraph": "2.7.3",
+   "text": "Provide warning tag for operator indicating scheduled date for removal.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide warning tag for operator indicating scheduled date for removal."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.3-s6",
+   "section": "23 64 26",
+   "paragraph": "2.7.3",
+   "text": "Provide casing with connection sizes to match pump suction and pipe sizes, and be provided with adjustable support foot or support foot boss to relieve piping strains at pump suction.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide casing with connection sizes to match pump suction and pipe sizes, and be provided with adjustable support foot or support foot boss to relieve piping strains at pump suction."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.3-s7",
+   "section": "23 64 26",
+   "paragraph": "2.7.3",
+   "text": "Provide unit casing with blowdown port and plug.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide unit casing with blowdown port and plug."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.3-s8",
+   "section": "23 64 26",
+   "paragraph": "2.7.3",
+   "text": "Provide a magnetic insert to remove debris from system.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide a magnetic insert to remove debris from system."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.4-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.4",
+   "text": "Provide flexible bronze or stainless steel piping connectors with single braid.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide flexible bronze or stainless steel piping connectors with single braid."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.4-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.4",
+   "text": "Equip flanged assemblies with limit bolts to restrict maximum travel to the manufacturer's standard limits.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Equip flanged assemblies with limit bolts to restrict maximum travel to the manufacturer's standard limits."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.4-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.4",
+   "text": "Provide internal sleeves or liners, compatible with circulating medium, when recommended by the manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide internal sleeves or liners, compatible with circulating medium, when recommended by the manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.4-s4",
+   "section": "23 64 26",
+   "paragraph": "2.7.4",
+   "text": "Provide covers to protect the bellows where indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide covers to protect the bellows where indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.5-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.5",
+   "text": "Gauges, ASME B40.100 with throttling type needle valve or a pulsation dampener and shut-off valve.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Gauges, ASME B40.100 with throttling type needle valve or a pulsation dampener and shut-off valve."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.5-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.5",
+   "text": "Provide gauges with 115 mm 4.5 inch dial, brass or aluminum case, bronze tube, and siphon.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide gauges with 115 mm 4.5 inch dial, brass or aluminum case, bronze tube, and siphon."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.5-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.5",
+   "text": "Provide gauge with a range from 0 kPa 0 psig to approximately 1.5 times the maximum system working pressure.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 25,
+     "quote": "Provide gauge with a range from 0 kPa 0 psig to approximately 1.5 times the maximum system working pressure."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.6",
+   "text": "Provide industrial-duty temperature gauges for the required temperature range.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide industrial-duty temperature gauges for the required temperature range."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.6",
+   "text": "Provide gauges with fixed thread connection, dial face gasketed within the case; and an accuracy within 2 percent of scale range.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide gauges with fixed thread connection, dial face gasketed within the case; and an accuracy within 2 percent of scale range."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.6",
+   "text": "Provide Celsius scale in 1 degree Fahrenheit scale in 2 degree graduations scale (black numbers) on a white face, with an adjustable pointer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide Celsius scale in 1 degree Fahrenheit scale in 2 degree graduations scale (black numbers) on a white face, with an adjustable pointer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6-s4",
+   "section": "23 64 26",
+   "paragraph": "2.7.6",
+   "text": "Provide rigid stem type temperature gauges in thermal wells located within 1.5 m 5 feet of the finished floor.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide rigid stem type temperature gauges in thermal wells located within 1.5 m 5 feet of the finished floor."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6-s5",
+   "section": "23 64 26",
+   "paragraph": "2.7.6",
+   "text": "Provide universal adjustable angle type or remote element type temperature gauges in thermal wells located 1.5 to 2.1 m 5 to 7 feet above the finished floor or in locations indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide universal adjustable angle type or remote element type temperature gauges in thermal wells located 1.5 to 2.1 m 5 to 7 feet above the finished floor or in locations indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6-s6",
+   "section": "23 64 26",
+   "paragraph": "2.7.6",
+   "text": "Provide remote element type temperature gauges in thermal wells located 2.1 m 7 feet above the finished floor or in locations indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide remote element type temperature gauges in thermal wells located 2.1 m 7 feet above the finished floor or in locations indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.1",
+   "text": "Provide stem cased-glass with polished stainless steel or cast aluminum, 229 mm 9 inches long, with clear acrylic lens, and non-mercury filled glass tube with indicating-fluid column.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide stem cased-glass with polished stainless steel or cast aluminum, 229 mm 9 inches long, with clear acrylic lens, and non-mercury filled glass tube with indicating-fluid column."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.2",
+   "text": "Provide bimetallic dial type case with not less than 89 mm 3-1/2 inches, stainless steel, and hermetically sealed with clear acrylic lens.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide bimetallic dial type case with not less than 89 mm 3-1/2 inches, stainless steel, and hermetically sealed with clear acrylic lens."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.2",
+   "text": "Provide silicone-dampened, bimetallic element fitted with external calibrator adjustment.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide silicone-dampened, bimetallic element fitted with external calibrator adjustment."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.3",
+   "text": "Provide liquid-, solid-, and vapor-filled dial type cases with not less than 89 mm, 3-1/2 inches, stainless steel or cast aluminum with clear acrylic lens.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide liquid-, solid-, and vapor-filled dial type cases with not less than 89 mm, 3-1/2 inches, stainless steel or cast aluminum with clear acrylic lens."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.3",
+   "text": "Fill must be nonmercury, suitable for encountered cross-ambients.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Fill must be nonmercury, suitable for encountered cross-ambients."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.3-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.3",
+   "text": "Provide connecting capillary tubing constructed of double-braided bronze.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide connecting capillary tubing constructed of double-braided bronze."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.4-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.4",
+   "text": "Provide thermal well of identical size, 15 or 20 mm 1/2 or 3/4 inch NPT connection, brass or stainless steel.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Provide thermal well of identical size, 15 or 20 mm 1/2 or 3/4 inch NPT connection, brass or stainless steel."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.4-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.4",
+   "text": "Where test wells are indicated, provide captive plug-fitted type 15 mm 1/2 inch NPT connection suitable for use with either engraved stem or standard separable socket thermometer or thermostat.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Where test wells are indicated, provide captive plug-fitted type 15 mm 1/2 inch NPT connection suitable for use with either engraved stem or standard separable socket thermometer or thermostat."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.6.4-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.6.4",
+   "text": "Extended neck thermal wells must be of sufficient length to clear insulation thickness by 25 mm 1 inch.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 26,
+     "quote": "Extended neck thermal wells must be of sufficient length to clear insulation thickness by 25 mm 1 inch."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.7-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.7",
+   "text": "Design and fabrication of pipe hangers, inserts, supports, and welding attachments must conform to MSS SP-58 and ASME B31.9.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Design and fabrication of pipe hangers, inserts, supports, and welding attachments must conform to MSS SP-58 and ASME B31.9."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.7-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.7",
+   "text": "Hanger types and supports for bare and covered pipe must conform to MSS SP-58 for the temperature range.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Hanger types and supports for bare and covered pipe must conform to MSS SP-58 for the temperature range."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.7-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.7",
+   "text": "Type 5, 12, and 26 are prohibited.[ If ferrous materials are used, provide hot-dipped galvanized hangers, inserts and supports.]",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Type 5, 12, and 26 are prohibited.[ If ferrous materials are used, provide hot-dipped galvanized hangers, inserts and supports.]"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.8-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.8",
+   "text": "Provide one piece or split hinge metal plates for piping entering floors, walls, and ceilings in exposed spaces.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Provide one piece or split hinge metal plates for piping entering floors, walls, and ceilings in exposed spaces."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.8-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.8",
+   "text": "Provide polished stainless steel plates or chromium-plated finish on copper alloy plates in finished spaces.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Provide polished stainless steel plates or chromium-plated finish on copper alloy plates in finished spaces."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.8-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.8",
+   "text": "Provide paint finish on metal plates in unfinished spaces.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Provide paint finish on metal plates in unfinished spaces."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.1",
+   "text": "Slip-tube expansion joints, ASTM F1007, Class I or II.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Slip-tube expansion joints, ASTM F1007, Class I or II."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.1-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.1",
+   "text": "Provide joints with internally-externally alignment guides, injected semi-plastic packing, and service outlets.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Provide joints with internally-externally alignment guides, injected semi-plastic packing, and service outlets."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.1-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.1",
+   "text": "Provide flanged or beveled-end connections for welding as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Provide flanged or beveled-end connections for welding as indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.1-s4",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.1",
+   "text": "Install pipe alignment guides as recommended by the joint manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Install pipe alignment guides as recommended by the joint manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.2",
+   "text": "Provide flexible ball expansion joints capable of 360 degrees rotation plus 15 degrees angular flex movement.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Provide flexible ball expansion joints capable of 360 degrees rotation plus 15 degrees angular flex movement."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.2",
+   "text": "Construct joints of carbon steel with the exterior spherical surface of carbon steel balls plated with a minimum 0.12 mm 5 mils of hard chrome in accordance with EJMA Stds.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Construct joints of carbon steel with the exterior spherical surface of carbon steel balls plated with a minimum 0.12 mm 5 mils of hard chrome in accordance with EJMA Stds."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.2-s3",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.2",
+   "text": "Thread joint end connections for piping 50 mm 2 inches or smaller.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Thread joint end connections for piping 50 mm 2 inches or smaller."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.2-s4",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.2",
+   "text": "For joint end connections larger than 50 mm 2 inches provide grooved, flanged, or beveled for welding.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "For joint end connections larger than 50 mm 2 inches provide grooved, flanged, or beveled for welding."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.2-s5",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.2",
+   "text": "Provide joint with pressure-molded composition gaskets suitable for continuous operation at twice design temperature.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 27,
+     "quote": "Provide joint with pressure-molded composition gaskets suitable for continuous operation at twice design temperature."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.3",
+   "text": "Bellows expansion type joints, ASTM F1120 with Type 304 stainless steel corrugated bellows, reinforced with equalizing rings, internal sleeves, and external protective covers.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Bellows expansion type joints, ASTM F1120 with Type 304 stainless steel corrugated bellows, reinforced with equalizing rings, internal sleeves, and external protective covers."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.7.9.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.7.9.3",
+   "text": "Provide pipe guides on both sides of expansion joint in accordance with the published recommendations of the manufacturer of the expansion joint.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Provide pipe guides on both sides of expansion joint in accordance with the published recommendations of the manufacturer of the expansion joint."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8-s1",
+   "section": "23 64 26",
+   "paragraph": "2.8",
+   "text": "Provide electrically driven, non-overloading, centrifugal type pumps which conform to HI 1.1-1.2.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Provide electrically driven, non-overloading, centrifugal type pumps which conform to HI 1.1-1.2."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8-s2",
+   "section": "23 64 26",
+   "paragraph": "2.8",
+   "text": "Select pumps at or within 5 percent of peak efficiency.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Select pumps at or within 5 percent of peak efficiency."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8-s3",
+   "section": "23 64 26",
+   "paragraph": "2.8",
+   "text": "Pump curve must rise continuously from maximum capacity to shutoff.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Pump curve must rise continuously from maximum capacity to shutoff."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8-s4",
+   "section": "23 64 26",
+   "paragraph": "2.8",
+   "text": "Pump motor must conform to NEMA MG 00001, be[ open][ splash-proof][ totally enclosed], and have sufficient wattage horsepower for the service required.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Pump motor must conform to NEMA MG 00001, be[ open][ splash-proof][ totally enclosed], and have sufficient wattage horsepower for the service required."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8-s5",
+   "section": "23 64 26",
+   "paragraph": "2.8",
+   "text": "Pump motor must have the required capacity to prevent overloading with pump operating at any point on its characteristic curve.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Pump motor must have the required capacity to prevent overloading with pump operating at any point on its characteristic curve."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8-s6",
+   "section": "23 64 26",
+   "paragraph": "2.8",
+   "text": "Pump speed must not exceed 3,600 rpm, except where the pump head is less than 180 kPa 60 feet of water, the pump speed must not exceed 1,750 rpm.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Pump speed must not exceed 3,600 rpm, except where the pump head is less than 180 kPa 60 feet of water, the pump speed must not exceed 1,750 rpm."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8-s7",
+   "section": "23 64 26",
+   "paragraph": "2.8",
+   "text": "Provide pump motor with an across-the-line magnetic controller in a NEMA 250, Type 1 enclosure with \"START-STOP\" switch in the cover.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Provide pump motor with an across-the-line magnetic controller in a NEMA 250, Type 1 enclosure with \"START-STOP\" switch in the cover."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-a-s1",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Specify the pump casing to withstand the discharge head specified plus the static head on system plus 50 percent of the total, but not less than 862 kPa 125 psig.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Specify the pump casing to withstand the discharge head specified plus the static head on system plus 50 percent of the total, but not less than 862 kPa 125 psig."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-a-s2",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Provide pump casing and bearing housing constructed of close grained cast iron.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Provide pump casing and bearing housing constructed of close grained cast iron."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-a-s3",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Provide manual air vents at the high points in the casing and drain plugs at the low points.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Provide manual air vents at the high points in the casing and drain plugs at the low points."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-a-s4",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Provide threaded suction and discharge pressure gage tapping with square-head plugs.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Provide threaded suction and discharge pressure gage tapping with square-head plugs."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-b-s1",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Impeller must be statically and dynamically balanced.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Impeller must be statically and dynamically balanced."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-b-s2",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Fabricate the impeller, impeller wearing rings, glands, casing wear rings, and shaft sleeve of bronze.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Fabricate the impeller, impeller wearing rings, glands, casing wear rings, and shaft sleeve of bronze."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-b-s3",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Shaft may be carbon or alloy steel, turned and ground.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Shaft may be carbon or alloy steel, turned and ground."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-b-s4",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Bearings may be ball-bearings, roller-bearings, or oil-lubricated bronze-sleeve type bearings, and be efficiently sealed or isolated to prevent loss of oil or entrance of dirt or water.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 28,
+     "quote": "Bearings may be ball-bearings, roller-bearings, or oil-lubricated bronze-sleeve type bearings, and be efficiently sealed or isolated to prevent loss of oil or entrance of dirt or water.",
+     "continues_to_page": 29
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-c-s1",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "[Mount pump and motor on a common cast iron base having lipped edges and tapped drainage openings or structural steel base with lipped edges or drain pan and tapped drainage openings.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "[Mount pump and motor on a common cast iron base having lipped edges and tapped drainage openings or structural steel base with lipped edges or drain pan and tapped drainage openings."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-c-s2",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Provide pump with a steel shaft-coupling guard.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Provide pump with a steel shaft-coupling guard."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-c-s3",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Bolt the base-mounted pump, coupling guard, and motor to a fabricated steel base fabricated with bolt holes for securing base to supporting surface. ][Provide close-coupled integrally cast or fabricated steel feet with bolt holes for securing feet to supporting surface.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Bolt the base-mounted pump, coupling guard, and motor to a fabricated steel base fabricated with bolt holes for securing base to supporting surface. ][Provide close-coupled integrally cast or fabricated steel feet with bolt holes for securing feet to supporting surface."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-c-s4",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Provide close-coupled pumps with drip pockets and tapped openings. ]Install pump to be accessible for servicing without disturbing piping connections.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Provide close-coupled pumps with drip pockets and tapped openings. ]Install pump to be accessible for servicing without disturbing piping connections."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.1-c-s5",
+   "section": "23 64 26",
+   "paragraph": "2.8.1",
+   "text": "Shaft seals may be mechanical-seals or stuffing-box type.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Shaft seals may be mechanical-seals or stuffing-box type."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.8.2",
+   "text": "Provide single, inside mounted, end-face-elastomer bellows type shaft seals with stainless steel spring, brass or stainless steel seal head, carbon rotating face, and tungsten carbide or ceramic sealing face.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Provide single, inside mounted, end-face-elastomer bellows type shaft seals with stainless steel spring, brass or stainless steel seal head, carbon rotating face, and tungsten carbide or ceramic sealing face."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.8.2",
+   "text": "Provide a bypass line from pump the discharge to the flush connection in the gland, with filter or cyclone particle separator in line.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Provide a bypass line from pump the discharge to the flush connection in the gland, with filter or cyclone particle separator in line."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.8.3",
+   "text": "Include minimum four rows of square, impregnated TFE (Teflon) or graphite cord packing and a bronze split-lantern ring in the stuffing box.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Include minimum four rows of square, impregnated TFE (Teflon) or graphite cord packing and a bronze split-lantern ring in the stuffing box."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.8.3",
+   "text": "Provide bronze interlocking split-type.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Provide bronze interlocking split-type."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.4-s1",
+   "section": "23 64 26",
+   "paragraph": "2.8.4",
+   "text": "Provide antifriction ball- or roller-bearings with full provision for the mechanical and hydraulic radial and thrust loads imposed.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Provide antifriction ball- or roller-bearings with full provision for the mechanical and hydraulic radial and thrust loads imposed."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.8.4-s2",
+   "section": "23 64 26",
+   "paragraph": "2.8.4",
+   "text": "Bearings must have a L-10 rating of at least [60,000][_____] hours in accordance with ABMA 9 and ABMA 11 and verified with manufacturer's certification of bearing life.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Bearings must have a L-10 rating of at least [60,000][_____] hours in accordance with ABMA 9 and ABMA 11 and verified with manufacturer's certification of bearing life."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.9-s1",
+   "section": "23 64 26",
+   "paragraph": "2.9",
+   "text": "Construct tank of welded steel, constructed for, and tested to pressure-temperature rating of 862 kPa at 66 degrees C 125 psi at 150 degrees F.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Construct tank of welded steel, constructed for, and tested to pressure-temperature rating of 862 kPa at 66 degrees C 125 psi at 150 degrees F."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.9-s2",
+   "section": "23 64 26",
+   "paragraph": "2.9",
+   "text": "Provide tanks precharged to the minimum operating pressure.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Provide tanks precharged to the minimum operating pressure."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.9-s3",
+   "section": "23 64 26",
+   "paragraph": "2.9",
+   "text": "Provide a captive air type tank with a polypropylene or butyl lined[ diaphragm][ replaceable bladder] which keeps the air charge separated from the water.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Provide a captive air type tank with a polypropylene or butyl lined[ diaphragm][ replaceable bladder] which keeps the air charge separated from the water."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.9-s4",
+   "section": "23 64 26",
+   "paragraph": "2.9",
+   "text": "Tanks must accommodate expanded water of the system generated within the normal operating temperature range, limiting this pressure increase at all components in the system to the maximum allowable pressure at those components.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "Tanks must accommodate expanded water of the system generated within the normal operating temperature range, limiting this pressure increase at all components in the system to the maximum allowable pressure at those components."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.9-s5",
+   "section": "23 64 26",
+   "paragraph": "2.9",
+   "text": "The only air in the system must be the permanent sealed-in air cushion contained within the expansion tank.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 29,
+     "quote": "The only air in the system must be the permanent sealed-in air cushion contained within the expansion tank.",
+     "continues_to_page": 30
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.10-s1",
+   "section": "23 64 26",
+   "paragraph": "2.10",
+   "text": "[ Provide external air separation tank with an internal design constructed of stainless steel and suitable for creating the required vortex and subsequent air separation.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "[ Provide external air separation tank with an internal design constructed of stainless steel and suitable for creating the required vortex and subsequent air separation."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.10-s2",
+   "section": "23 64 26",
+   "paragraph": "2.10",
+   "text": "Construct tank of be steel, constructed for, and tested to pressure-temperature rating of 862 ka at 66 degrees C 125 psi at 150 degrees F.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "Construct tank of be steel, constructed for, and tested to pressure-temperature rating of 862 ka at 66 degrees C 125 psi at 150 degrees F."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.10-s3",
+   "section": "23 64 26",
+   "paragraph": "2.10",
+   "text": "Tank must have tangential inlets and outlets connections, threaded for 50 mm 2 inches and smaller and flanged for sizes 65 mm 2-1/2 inches and larger.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "Tank must have tangential inlets and outlets connections, threaded for 50 mm 2 inches and smaller and flanged for sizes 65 mm 2-1/2 inches and larger."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.10-s4",
+   "section": "23 64 26",
+   "paragraph": "2.10",
+   "text": "Release air captured in a tank[ to the atmosphere][ vented as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "Release air captured in a tank[ to the atmosphere][ vented as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.10-s5",
+   "section": "23 64 26",
+   "paragraph": "2.10",
+   "text": "Provide tank with a blow-down connection.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "Provide tank with a blow-down connection."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.10-s6",
+   "section": "23 64 26",
+   "paragraph": "2.10",
+   "text": "][Design to separate air from water and to direct released air to automatic air vent.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "][Design to separate air from water and to direct released air to automatic air vent."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.10-s7",
+   "section": "23 64 26",
+   "paragraph": "2.10",
+   "text": "Fabricate tank of steel, constructed for, and tested to an ANSI Class 125 pressure-temperature rating.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "Fabricate tank of steel, constructed for, and tested to an ANSI Class 125 pressure-temperature rating."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11",
+   "text": "Provide a water treatment plan including a layout, control scheme, a list of existing make-up water conditions including the items listed in paragraph WATER ANALYSIS, a list of chemicals, the proportion of chemicals to be added, the final treated water conditions, and a description of environmental concerns for handling the chemicals.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "Provide a water treatment plan including a layout, control scheme, a list of existing make-up water conditions including the items listed in paragraph WATER ANALYSIS, a list of chemicals, the proportion of chemicals to be added, the final treated water conditions, and a description of environmental concerns for handling the chemicals."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.1",
+   "text": "Conditions of make-up water to be supplied to the condenser and chilled water systems are reported in accordance with ASTM D596 and are as follows:",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "Conditions of make-up water to be supplied to the condenser and chilled water systems are reported in accordance with ASTM D596 and are as follows:"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.1-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.1",
+   "text": "Date of Sample [_____] Temperature [_____] degrees C Silica (SiO 2) [_____] ppm (mg/L) Insoluble [_____] ppm (mg/L) Iron, total (Fe) [_____] ppm (mg/L) Aluminum (Al) [_____] ppm (mg/L) Calcium (Ca) [_____] ppm (mg/L) Magnesium (Mg) [_____] ppm (mg/L) Carbonate (HCO 3) [_____] ppm (mg/L) Sulfate (SO 4) [_____] ppm (mg/L) Chloride (Cl) [_____] ppm (mg/L) Nitrate (NO 3) [_____] ppm (mg/L) Turbidity [_____] NTU pH [_____] Residual Chlorine [_____] ppm (mg/L) Total Alkalinity [_____] ppm (mg/L) Non-Carbonate Hardness [_____] ppm (mg/L) Total Hardness [_____] ppm (mg/L) Dissolved Solids [_____] ppm (mg/L) Conductivity [_____] microhm/cm",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 30,
+     "quote": "Date of Sample [_____] Temperature [_____] degrees C Silica (SiO 2) [_____] ppm (mg/L) Insoluble [_____] ppm (mg/L) Iron, total (Fe) [_____] ppm (mg/L) Aluminum (Al) [_____] ppm (mg/L) Calcium (Ca) [_____] ppm (mg/L) Magnesium (Mg) [_____] ppm (mg/L) Carbonate (HCO 3) [_____] ppm (mg/L) Sulfate (SO 4) [_____] ppm (mg/L) Chloride (Cl) [_____] ppm (mg/L) Nitrate (NO 3) [_____] ppm (mg/L) Turbidity [_____] NTU pH [_____] Residual Chlorine [_____] ppm (mg/L) Total Alkalinity [_____] ppm (mg/L) Non-Carbonate Hardness [_____] ppm (mg/L) Total Hardness [_____] ppm (mg/L) Dissolved Solids [_____] ppm (mg/L) Conductivity [_____] microhm/cm",
+     "continues_to_page": 31
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.2",
+   "text": "Chemicals must meet all required federal, state, and local environmental regulations for the treatment of evaporator coils and direct discharge to the sanitary sewer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 31,
+     "quote": "Chemicals must meet all required federal, state, and local environmental regulations for the treatment of evaporator coils and direct discharge to the sanitary sewer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.3",
+   "text": "Provide a [_____] percent concentration by volume of industrial grade propylene glycol in the chilled water.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 31,
+     "quote": "Provide a [_____] percent concentration by volume of industrial grade propylene glycol in the chilled water."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.3",
+   "text": "Test the glycol in accordance with ASTM D1384 with less than 0.013 mm 0.5 mils penetration per year for all system metals.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 31,
+     "quote": "Test the glycol in accordance with ASTM D1384 with less than 0.013 mm 0.5 mils penetration per year for all system metals."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.3-s3",
+   "section": "23 64 26",
+   "paragraph": "2.11.3",
+   "text": "The glycol must contain corrosion inhibitors.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 31,
+     "quote": "The glycol must contain corrosion inhibitors."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.3-s4",
+   "section": "23 64 26",
+   "paragraph": "2.11.3",
+   "text": "The solution must be compatible with pump seals, other elements of the system, and water treatment chemicals used within the system.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 31,
+     "quote": "The solution must be compatible with pump seals, other elements of the system, and water treatment chemicals used within the system.",
+     "continues_to_page": 32
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.4-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.4",
+   "text": "Provide the services of a company regularly engaged in the treatment of[ condenser][ condenser and chilled] water systems to determine the correct chemicals required, the concentrations required, and the water treatment equipment sizes and flow rates required.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 32,
+     "quote": "Provide the services of a company regularly engaged in the treatment of[ condenser][ condenser and chilled] water systems to determine the correct chemicals required, the concentrations required, and the water treatment equipment sizes and flow rates required."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.4-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.4",
+   "text": "The company must maintain the chemical treatment and provide all chemicals required for the[ condenser][ condenser and chilled] water systems for a period of 1 year from the date of occupancy.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 32,
+     "quote": "The company must maintain the chemical treatment and provide all chemicals required for the[ condenser][ condenser and chilled] water systems for a period of 1 year from the date of occupancy."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.4-s3",
+   "section": "23 64 26",
+   "paragraph": "2.11.4",
+   "text": "The chemical treatment and services provided over the 1 year period must meet the requirements of this specification as well as the recommendations from the manufacturers of the condenser and evaporator coils.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 32,
+     "quote": "The chemical treatment and services provided over the 1 year period must meet the requirements of this specification as well as the recommendations from the manufacturers of the condenser and evaporator coils."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.5-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.5",
+   "text": "Provide a shot feeder on the chilled water piping as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 32,
+     "quote": "Provide a shot feeder on the chilled water piping as indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.5-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.5",
+   "text": "Furnish the feeder with an air vent, gauge glass, funnel, valves, fittings, and piping.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 32,
+     "quote": "Furnish the feeder with an air vent, gauge glass, funnel, valves, fittings, and piping."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6",
+   "text": "The water treatment system must be capable of[ automatically][ continuously] feeding chemicals and bleeding the system to prevent corrosion, scale, and biological formations.[ Automatic chemical feed systems must automatically feed chemicals into the condenser water based on varying system conditions.][ Continuous chemical feed systems must continuously feed chemicals into the condenser water at a constant rate.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 32,
+     "quote": "The water treatment system must be capable of[ automatically][ continuously] feeding chemicals and bleeding the system to prevent corrosion, scale, and biological formations.[ Automatic chemical feed systems must automatically feed chemicals into the condenser water based on varying system conditions.][ Continuous chemical feed systems must continuously feed chemicals into the condenser water at a constant rate."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.1",
+   "text": "Provide one pump of the positive displacement diaphragm type for each chemical feed tank.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide one pump of the positive displacement diaphragm type for each chemical feed tank."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.1-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.1",
+   "text": "The flow rate of the pumps must be adjustable from 0 to 100 percent while in operation.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "The flow rate of the pumps must be adjustable from 0 to 100 percent while in operation."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.1-s3",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.1",
+   "text": "The discharge pressure of pumps must not be less than 1.5 times the line pressure at the point of connection.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "The discharge pressure of pumps must not be less than 1.5 times the line pressure at the point of connection."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.1-s4",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.1",
+   "text": "Provide each pump with a pressure relief valve and a check valve mounted in the pump discharge.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide each pump with a pressure relief valve and a check valve mounted in the pump discharge."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.2",
+   "text": "Provide two chemical tanks constructed of[ high density polyethylene][ stainless steel] with a hinged cover.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide two chemical tanks constructed of[ high density polyethylene][ stainless steel] with a hinged cover."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.2",
+   "text": "Provide the tanks with sufficient capacity to require recharging only once per 7 days during normal operation.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide the tanks with sufficient capacity to require recharging only once per 7 days during normal operation."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.2-s3",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.2",
+   "text": "Include a level indicating device and an electric agitator with each tank.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Include a level indicating device and an electric agitator with each tank."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.3-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.3",
+   "text": "Provide an injection assembly at each chemical injection point along the condenser water piping as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide an injection assembly at each chemical injection point along the condenser water piping as indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.3-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.3",
+   "text": "Include a shutoff valve and check valve at the point of entrance into the condenser water line for each assembly.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Include a shutoff valve and check valve at the point of entrance into the condenser water line for each assembly."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.4-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.4",
+   "text": "Provide water meters with an electric contacting register and remote accumulative counter.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide water meters with an electric contacting register and remote accumulative counter."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.4-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.4",
+   "text": "Install the water meter within the make-up water line, as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Install the water meter within the make-up water line, as indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.5-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.5",
+   "text": "Provide timers of the automatic reset, adjustable type, and electrically operated, suitable for a 120 volt current.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide timers of the automatic reset, adjustable type, and electrically operated, suitable for a 120 volt current."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.6-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.6",
+   "text": "Provide a NEMA 12 control enclosure panel suitable for surface mounting.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide a NEMA 12 control enclosure panel suitable for surface mounting."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.6-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.6",
+   "text": "Construct panel of[ stainless steel][ steel] with a hinged door and lock.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Construct panel of[ stainless steel][ steel] with a hinged door and lock."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.6-s3",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.6",
+   "text": "Provide a laminated plastic nameplate on the panel identifying each of the following functions:",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "Provide a laminated plastic nameplate on the panel identifying each of the following functions:"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.6-s4",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.6",
+   "text": "(1) Main power switch and indicating light",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "(1) Main power switch and indicating light"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.6-s5",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.6",
+   "text": "(2) MAN-OFF-AUTO selector switch",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "(2) MAN-OFF-AUTO selector switch"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.6-s6",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.6",
+   "text": "(3) Indicating lamp for bleed-off valve",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "(3) Indicating lamp for bleed-off valve"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.6-s7",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.6",
+   "text": "(4) Indicating lamp for each chemical feed pump (5) Set point reading for each timer",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 33,
+     "quote": "(4) Indicating lamp for each chemical feed pump (5) Set point reading for each timer",
+     "continues_to_page": 34
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.7-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.7",
+   "text": "Construct piping and fittings of[ schedule 80 PVC][ stainless steel] suitable for the water treatment chemicals.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 34,
+     "quote": "Construct piping and fittings of[ schedule 80 PVC][ stainless steel] suitable for the water treatment chemicals."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.8-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.8",
+   "text": "[Add the chemicals based upon sensing the make-up water flow rate and activating appropriate timers.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 34,
+     "quote": "[Add the chemicals based upon sensing the make-up water flow rate and activating appropriate timers."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.8-s2",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.8",
+   "text": "Provide a separate timer for each chemical.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 34,
+     "quote": "Provide a separate timer for each chemical."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.8-s3",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.8",
+   "text": "Control the blow down based upon the make-up water flow rate and a separate timer. ][The system must contain an adjustable valve for continuous blow down.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 34,
+     "quote": "Control the blow down based upon the make-up water flow rate and a separate timer. ][The system must contain an adjustable valve for continuous blow down."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.9-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.9",
+   "text": "Provide one test kit of each type required to determine the water quality as outlined within the operation and maintenance manuals.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 34,
+     "quote": "Provide one test kit of each type required to determine the water quality as outlined within the operation and maintenance manuals."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.11.6.10-s1",
+   "section": "23 64 26",
+   "paragraph": "2.11.6.10",
+   "text": "Provide a bleed line with a flow valve of the needle-valve type sized for the flow requirement or fixed orifice in the pump return to the tower.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 34,
+     "quote": "Provide a bleed line with a flow valve of the needle-valve type sized for the flow requirement or fixed orifice in the pump return to the tower."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-a-s1",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Provide motors, controllers, integral disconnects, contactors, and controls with their respective pieces of equipment, except controllers indicated as part of motor control centers.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Provide motors, controllers, integral disconnects, contactors, and controls with their respective pieces of equipment, except controllers indicated as part of motor control centers."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-a-s2",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Provide electrical equipment, including motors and wiring, as specified in Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Provide electrical equipment, including motors and wiring, as specified in Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-a-s3",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Provide manual or automatic control and protective or signal devices required for the operation specified and control wiring required for controls and devices specified, but not shown.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Provide manual or automatic control and protective or signal devices required for the operation specified and control wiring required for controls and devices specified, but not shown."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-a-s4",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "For packaged equipment, the manufacturer must provide controllers including the required monitors and timed restart.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "For packaged equipment, the manufacturer must provide controllers including the required monitors and timed restart."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-b-s1",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Provide high efficiency type, single-phase, fractional-horsepower alternating-current motors, including motors that are part of a system, in accordance with NEMA MG 11.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Provide high efficiency type, single-phase, fractional-horsepower alternating-current motors, including motors that are part of a system, in accordance with NEMA MG 11."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-c-s1",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Provide polyphase, squirrel-cage medium induction motors, including motors that are part of a system, that meet the efficiency ratings for premium efficiency motors in accordance with NEMA MG 00001.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Provide polyphase, squirrel-cage medium induction motors, including motors that are part of a system, that meet the efficiency ratings for premium efficiency motors in accordance with NEMA MG 00001."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-c-s2",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Provide motors in accordance with NEMA MG 00001 and of sufficient size to drive the load at the specified capacity without exceeding the nameplate rating of the motor.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Provide motors in accordance with NEMA MG 00001 and of sufficient size to drive the load at the specified capacity without exceeding the nameplate rating of the motor."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-d-s1",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Motors must be rated for continuous duty with the enclosure specified.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Motors must be rated for continuous duty with the enclosure specified."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-d-s2",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Motor duty requirements must allow for maximum frequency start-stop operation and minimum encountered interval between start and stop.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Motor duty requirements must allow for maximum frequency start-stop operation and minimum encountered interval between start and stop."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-d-s3",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Motor torque must be capable of accelerating the connected load within 20 seconds with 80 percent of the rated voltage maintained at motor terminals during one starting period.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Motor torque must be capable of accelerating the connected load within 20 seconds with 80 percent of the rated voltage maintained at motor terminals during one starting period."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-d-s4",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Provide motor starters complete with thermal overload protection and other necessary appurtenances.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Provide motor starters complete with thermal overload protection and other necessary appurtenances."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-d-s5",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Provide motor bearings with grease supply fittings and grease relief to outside of the enclosure.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Provide motor bearings with grease supply fittings and grease relief to outside of the enclosure."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-e-s1",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "[Where two-speed or variable-speed motors are indicated, solid-state variable-speed controllers may be provided to accomplish the same function.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "[Where two-speed or variable-speed motors are indicated, solid-state variable-speed controllers may be provided to accomplish the same function."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.12-e-s2",
+   "section": "23 64 26",
+   "paragraph": "2.12",
+   "text": "Use solid-state variable-speed controllers for motors rated 7.45 kW 10 hp or less and adjustable frequency drives for larger motors. ][Provide variable frequency drives for motors as specified in Section 26 29 23 ADJUSTABLE SPEED DRIVE (ASD) SYSTEMS UNDER 600 VOLTS.]",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "Use solid-state variable-speed controllers for motors rated 7.45 kW 10 hp or less and adjustable frequency drives for larger motors. ][Provide variable frequency drives for motors as specified in Section 26 29 23 ADJUSTABLE SPEED DRIVE (ASD) SYSTEMS UNDER 600 VOLTS.]"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.1-s1",
+   "section": "23 64 26",
+   "paragraph": "2.13.1",
+   "text": "The factory painting system applied will withstand 125 hours in a salt-spray fog test, except that equipment located outdoors must withstand 500 hours in a salt-spray fog test.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 35,
+     "quote": "The factory painting system applied will withstand 125 hours in a salt-spray fog test, except that equipment located outdoors must withstand 500 hours in a salt-spray fog test."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.1-s2",
+   "section": "23 64 26",
+   "paragraph": "2.13.1",
+   "text": "Conduct salt-spray fog test in accordance with ASTM B117, and as follows: immediately after completion of the test, the paint must show no signs of blistering, wrinkling, or cracking, and no loss of 3 mm 0.125 inch on either side of the scratch mark.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Conduct salt-spray fog test in accordance with ASTM B117, and as follows: immediately after completion of the test, the paint must show no signs of blistering, wrinkling, or cracking, and no loss of 3 mm 0.125 inch on either side of the scratch mark."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.1-s3",
+   "section": "23 64 26",
+   "paragraph": "2.13.1",
+   "text": "The film thickness of the factory painting system applied on the equipment must not be less than the film thickness used on the test specimen.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "The film thickness of the factory painting system applied on the equipment must not be less than the film thickness used on the test specimen."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.1-s4",
+   "section": "23 64 26",
+   "paragraph": "2.13.1",
+   "text": "If manufacturer's standard factory painting system is being proposed for use on surfaces subject to temperatures above 50 degrees C 120 degrees F, the factory painting system must be designed for the temperature service",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "If manufacturer's standard factory painting system is being proposed for use on surfaces subject to temperatures above 50 degrees C 120 degrees F, the factory painting system must be designed for the temperature service"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.2-s1",
+   "section": "23 64 26",
+   "paragraph": "2.13.2",
+   "text": "Clean the surfaces to remove dust, dirt, rust, oil, and grease by wire brushing and solvent degreasing prior to application of paint, except metal surfaces subject to temperatures in excess of 50 degrees C 120 degrees F must be cleaned to bare metal.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Clean the surfaces to remove dust, dirt, rust, oil, and grease by wire brushing and solvent degreasing prior to application of paint, except metal surfaces subject to temperatures in excess of 50 degrees C 120 degrees F must be cleaned to bare metal."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.2-s2",
+   "section": "23 64 26",
+   "paragraph": "2.13.2",
+   "text": "Where hot-dip galvanized steel has been cut, resulting surfaces with no galvanizing must be coated with a zinc-rich coating conforming to ASTM D520, Type I.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Where hot-dip galvanized steel has been cut, resulting surfaces with no galvanizing must be coated with a zinc-rich coating conforming to ASTM D520, Type I."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.2-s3",
+   "section": "23 64 26",
+   "paragraph": "2.13.2",
+   "text": "Color of finish coat must be either aluminum or light gray.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Color of finish coat must be either aluminum or light gray."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.2-a-s1",
+   "section": "23 64 26",
+   "paragraph": "2.13.2",
+   "text": "Temperatures Less Than 50 Degrees C 120 Degrees F: Immediately after cleaning, the metal surfaces subject to temperatures less than 50 degrees C 120 degrees F must receive one coat of pretreatment primer applied to a minimum dry film thickness of 0.0076 mm 0.3 mil, one coat of primer applied to a minimum dry film thickness of 0.0255 mm 1 mil; and two coats of enamel applied to a minimum dry film thickness of 0.0255 mm 1 mil per coat.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Temperatures Less Than 50 Degrees C 120 Degrees F: Immediately after cleaning, the metal surfaces subject to temperatures less than 50 degrees C 120 degrees F must receive one coat of pretreatment primer applied to a minimum dry film thickness of 0.0076 mm 0.3 mil, one coat of primer applied to a minimum dry film thickness of 0.0255 mm 1 mil; and two coats of enamel applied to a minimum dry film thickness of 0.0255 mm 1 mil per coat."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.2-b-s1",
+   "section": "23 64 26",
+   "paragraph": "2.13.2",
+   "text": "Temperatures Between 50 and 205 Degrees C 120 and 400 Degrees F: Metal surfaces subject to temperatures between 50 and 205 degrees C 120 and 400 degrees F must receive two coats of 205 degrees C 400 degrees F heat-resisting enamel applied to a total minimum thickness of 0.05 mm 2 mils.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Temperatures Between 50 and 205 Degrees C 120 and 400 Degrees F: Metal surfaces subject to temperatures between 50 and 205 degrees C 120 and 400 degrees F must receive two coats of 205 degrees C 400 degrees F heat-resisting enamel applied to a total minimum thickness of 0.05 mm 2 mils."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.13.2-c-s1",
+   "section": "23 64 26",
+   "paragraph": "2.13.2",
+   "text": "Temperatures Greater Than 205 Degrees C 400 Degrees F: Metal surfaces subject to temperatures greater than 205 degrees C 400 degrees F must receive two coats of 315 degrees C 600 degrees F heat-resisting paint applied to a total minimum dry film thickness of 0.05 mm 2 mils.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Temperatures Greater Than 205 Degrees C 400 Degrees F: Metal surfaces subject to temperatures greater than 205 degrees C 400 degrees F must receive two coats of 315 degrees C 600 degrees F heat-resisting paint applied to a total minimum dry film thickness of 0.05 mm 2 mils."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.14-s1",
+   "section": "23 64 26",
+   "paragraph": "2.14",
+   "text": "As a minimum, factory insulated items installed indoors must have a flame spread index no higher than 25 and a smoke developed index no higher than 150.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "As a minimum, factory insulated items installed indoors must have a flame spread index no higher than 25 and a smoke developed index no higher than 150."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.14-s2",
+   "section": "23 64 26",
+   "paragraph": "2.14",
+   "text": "Factory insulated items (no jacket) installed indoors and which are located in air plenums, in ceiling spaces, and in attic spaces must have a flame spread index no higher than 25 and a smoke developed index no higher than 50.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Factory insulated items (no jacket) installed indoors and which are located in air plenums, in ceiling spaces, and in attic spaces must have a flame spread index no higher than 25 and a smoke developed index no higher than 50."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.14-s3",
+   "section": "23 64 26",
+   "paragraph": "2.14",
+   "text": "Flame spread and smoke developed indexes must be determined by ASTM E84.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Flame spread and smoke developed indexes must be determined by ASTM E84."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.14-s4",
+   "section": "23 64 26",
+   "paragraph": "2.14",
+   "text": "Test insulation in the same density and installed thickness as the material to be used in the actual construction.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Test insulation in the same density and installed thickness as the material to be used in the actual construction."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.14-s5",
+   "section": "23 64 26",
+   "paragraph": "2.14",
+   "text": "Material supplied by a manufacturer with a jacket must be tested as a composite material.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 36,
+     "quote": "Material supplied by a manufacturer with a jacket must be tested as a composite material."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.14-s6",
+   "section": "23 64 26",
+   "paragraph": "2.14",
+   "text": "Jackets, facings, and adhesives must have a flame spread index no higher than 25 and a smoke developed index no higher than 50 when tested in accordance with ASTM E84.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 37,
+     "quote": "Jackets, facings, and adhesives must have a flame spread index no higher than 25 and a smoke developed index no higher than 50 when tested in accordance with ASTM E84."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.15-s1",
+   "section": "23 64 26",
+   "paragraph": "2.15",
+   "text": "Major equipment including pumps, pump motors, expansion tanks, and air separator tanks must have the manufacturer's name, type or style, model or serial number on a plate secured to the item of equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 37,
+     "quote": "Major equipment including pumps, pump motors, expansion tanks, and air separator tanks must have the manufacturer's name, type or style, model or serial number on a plate secured to the item of equipment."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.15-s2",
+   "section": "23 64 26",
+   "paragraph": "2.15",
+   "text": "Plates must remain durable and legible throughout equipment life and made of[ anodized aluminum][ stainless steel] [_____].",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 37,
+     "quote": "Plates must remain durable and legible throughout equipment life and made of[ anodized aluminum][ stainless steel] [_____]."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-2.15-s3",
+   "section": "23 64 26",
+   "paragraph": "2.15",
+   "text": "Plates must remain fixed in prominent locations with nonferrous screws or bolts.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 37,
+     "quote": "Plates must remain fixed in prominent locations with nonferrous screws or bolts."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1",
+   "text": "Furnish materials required to make connections into existing systems and perform excavating, backfilling, compacting, and other incidental labor as required.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 37,
+     "quote": "Furnish materials required to make connections into existing systems and perform excavating, backfilling, compacting, and other incidental labor as required."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1",
+   "text": "Furnish labor and tools for making actual connections to existing systems.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 37,
+     "quote": "Furnish labor and tools for making actual connections to existing systems."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.1-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.1",
+   "text": "Provide welding work specified in this section for piping systems in conformance with ASME B31.9, as modified and supplemented by this specification section and the accompanying drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 37,
+     "quote": "Provide welding work specified in this section for piping systems in conformance with ASME B31.9, as modified and supplemented by this specification section and the accompanying drawings."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.1.1-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.1.1",
+   "text": "Welding and cutting safety requirements must be in accordance with AWS Z49.1.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 37,
+     "quote": "Welding and cutting safety requirements must be in accordance with AWS Z49.1."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.3-a-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.3",
+   "text": "The grade must not be less than 2 mm in 1 m 1 inch in 40 feet.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 38,
+     "quote": "The grade must not be less than 2 mm in 1 m 1 inch in 40 feet."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.3-b-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.3",
+   "text": "Provide connections to appliances with malleable iron unions for steel pipe 65 mm 2-1/2 inches or less in diameter, and with flanges for pipe 80 mm 3 inches and above in diameter.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 38,
+     "quote": "Provide connections to appliances with malleable iron unions for steel pipe 65 mm 2-1/2 inches or less in diameter, and with flanges for pipe 80 mm 3 inches and above in diameter."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.3-b-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.3",
+   "text": "Provide connections between ferrous and copper piping with electrically isolated from each other with dielectric waterways or flanges.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 38,
+     "quote": "Provide connections between ferrous and copper piping with electrically isolated from each other with dielectric waterways or flanges."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.3-c-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.3",
+   "text": "Piping located in air plenums must conform to NFPA 90A requirements.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 38,
+     "quote": "Piping located in air plenums must conform to NFPA 90A requirements."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.3-c-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.3",
+   "text": "Pipe and fittings installed in inaccessible conduits or trenches under concrete floor slabs must be welded.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 38,
+     "quote": "Pipe and fittings installed in inaccessible conduits or trenches under concrete floor slabs must be welded."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.3-c-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.3",
+   "text": "Provide electric isolation fittings between dissimilar metals.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 38,
+     "quote": "Provide electric isolation fittings between dissimilar metals."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.4.3-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.4.3",
+   "text": "Beveling, alignment, heat treatment, and inspection of weld must conform to ASME B31.9.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 39,
+     "quote": "Beveling, alignment, heat treatment, and inspection of weld must conform to ASME B31.9."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.4.3-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.4.3",
+   "text": "Electrodes must be stored and dried in accordance with AWS D1.1/D1.1M or as recommended by the manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 39,
+     "quote": "Electrodes must be stored and dried in accordance with AWS D1.1/D1.1M or as recommended by the manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.4.4-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.4.4",
+   "text": "Pipe and groove dimensions must comply with the tolerances specified by the coupling manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 39,
+     "quote": "Pipe and groove dimensions must comply with the tolerances specified by the coupling manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.4.6-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.4.6",
+   "text": "Gaskets must be suitable for the intended application.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 39,
+     "quote": "Gaskets must be suitable for the intended application."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.5-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.5",
+   "text": "Install isolation gate, ball, or butterfly valves on each side of each piece of equipment, at the midpoint of all looped mains, and at any other points indicated or required for draining, isolating, or sectionalizing purpose.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Install isolation gate, ball, or butterfly valves on each side of each piece of equipment, at the midpoint of all looped mains, and at any other points indicated or required for draining, isolating, or sectionalizing purpose."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.5-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.5",
+   "text": "Identify each valve except check valves.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Identify each valve except check valves."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.5-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.5",
+   "text": "Install valves in horizontal lines with stems at or above the horizontal plane.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Install valves in horizontal lines with stems at or above the horizontal plane."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.5-s4",
+   "section": "23 64 26",
+   "paragraph": "3.1.5",
+   "text": "Install calibrated balancing valves with a minimum unrestricted straight pipe length equivalent to 3-pipe diameters upstream and 1-pipe diameter downstream immediately adjacent the valve, or the manufacturer's recommended amounts, if greater.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Install calibrated balancing valves with a minimum unrestricted straight pipe length equivalent to 3-pipe diameters upstream and 1-pipe diameter downstream immediately adjacent the valve, or the manufacturer's recommended amounts, if greater."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.6-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.6",
+   "text": "Provide air vents at all high points, on all water coils, and where indicated to ensure adequate venting of the piping system.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Provide air vents at all high points, on all water coils, and where indicated to ensure adequate venting of the piping system."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.7-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.7",
+   "text": "Provide drains at all low points and where indicated to ensure complete drainage of the piping.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Provide drains at all low points and where indicated to ensure complete drainage of the piping."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.7-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.7",
+   "text": "Drains must be accessible, and consist of nipples and caps or plugged tees unless otherwise indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Drains must be accessible, and consist of nipples and caps or plugged tees unless otherwise indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.8-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.8",
+   "text": "Provide hangers, when required to suspend the connectors, of the type recommended by the flexible pipe connector manufacturer and at the intervals recommended.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Provide hangers, when required to suspend the connectors, of the type recommended by the flexible pipe connector manufacturer and at the intervals recommended."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.9-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.9",
+   "text": "Thermal wells for insertion thermometers and thermostats must extend beyond thermal insulation surface not less than 25 mm 1 inch.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Thermal wells for insertion thermometers and thermostats must extend beyond thermal insulation surface not less than 25 mm 1 inch."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10",
+   "text": "Pipe hangers, inserts, and supports must conform to MSS SP-58, except as supplemented and modified in this specification section.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 40,
+     "quote": "Pipe hangers, inserts, and supports must conform to MSS SP-58, except as supplemented and modified in this specification section."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.3-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.3",
+   "text": "Type 19 and 23 C-clamps must be torqued per MSS SP-58 and have both locknuts and retaining devices, furnished by the manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Type 19 and 23 C-clamps must be torqued per MSS SP-58 and have both locknuts and retaining devices, furnished by the manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.4-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.4",
+   "text": "Furnish Type 20 attachments used on angles and channels with an added malleable-iron heel plate or adapter.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Furnish Type 20 attachments used on angles and channels with an added malleable-iron heel plate or adapter."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.5-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.5",
+   "text": "Where Type 39 saddle or Type 40 shield are permitted for a particular pipe attachment application, the Type 39 saddle, connected to the pipe, must be used on all pipe 100 mm 4 inches and larger when the temperature of the medium is 16 degrees C 60 degrees F or higher.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Where Type 39 saddle or Type 40 shield are permitted for a particular pipe attachment application, the Type 39 saddle, connected to the pipe, must be used on all pipe 100 mm 4 inches and larger when the temperature of the medium is 16 degrees C 60 degrees F or higher."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.5-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.5",
+   "text": "Type 40 shields must be used on all piping less than 100 mm 4 inches and all piping 100 mm 4 inches and larger carrying medium less than 16 degrees C 60 degrees F.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Type 40 shields must be used on all piping less than 100 mm 4 inches and all piping 100 mm 4 inches and larger carrying medium less than 16 degrees C 60 degrees F."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.5-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.5",
+   "text": "A high density insulation insert of cellular glass must be used under the Type 40 shield for piping 50 mm 2 inches and larger.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "A high density insulation insert of cellular glass must be used under the Type 40 shield for piping 50 mm 2 inches and larger."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.6-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.6",
+   "text": "Horizontal pipe supports must be spaced as specified in MSS SP-58 and a support installed not over 300 mm 1 foot from the pipe fitting joint at each change in direction of the piping.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Horizontal pipe supports must be spaced as specified in MSS SP-58 and a support installed not over 300 mm 1 foot from the pipe fitting joint at each change in direction of the piping."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.6-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.6",
+   "text": "Space pipe supports not over 1.5 m 5 feet apart at valves.[ Pipe hanger loads suspended from steel joist with hanger loads between panel points in excess of 23 kg 50 pounds must have the excess hanger loads suspended from panel points.]",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Space pipe supports not over 1.5 m 5 feet apart at valves.[ Pipe hanger loads suspended from steel joist with hanger loads between panel points in excess of 23 kg 50 pounds must have the excess hanger loads suspended from panel points.]"
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.8-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.8",
+   "text": "Provide Type 35 guides using, steel, reinforced polytetrafluoroethylene (PTFE) or graphite slides where required to allow longitudinal pipe movement.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Provide Type 35 guides using, steel, reinforced polytetrafluoroethylene (PTFE) or graphite slides where required to allow longitudinal pipe movement."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.8-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.8",
+   "text": "Provide lateral restraints as required.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Provide lateral restraints as required."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.8-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.8",
+   "text": "Slide materials must be suitable for the system operating temperatures, atmospheric conditions, and bearing loads encountered.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 41,
+     "quote": "Slide materials must be suitable for the system operating temperatures, atmospheric conditions, and bearing loads encountered.",
+     "continues_to_page": 42
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.9-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.9",
+   "text": "On piping 100 mm 4 inches and larger, a Type 39 saddle must be used.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 42,
+     "quote": "On piping 100 mm 4 inches and larger, a Type 39 saddle must be used."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.10-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.10",
+   "text": "Spacing of the base support members must not exceed the hanger and support spacing required for an individual pipe in the multiple pipe run.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 42,
+     "quote": "Spacing of the base support members must not exceed the hanger and support spacing required for an individual pipe in the multiple pipe run."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.11-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.11",
+   "text": "Provide under this section structural steel required for reinforcement to properly support piping, headers, and equipment but not shown.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 42,
+     "quote": "Provide under this section structural steel required for reinforcement to properly support piping, headers, and equipment but not shown."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.11-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.11",
+   "text": "Material used for support must be as specified under Section 05 12 00 STRUCTURAL STEEL.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 42,
+     "quote": "Material used for support must be as specified under Section 05 12 00 STRUCTURAL STEEL."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.12-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.12",
+   "text": "Supports must not be attached to metal decking.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 42,
+     "quote": "Supports must not be attached to metal decking."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.12-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.12",
+   "text": "Provide under this section structural steel brackets required, but not shown, to support piping, headers, and equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 42,
+     "quote": "Provide under this section structural steel brackets required, but not shown, to support piping, headers, and equipment."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.10.12-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.10.12",
+   "text": "Material used for support must be as specified under Section 05 12 00 STRUCTURAL STEEL.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 42,
+     "quote": "Material used for support must be as specified under Section 05 12 00 STRUCTURAL STEEL."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.11-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.11",
+   "text": "Provide pipe alignment guides where indicated for expansion loops, offsets, and bends and as recommended by the manufacturer for expansion joints, not to exceed 1.5 m 5 feet on each side of each expansion joint, and in lines 100 mm 4 inches or smaller not more than 600 mm 2 feet on each side of the joint.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 42,
+     "quote": "Provide pipe alignment guides where indicated for expansion loops, offsets, and bends and as recommended by the manufacturer for expansion joints, not to exceed 1.5 m 5 feet on each side of each expansion joint, and in lines 100 mm 4 inches or smaller not more than 600 mm 2 feet on each side of the joint.",
+     "continues_to_page": 43
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.12-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.12",
+   "text": "Provide anchors where indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 43,
+     "quote": "Provide anchors where indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.12-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.12",
+   "text": "Unless indicated otherwise, anchors must comply with the requirements specified.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 43,
+     "quote": "Unless indicated otherwise, anchors must comply with the requirements specified."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.12-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.12",
+   "text": "Anchors must consist of heavy steel collars with lugs and bolts for clamping and attaching anchor braces, unless otherwise indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 43,
+     "quote": "Anchors must consist of heavy steel collars with lugs and bolts for clamping and attaching anchor braces, unless otherwise indicated."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.12-s4",
+   "section": "23 64 26",
+   "paragraph": "3.1.12",
+   "text": "Install anchor braces in the most effective manner to secure the desired results using turnbuckles where required.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 43,
+     "quote": "Install anchor braces in the most effective manner to secure the desired results using turnbuckles where required."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.13",
+   "text": "Except as indicated otherwise, piping sleeves must comply with requirements specified.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 43,
+     "quote": "Except as indicated otherwise, piping sleeves must comply with requirements specified."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.13",
+   "text": "Sleeves in nonload bearing surfaces must be galvanized sheet metal, conforming to ASTM A653/A653M, Coating Class G-90, 1.0 mm 20 gauge.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 43,
+     "quote": "Sleeves in nonload bearing surfaces must be galvanized sheet metal, conforming to ASTM A653/A653M, Coating Class G-90, 1.0 mm 20 gauge."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.13",
+   "text": "Sleeves in load bearing surfaces must be uncoated carbon steel pipe, conforming to ASTM A53/A53M,[ Schedule 30][ Schedule 20][ Standard weight].",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 43,
+     "quote": "Sleeves in load bearing surfaces must be uncoated carbon steel pipe, conforming to ASTM A53/A53M,[ Schedule 30][ Schedule 20][ Standard weight]."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.2-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.2",
+   "text": "Provide pipes passing through concrete or masonry wall or concrete floors or roofs with pipe sleeves fitted into place at the time of construction.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 44,
+     "quote": "Provide pipes passing through concrete or masonry wall or concrete floors or roofs with pipe sleeves fitted into place at the time of construction."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.2-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.2",
+   "text": "Sleeves must be of such size as to provide a minimum of 6.35 mm 1/4 inch all-around clearance between bare pipe and sleeves or between jacketed-insulation and sleeves.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 44,
+     "quote": "Sleeves must be of such size as to provide a minimum of 6.35 mm 1/4 inch all-around clearance between bare pipe and sleeves or between jacketed-insulation and sleeves."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.2-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.2",
+   "text": "Except in pipe chases or interior walls, the annular space between pipe and sleeve or between jacket over-insulation and sleeve must be sealed in accordance with Section 07 92 00 JOINT SEALANTS.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 44,
+     "quote": "Except in pipe chases or interior walls, the annular space between pipe and sleeve or between jacket over-insulation and sleeve must be sealed in accordance with Section 07 92 00 JOINT SEALANTS."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.3-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.3",
+   "text": "Install pipes passing through roof or floor waterproofing membrane through a 5.17 kg/sq. m .17 ounce copper sleeve, or a 0.81 mm 0.032 inch thick aluminum sleeve, each within an integral skirt or flange.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 44,
+     "quote": "Install pipes passing through roof or floor waterproofing membrane through a 5.17 kg/sq. m .17 ounce copper sleeve, or a 0.81 mm 0.032 inch thick aluminum sleeve, each within an integral skirt or flange."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.3-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.3",
+   "text": "Flashing sleeve must be suitably formed, and skirt or flange must extend not less than 200 mm 8 inches from the pipe and be set over the roof or floor membrane in a troweled coating of bituminous cement.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 44,
+     "quote": "Flashing sleeve must be suitably formed, and skirt or flange must extend not less than 200 mm 8 inches from the pipe and be set over the roof or floor membrane in a troweled coating of bituminous cement."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.3-b-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.3",
+   "text": "Provide seals of interlocking synthetic rubber links shaped to continuously fill the annular space between the pipe/conduit and sleeve with corrosion protected carbon steel bolts, nuts, and pressure plates.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 44,
+     "quote": "Provide seals of interlocking synthetic rubber links shaped to continuously fill the annular space between the pipe/conduit and sleeve with corrosion protected carbon steel bolts, nuts, and pressure plates."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.3-c-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.3",
+   "text": "After the seal assembly is properly positioned in the sleeve, tightening of the bolt must cause the rubber sealing elements to expand and provide a watertight seal between the pipe/conduit and the sleeve.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 44,
+     "quote": "After the seal assembly is properly positioned in the sleeve, tightening of the bolt must cause the rubber sealing elements to expand and provide a watertight seal between the pipe/conduit and the sleeve."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.3-c-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.3",
+   "text": "The Contractor electing to use the modular mechanical type seals must provide sleeves of the proper diameters.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 44,
+     "quote": "The Contractor electing to use the modular mechanical type seals must provide sleeves of the proper diameters."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.13.5-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.13.5",
+   "text": "Provide escutcheons for finished surfaces where exposed piping, bare or insulated, pass through floors, walls, or ceilings, except in boiler, utility, or equipment rooms.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 45,
+     "quote": "Provide escutcheons for finished surfaces where exposed piping, bare or insulated, pass through floors, walls, or ceilings, except in boiler, utility, or equipment rooms."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.17.2-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.17.2",
+   "text": "Provide a color coding scheme for locating hidden piping in accordance with[ Section 22 00 00 PLUMBING, GENERAL PURPOSE][ Section 22 00 70 PLUMBING FOR HEALTHCARE FACILITIES].",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 46,
+     "quote": "Provide a color coding scheme for locating hidden piping in accordance with[ Section 22 00 00 PLUMBING, GENERAL PURPOSE][ Section 22 00 70 PLUMBING FOR HEALTHCARE FACILITIES]."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.18-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.18",
+   "text": "Provide access panels where indicated for all concealed valves, vents, controls, and additionally for items requiring inspection or maintenance.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 46,
+     "quote": "Provide access panels where indicated for all concealed valves, vents, controls, and additionally for items requiring inspection or maintenance."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.18-s2",
+   "section": "23 64 26",
+   "paragraph": "3.1.18",
+   "text": "Provide access panels of sufficient size and located so that the concealed items may be serviced and maintained or completely removed and replaced.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 46,
+     "quote": "Provide access panels of sufficient size and located so that the concealed items may be serviced and maintained or completely removed and replaced."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.18-s3",
+   "section": "23 64 26",
+   "paragraph": "3.1.18",
+   "text": "Provide access panels as specified in[ Section 08 31 00 ACCESS DOORS AND PANELS][ Section 05 51 33 METAL LADDERS][ Section 05 52 00 METAL RAILINGS][ Section 05 51 00 METAL STAIRS].",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 46,
+     "quote": "Provide access panels as specified in[ Section 08 31 00 ACCESS DOORS AND PANELS][ Section 05 51 33 METAL LADDERS][ Section 05 52 00 METAL RAILINGS][ Section 05 51 00 METAL STAIRS]."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.1.19-s1",
+   "section": "23 64 26",
+   "paragraph": "3.1.19",
+   "text": "Install heat trace as indicated and in accordance with 23 05 15 COMMON PIPING FOR HVAC.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 46,
+     "quote": "Install heat trace as indicated and in accordance with 23 05 15 COMMON PIPING FOR HVAC."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.2.1-s1",
+   "section": "23 64 26",
+   "paragraph": "3.2.1",
+   "text": "Plastic pipe to include polypropylene must not be installed in air plenums.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 47,
+     "quote": "Plastic pipe to include polypropylene must not be installed in air plenums."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.2.1-s2",
+   "section": "23 64 26",
+   "paragraph": "3.2.1",
+   "text": "Plastic pipe to include polypropylene must not be installed in a pressure piping system in buildings greater than three stories, including any basement levels.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 47,
+     "quote": "Plastic pipe to include polypropylene must not be installed in a pressure piping system in buildings greater than three stories, including any basement levels."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.2.4-s1",
+   "section": "23 64 26",
+   "paragraph": "3.2.4",
+   "text": "Water, rather than air, must be used for pressure testing plastic pipe.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 47,
+     "quote": "Water, rather than air, must be used for pressure testing plastic pipe."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.3-s1",
+   "section": "23 64 26",
+   "paragraph": "3.3",
+   "text": "Install electrical equipment in accordance with NFPA 70 and manufacturers instructions.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 47,
+     "quote": "Install electrical equipment in accordance with NFPA 70 and manufacturers instructions."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.4-s1",
+   "section": "23 64 26",
+   "paragraph": "3.4",
+   "text": "Provide a temporary bypass for all water coils to prevent flushing water from passing through coils.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 47,
+     "quote": "Provide a temporary bypass for all water coils to prevent flushing water from passing through coils."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.4-s2",
+   "section": "23 64 26",
+   "paragraph": "3.4",
+   "text": "Temporary measures, such as piping the overflow from vents to a collecting vessel must be taken to avoid water damage during the venting process.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 47,
+     "quote": "Temporary measures, such as piping the overflow from vents to a collecting vessel must be taken to avoid water damage during the venting process."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.5.1-s1",
+   "section": "23 64 26",
+   "paragraph": "3.5.1",
+   "text": "The factory painting system applied will withstand 125 hours in a salt-spray fog test, except that equipment located outdoors must withstand 500 hours in a salt-spray fog test.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "The factory painting system applied will withstand 125 hours in a salt-spray fog test, except that equipment located outdoors must withstand 500 hours in a salt-spray fog test."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.5.1-s2",
+   "section": "23 64 26",
+   "paragraph": "3.5.1",
+   "text": "Conduct salt-spray fog test in accordance with ASTM B117, and for that test, apply the acceptance criteria as follows: Immediately after completion of the test, the paint must show no signs of blistering, wrinkling, or cracking, and no loss of 3 mm 0.125 inch on either side of the scratch mark.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "Conduct salt-spray fog test in accordance with ASTM B117, and for that test, apply the acceptance criteria as follows: Immediately after completion of the test, the paint must show no signs of blistering, wrinkling, or cracking, and no loss of 3 mm 0.125 inch on either side of the scratch mark."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.5.1-s3",
+   "section": "23 64 26",
+   "paragraph": "3.5.1",
+   "text": "The film thickness of the factory painting system applied on the equipment must not be less than the film thickness used on the test specimen.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "The film thickness of the factory painting system applied on the equipment must not be less than the film thickness used on the test specimen."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.5.1-s4",
+   "section": "23 64 26",
+   "paragraph": "3.5.1",
+   "text": "If manufacturer's standard factory painting system is being proposed for use on surfaces subject to temperatures above 50 degrees C 120 degrees F, the factory painting system must be designed for the temperature service.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "If manufacturer's standard factory painting system is being proposed for use on surfaces subject to temperatures above 50 degrees C 120 degrees F, the factory painting system must be designed for the temperature service."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.5.2-s1",
+   "section": "23 64 26",
+   "paragraph": "3.5.2",
+   "text": "Clean the surfaces to remove dust, dirt, rust, oil and grease by wire brushing and solvent degreasing prior to application of paint, except metal surfaces subject to temperatures in excess of 50 degrees C 120 degrees F must be cleaned to bare metal.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "Clean the surfaces to remove dust, dirt, rust, oil and grease by wire brushing and solvent degreasing prior to application of paint, except metal surfaces subject to temperatures in excess of 50 degrees C 120 degrees F must be cleaned to bare metal."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.5.2-a-s1",
+   "section": "23 64 26",
+   "paragraph": "3.5.2",
+   "text": "Temperatures Less Than 50 Degrees C 120 Degrees F: Immediately after cleaning, the metal surfaces subject to temperatures less than 50 degrees C 120 degrees F must receive one coat of pretreatment primer applied to a minimum dry film thickness of 0.0076 mm 0.3 mil, one coat of primer applied to a minimum dry film thickness of 0.0255 mm 1 mil; and two coats of enamel applied to a minimum dry film thickness of 0.0255 mm 1 mil per coat.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "Temperatures Less Than 50 Degrees C 120 Degrees F: Immediately after cleaning, the metal surfaces subject to temperatures less than 50 degrees C 120 degrees F must receive one coat of pretreatment primer applied to a minimum dry film thickness of 0.0076 mm 0.3 mil, one coat of primer applied to a minimum dry film thickness of 0.0255 mm 1 mil; and two coats of enamel applied to a minimum dry film thickness of 0.0255 mm 1 mil per coat."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.5.2-b-s1",
+   "section": "23 64 26",
+   "paragraph": "3.5.2",
+   "text": "Temperatures Between 50 and 205 degrees C 120 and 400 degrees F: Metal surfaces subject to temperatures between 50 and 205 degrees C 120 and 400 degrees F must receive two coats of 205 degrees C 400 degrees F heat-resisting enamel applied to a total minimum thickness of 0.05 mm 2 mils.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "Temperatures Between 50 and 205 degrees C 120 and 400 degrees F: Metal surfaces subject to temperatures between 50 and 205 degrees C 120 and 400 degrees F must receive two coats of 205 degrees C 400 degrees F heat-resisting enamel applied to a total minimum thickness of 0.05 mm 2 mils."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.5.2-c-s1",
+   "section": "23 64 26",
+   "paragraph": "3.5.2",
+   "text": "Temperatures Greater Than 205 Degrees C 400 degrees F: Metal surfaces subject to temperatures greater than 205 degrees C 400 degrees F must receive two coats of 315 degrees C 600 degrees F heat-resisting paint applied to a total minimum dry film thickness of 0.05 mm 2 mils.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "Temperatures Greater Than 205 Degrees C 400 degrees F: Metal surfaces subject to temperatures greater than 205 degrees C 400 degrees F must receive two coats of 315 degrees C 600 degrees F heat-resisting paint applied to a total minimum dry film thickness of 0.05 mm 2 mils."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.6-s1",
+   "section": "23 64 26",
+   "paragraph": "3.6",
+   "text": "Any material, equipment, instruments, and personnel required for the test must be provided by the Contractor.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 48,
+     "quote": "Any material, equipment, instruments, and personnel required for the test must be provided by the Contractor."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.6.2-s1",
+   "section": "23 64 26",
+   "paragraph": "3.6.2",
+   "text": "Test concealed and insulated piping in place before concealing.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 49,
+     "quote": "Test concealed and insulated piping in place before concealing."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.6.2-s2",
+   "section": "23 64 26",
+   "paragraph": "3.6.2",
+   "text": "Submit for approval pressure tests reports covering the above specified piping pressure tests; describe the systems tested, test results, defects found and repaired, and signature of the pressure tests' director.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 49,
+     "quote": "Submit for approval pressure tests reports covering the above specified piping pressure tests; describe the systems tested, test results, defects found and repaired, and signature of the pressure tests' director."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.6.2-s3",
+   "section": "23 64 26",
+   "paragraph": "3.6.2",
+   "text": "Provide report in bound 216 by 279 mm 8-1/2 by 11 inch booklets.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 49,
+     "quote": "Provide report in bound 216 by 279 mm 8-1/2 by 11 inch booklets."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.6.2-s4",
+   "section": "23 64 26",
+   "paragraph": "3.6.2",
+   "text": "Include initial test summaries, all repairs and adjustments made, and the final test results.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 49,
+     "quote": "Include initial test summaries, all repairs and adjustments made, and the final test results."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.6.3-s1",
+   "section": "23 64 26",
+   "paragraph": "3.6.3",
+   "text": "Submit for approval the specified condenser water quality test reports.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 49,
+     "quote": "Submit for approval the specified condenser water quality test reports."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.6.3-s2",
+   "section": "23 64 26",
+   "paragraph": "3.6.3",
+   "text": "The analysis and resulting reports must include the following information recorded in accordance with ASTM D596.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 49,
+     "quote": "The analysis and resulting reports must include the following information recorded in accordance with ASTM D596."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.6.4.2-s1",
+   "section": "23 64 26",
+   "paragraph": "3.6.4.2",
+   "text": "Coordinate with the TAB team, and provide support personnel and equipment as specified in Section 23 05 93 TESTING, ADJUSTING AND BALANCING FOR HVAC to assist TAB team to meet the TAB work requirements.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 50,
+     "quote": "Coordinate with the TAB team, and provide support personnel and equipment as specified in Section 23 05 93 TESTING, ADJUSTING AND BALANCING FOR HVAC to assist TAB team to meet the TAB work requirements."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.7-s1",
+   "section": "23 64 26",
+   "paragraph": "3.7",
+   "text": "Furnish the services of competent instructors to give full instruction to the designated Government personnel in the adjustment, operation, and maintenance, including pertinent safety requirements and Legionella minimization of the[ chilled water,][ chilled-hot water,][ and][ condenser water piping system[s]] in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 50,
+     "quote": "Furnish the services of competent instructors to give full instruction to the designated Government personnel in the adjustment, operation, and maintenance, including pertinent safety requirements and Legionella minimization of the[ chilled water,][ chilled-hot water,][ and][ condenser water piping system[s]] in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.7-s2",
+   "section": "23 64 26",
+   "paragraph": "3.7",
+   "text": "Instructors must be thoroughly familiar with all parts of the installation and must be instructed in operating theory as well as practical operation and maintenance work.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 50,
+     "quote": "Instructors must be thoroughly familiar with all parts of the installation and must be instructed in operating theory as well as practical operation and maintenance work."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.7-s3",
+   "section": "23 64 26",
+   "paragraph": "3.7",
+   "text": "Submit a lesson plan for the instruction course for approval.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 50,
+     "quote": "Submit a lesson plan for the instruction course for approval."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.7-s4",
+   "section": "23 64 26",
+   "paragraph": "3.7",
+   "text": "The lesson plan and instruction course must be based on the approved operation and maintenance data and maintenance manuals.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 50,
+     "quote": "The lesson plan and instruction course must be based on the approved operation and maintenance data and maintenance manuals."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.7-s5",
+   "section": "23 64 26",
+   "paragraph": "3.7",
+   "text": "Furnish[ one man-day][ [_____][_____] continuous man-days].",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 50,
+     "quote": "Furnish[ one man-day][ [_____][_____] continuous man-days]."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.7-s6",
+   "section": "23 64 26",
+   "paragraph": "3.7",
+   "text": "Use approximately half of the time for classroom instruction and the other time for instruction at the location of equipment or system.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 50,
+     "quote": "Use approximately half of the time for classroom instruction and the other time for instruction at the location of equipment or system."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.8-s1",
+   "section": "23 64 26",
+   "paragraph": "3.8",
+   "text": "If the equipment is found not to conform to the manufacturers recommended conditions, and the water treatment company recommendations have been followed, the water treatment company must provide all chemicals and labor for cleaning or repairing the equipment as required by the manufacturer's recommendations.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 50,
+     "quote": "If the equipment is found not to conform to the manufacturers recommended conditions, and the water treatment company recommendations have been followed, the water treatment company must provide all chemicals and labor for cleaning or repairing the equipment as required by the manufacturer's recommendations."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.8-s2",
+   "section": "23 64 26",
+   "paragraph": "3.8",
+   "text": "Include a comparison of the condition of the cooling tower and condenser with the manufacturer's recommended operating conditions.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 51,
+     "quote": "Include a comparison of the condition of the cooling tower and condenser with the manufacturer's recommended operating conditions."
+    }
+   ]
+  },
+  {
+   "id": "23 64 26-3.8-s3",
+   "section": "23 64 26",
+   "paragraph": "3.8",
+   "text": "Identify all actions taken by the Contractor and manufacturer to correct deficiencies during the first year of service.",
+   "sources": [
+    {
+     "doc": "ufgs-23-64-26",
+     "page": 51,
+     "quote": "Identify all actions taken by the Contractor and manufacturer to correct deficiencies during the first year of service."
+    }
+   ]
+  }
+ ]
+}

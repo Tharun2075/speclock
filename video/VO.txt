@@ -1,0 +1,66 @@
+## S0 hook
+The spec says this weather module may weigh at most 2748 pounds. The vendor submittal says 3092.
+SpecLock caught it, with the page and the exact quote from both documents.
+
+## S1 problem
+A procurement engineer gets a spec section, a vendor submittal, and several bids.
+Today they read every line by hand and compare. Miss one line, like this weight, and the wrong equipment gets bought.
+
+## S2 tools
+SpecLock is an M C P server, a standard way for AI tools to call software, with three tools.
+Extract requirements. Check a submittal. Level bids.
+Every answer carries a page, an exact quote, a confidence, and a hand-off when it is not sure.
+
+## S3 client
+Here a stock M C P client, the official Python S D K, connects over standard input and output.
+It never imports SpecLock. It only speaks M C P.
+This is recorded from a real run on our synthetic example files, with the waiting sped up.
+
+## S4 run
+Extract requirements returns twenty-five requirements, each tied to a page and a quote.
+Check submittal returns twenty-two findings.
+Level bids returns its issues and a recommendation. Then the run ends.
+
+## S5 model
+So what was that run? One run is those three tool calls on the example files.
+It used one model, Claude Sonnet 5.5, text only. No vision model was used.
+Sixteen model calls, fifty-three seconds, about twenty cents of A P I cost. That is the log of this recording, nothing more.
+
+## S6 json
+Here is one real result, as the client received it.
+The document, the page, the exact quote, and a confidence of 0.95. Confidence is the model's own score from zero to one.
+The status is deviates. Below 0.7, the answer becomes unsure and goes to a person.
+
+## S7 unsure
+Here is one it was not sure about. The spec allows no more than 78 amps. The submittal prints minus 3 amps, which makes no sense.
+So SpecLock says: not sure, ask a human.
+It is handed off to the engineer of record.
+
+## S8 tally
+Back to the numbers. The spec has twenty-five requirements, but there are twenty-two findings.
+The other three are general notes in Part 1, such as the enclosure rating, the ambient temperature and the fastener material. They are not checked per product by default.
+Of the twenty-two findings, fourteen comply, four deviate, and four are unsure.
+Besides the weight, the rain sensor is rated for 134 p s i, and the spec asks for at least 160.
+
+## S9 bids
+Last, level bids. Three fictional bids go in.
+Four times 19,250 is 77,000, not the 71,000 printed. That moves this bid's total from 240,800 to 246,800.
+Twelve issues in all, each with its quote.
+
+## S10 approval
+It recommends a bidder, a fictional vendor. It never awards one.
+The state is recommendation for human approval, and approval is required from the buyer's authorised signatory.
+The code has no awarded state at all.
+
+## S11 proof
+The documents are synthetic, with a known answer key. Strict means unsure counts as a miss.
+On the data we tuned on, strict recall is 86.9 percent and precision is 89.0.
+On a fresh test set it had never seen, run once, recall is 84.5 percent and precision 91.0. That second pair is the honest one.
+Every one of 1003 quoted citations is on its page, and there were no false clears.
+On five real public document pairs, text only, 745 of 747 quoted citations were correct.
+The data is synthetic, with an error bar of about ten points, and there is no engineer-confirmed precision yet. Unsure rows go to a person, and human review is required.
+
+## S12 close
+SpecLock. Every requirement locked to a page and a quote.
+Open source, M I T licence, from Dr Tharun Reddy Kandukuri at THATCHED Limited.
+The code is available at the address on screen.

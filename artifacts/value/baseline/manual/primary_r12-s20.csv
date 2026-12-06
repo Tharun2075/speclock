@@ -1,0 +1,4 @@
+ref,parameter,submitted,requirement,spec_page,sub_page,verdict
+6,mechanical seal flow rate,10.1 L/s (160 GPM),min 173 GPM (2.2.K),,,deviates
+13,impeller wall thickness,2.89 in,min 3.34 in (Table 2.9 note 1),,,deviates
+17,motor stator airflow,960 CFM,min 1105 CFM (Table 2.9 governs over 2.2.E 960),,,deviates

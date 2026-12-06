@@ -1,0 +1,5 @@
+ref,parameter,submitted,requirement,spec_page,sub_page,verdict
+5,relief valve service clearance,37 in,min 44 in (2.2.A via 2.10.1),,,deviates
+7,support skirt service voltage,208 V,Option B 480 V selected (1.4),,,deviates
+11,inlet fitting electrical listing,UL 61010 listed only,UL 508A listed (1.3.D),,,deviates
+15,air valve operating weight,5343 lb,max 4377 lb (2.2.O),,,deviates

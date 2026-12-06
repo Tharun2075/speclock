@@ -1,0 +1,142 @@
+{
+  "test": "parser kill (hand count vs extraction, held-out documents)",
+  "generated": "2026-12-04T08:16:15Z",
+  "parser": "src/speclock/parsers/pdf.py (pdfplumber + pypdfium2, written fresh for this entry)",
+  "rule": "SWAP to Docling if recall < 0.8 on any document or any page span missing; else KEEP",
+  "verdict": "KEEP",
+  "swap_reasons": [],
+  "documents": {
+    "ufgs-23-64-26": {
+      "hand_count": 9,
+      "extracted": 9,
+      "page_spans_ok": true,
+      "recall": 1.0,
+      "heading_crosscheck": {
+        "pdftotext_headings": 334,
+        "speclock_headings": 334,
+        "both": 334,
+        "agreement": 1.0
+      }
+    },
+    "ufgs-26-24-13": {
+      "hand_count": 19,
+      "extracted": 19,
+      "page_spans_ok": true,
+      "recall": 1.0,
+      "heading_crosscheck": {
+        "pdftotext_headings": 158,
+        "speclock_headings": 154,
+        "both": 154,
+        "agreement": 0.975
+      }
+    },
+    "siemens-sivacon-s8plus-catalog": {
+      "hand_count": 7,
+      "extracted": 7,
+      "page_spans_ok": true,
+      "recall": 1.0
+    },
+    "trane-rthd-prc020m": {
+      "hand_count": 60,
+      "extracted": 60,
+      "page_spans_ok": true,
+      "recall": 1.0
+    }
+  },
+  "pages": [
+    {
+      "doc": "ufgs-23-64-26",
+      "page": 20,
+      "kind": "spec",
+      "set": "fix",
+      "hand_count": 9,
+      "extracted": 9,
+      "recall": 1.0,
+      "page_spans_ok": true,
+      "text_source": "pdfplumber",
+      "table_strategies": [
+        "lines"
+      ],
+      "missed": []
+    },
+    {
+      "doc": "ufgs-26-24-13",
+      "page": 15,
+      "kind": "spec",
+      "set": "fix",
+      "hand_count": 8,
+      "extracted": 8,
+      "recall": 1.0,
+      "page_spans_ok": true,
+      "text_source": "pdfplumber",
+      "table_strategies": [],
+      "missed": []
+    },
+    {
+      "doc": "ufgs-26-24-13",
+      "page": 22,
+      "kind": "spec",
+      "set": "confirm",
+      "hand_count": 11,
+      "extracted": 11,
+      "recall": 1.0,
+      "page_spans_ok": true,
+      "text_source": "pdfplumber",
+      "table_strategies": [
+        "lines"
+      ],
+      "missed": []
+    },
+    {
+      "doc": "siemens-sivacon-s8plus-catalog",
+      "page": 92,
+      "kind": "table",
+      "set": "fix",
+      "hand_count": 7,
+      "extracted": 7,
+      "recall": 1.0,
+      "page_spans_ok": true,
+      "text_source": "pdfplumber",
+      "table_strategies": [
+        "text"
+      ],
+      "missed": []
+    },
+    {
+      "doc": "trane-rthd-prc020m",
+      "page": 14,
+      "kind": "table",
+      "set": "fix",
+      "hand_count": 27,
+      "extracted": 27,
+      "recall": 1.0,
+      "page_spans_ok": true,
+      "text_source": "pdfplumber",
+      "table_strategies": [
+        "lines"
+      ],
+      "missed": []
+    },
+    {
+      "doc": "trane-rthd-prc020m",
+      "page": 16,
+      "kind": "table",
+      "set": "confirm",
+      "hand_count": 33,
+      "extracted": 33,
+      "recall": 1.0,
+      "page_spans_ok": true,
+      "text_source": "pdfplumber",
+      "table_strategies": [
+        "lines"
+      ],
+      "missed": []
+    }
+  ],
+  "confirm_set_recall": 1.0,
+  "notes": [
+    "run 1 (before fixes) faults on the 'fix' set: ufgs-26-24-13 p15 headings carry UFGS tailoring brackets ('[2.2.2.4', '][2.2.2.5') and the heading pattern missed all 4; trane-rthd p14 labels came out glued ('Connectionsize') with a fixed 3 pt word gap; siemens p92 values were cut across text-table columns ('2,000, 2,2' | '00').",
+    "fixes: heading pattern accepts leading brackets; word gap scaled to font size (x_tolerance_ratio 0.15); table cells filled with whole words by word centre.",
+    "scorer note: the first scorer run demanded a number equal a whole cell, scoring siemens p92 3/7 though the cells were right ('up to 7,010'); the scorer now matches numbers as whole tokens inside a cell. Parser unchanged."
+  ]
+}

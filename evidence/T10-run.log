@@ -1,0 +1,34 @@
+[local] call 1 in=1630 out=677 t=12:34:17
+[local] call 2 in=1601 out=2493 t=12:35:06
+[local] call 3 in=1619 out=1150 t=12:35:20
+[local] call 4 in=1636 out=2391 t=12:35:56
+[local] call 5 in=1613 out=1106 t=12:36:13
+[local] call 6 in=1450 out=956 t=12:36:31
+[local] call 7 in=1550 out=947 t=12:36:45
+[local] call 8 in=1576 out=934 t=12:37:01
+citation check dropped 26 33 53-1.8.1-r7: [{"doc": "ufgs-26-33-53", "page": 1, "quote": "c. ... batteries is 20 to 25 degrees C 68 to 77 degrees", "why": "quote not found on ufgs-26-33-53 p1"}]
+citation check dropped 26 33 53-1.8.1-r8: [{"doc": "ufgs-26-33-53", "page": 1, "quote": "c. ... batteries is 20 to 25 degrees C 68 to 77 degrees", "why": "quote not found on ufgs-26-33-53 p1"}]
+citation check dropped 26 33 53-1.8.1-r9: [{"doc": "ufgs-26-33-53", "page": 1, "quote": "c. ... 10 to 30 degrees C 50 to 86 degrees F,", "why": "quote not found on ufgs-26-33-53 p1"}]
+citation check dropped 26 33 53-1.8.1-r10: [{"doc": "ufgs-26-33-53", "page": 1, "quote": "c. ... 10 to 30 degrees C 50 to 86 degrees F,", "why": "quote not found on ufgs-26-33-53 p1"}]
+citation check dropped 26 33 53-1.8.1-r13: [{"doc": "ufgs-26-33-53", "page": 1, "quote": "d. ... batteries: 10 to 30 degrees C 50 to 86 degrees F.", "why": "quote not found on ufgs-26-33-53 p1"}]
+citation check dropped 26 33 53-1.8.1-r14: [{"doc": "ufgs-26-33-53", "page": 1, "quote": "d. ... batteries: 10 to 30 degrees C 50 to 86 degrees F.", "why": "quote not found on ufgs-26-33-53 p1"}]
+citation check dropped 26 33 53-2.2.1-r5: [{"doc": "ufgs-26-33-53", "page": 2, "quote": "a. Non-Redundant. (2) Parallel Multi-Module. Two or more UPS modules, of the same size, on-line, operating in parallel, with enough capacity to supply the total load.", "why": "quote not found on ufgs-26-33-53 p2"}]
+citation check dropped 26 33 53-2.2.1-r6: [{"doc": "ufgs-26-33-53", "page": 2, "quote": "b. Redundant System. (1) Isolated Redundant System (Segmented Redundant or Hot Standby). One unit on-line supporting the load, while the other unit is operating to provide the bypass source.", "why": "quote not found on ufgs-26-33-53 p2"}]
+citation check dropped 26 33 53-2.2.1-r7: [{"doc": "ufgs-26-33-53", "page": 2, "quote": "b. Redundant System. (2) Parallel Redundant System. Two or more UPS modules, of the same size, on-line, operating in parallel, with more capability than is required to support the total load. If any u", "why": "quote not found on ufgs-26-33-53 p2"}]
+citation check dropped 26 33 53-2.2.1-r8: [{"doc": "ufgs-26-33-53", "page": 2, "quote": "b. Redundant System. (3) Split Bus System. Two parallel redundant systems that may be operated separately or through a tie breaker for increased redundancy. Each UPS system on either side of the split", "why": "quote not found on ufgs-26-33-53 p2"}]
+citation check dropped 26 33 53-2.2.1-r9: [{"doc": "ufgs-26-33-53", "page": 2, "quote": "b. Redundant System. (4) Distributed Redundant System. Distributed redundant configurations is also called tri-redundant. The basis of this design uses three or more UPS modules with independent input", "why": "quote not found on ufgs-26-33-53 p2"}]
+citation check dropped 26 33 53-2.2.1-r10: [{"doc": "ufgs-26-33-53", "page": 2, "quote": "c. Scalable Units.", "why": "quote not found on ufgs-26-33-53 p2"}]
+citation check dropped 26 33 53-2.2.11-r3: [{"doc": "ufgs-26-33-53", "page": 5, "quote": "Use computer grade electrolytic capacitors.", "why": "quote not found on ufgs-26-33-53 p5"}]
+citation check dropped 26 33 53-2.2.11-r4: [{"doc": "ufgs-26-33-53", "page": 5, "quote": "Operate at no more than 95 percent of the voltage rating at the rectifier charging voltage.", "why": "quote not found on ufgs-26-33-53 p5"}]
+citation check dropped 26 33 53-2.3.7-r1: [{"doc": "ufgs-26-33-53", "page": 7, "quote": "Provide a nameplate for each item of equipment bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place.", "why": "quote not found on ufgs-26-33-53 p7"}]
+citation check dropped 26 33 53-2.3.7-r2: [{"doc": "ufgs-26-33-53", "page": 7, "quote": "The nameplate of the distributing agent will not be acceptable.", "why": "quote not found on ufgs-26-33-53 p7"}]
+citation check dropped 26 33 53-2.3.9.2-r2: [{"doc": "ufgs-26-33-53", "page": 8, "quote": "Provide a red, pushbutton with a cover with a label indicating 'UPS Emergency Power Off'.", "why": "quote not found on ufgs-26-33-53 p8"}]
+[local] call 9 in=2153 out=898 t=12:37:13
+SpecLock demo: data center UPS: UFGS 26 33 53, submittal s3353-1, 3 bids (pkg-b-ups)
+  extract_requirements   local model (offline)                196.9s
+  check_submittal        live model                            11.8s
+  level_bids             deterministic scan + model             0.5s
+  total 209.27s, 9 model calls, 14828+11552 tokens, $0.0000
+  bid recommendation (needs human approval): recommendation_for_human_approval
+  NOTE extract_requirements: 87 extracted, 71 in PART 2 PRODUCTS sent to the check
+  wrote /Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/build/speclock/evidence/T10-run.json

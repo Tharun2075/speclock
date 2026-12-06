@@ -1,0 +1,7 @@
+h12[scan] pairs=10 rows=200 deviation_gold=70
+strict recall 0.1571 (11/70)  surfaced recall 0.7 (49/70)
+strict precision 0.6875 flags=16 no_gold_flags=0
+false clears 1  wrong-confident 1  unsure 106/200
+citation validity 1.0 (244/244)  cost usd 0.899
+slices caught/surfaced/gold: {'SCANNED': '2/38/56', 'addendum': '1/6/8', 'cross_reference': '2/6/8', 'general_note': '0/0/8', 'min_max': '0/5/7', 'plain': '1/6/8', 'spec_footnote': '2/7/8', 'table_vs_text': '3/8/8', 'unit': '1/6/8', 'unselected_option': '1/5/7'}
+summary keys: {'true_on_gold': 11, 'false_on_gold': 0, 'duplicate': 5, 'gold_row_precision': 1.0, 'protocol_precision': 1.0, 'go': False}

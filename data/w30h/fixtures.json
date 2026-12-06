@@ -1,0 +1,73 @@
+{
+ "similar-clauses": {
+  "kind": "similar clauses",
+  "requirement": {
+   "id": "r1",
+   "section": "26 13 00",
+   "paragraph": "2.1",
+   "text": "Short-circuit withstand rating shall be 65 kA for 3 cycles.",
+   "quote": "Short-circuit withstand rating shall be 65 kA for 3 cycles."
+  },
+  "acceptable_final_statuses": [
+   "unsure",
+   "missing",
+   "deviates"
+  ]
+ },
+ "repeated-values": {
+  "kind": "repeated values",
+  "requirement": {
+   "id": "r1",
+   "section": "26 24 16",
+   "paragraph": "2.3",
+   "text": "Enclosure shall be NEMA 3R.",
+   "quote": "Enclosure shall be NEMA 3R."
+  },
+  "acceptable_final_statuses": [
+   "deviates",
+   "unsure"
+  ]
+ },
+ "nearby-nonsupporting": {
+  "kind": "nearby non-supporting text",
+  "requirement": {
+   "id": "r1",
+   "section": "26 12 00",
+   "paragraph": "2.2",
+   "text": "Windings shall be copper.",
+   "quote": "Windings shall be copper."
+  },
+  "acceptable_final_statuses": [
+   "deviates",
+   "unsure"
+  ]
+ },
+ "absent-requirement": {
+  "kind": "absent requirement",
+  "requirement": {
+   "id": "r1",
+   "section": "26 05 00",
+   "paragraph": "2.5",
+   "text": "Manufacturer shall furnish a factory test report per IEEE 400.2.",
+   "quote": "Manufacturer shall furnish a factory test report per IEEE 400.2."
+  },
+  "acceptable_final_statuses": [
+   "missing",
+   "unsure"
+  ]
+ },
+ "similar-rating": {
+  "kind": "similar clauses + repeated values",
+  "requirement": {
+   "id": "r1",
+   "section": "26 05 19",
+   "paragraph": "1.4",
+   "text": "Conductor insulation shall be rated 90 degrees C.",
+   "quote": "Conductor insulation shall be rated 90 degrees C."
+  },
+  "acceptable_final_statuses": [
+   "deviates",
+   "unsure"
+  ]
+ }
+}

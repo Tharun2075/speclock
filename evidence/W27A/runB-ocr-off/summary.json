@@ -1,0 +1,330 @@
+{
+  "tools": [
+    "extract_requirements",
+    "check_submittal",
+    "level_bids"
+  ],
+  "wall_s": 35.0,
+  "pairs": {
+    "native": {
+      "errors": [],
+      "t_extract_s": 7.2,
+      "t_check_s": 13.5,
+      "requirements": 12,
+      "findings": {
+        "complies": 7,
+        "deviates": 3
+      },
+      "citations_checked": 32,
+      "citation_failures": 0,
+      "bad": [],
+      "image_pages": 0,
+      "labels": [],
+      "label_rows": [],
+      "unlabelled_image_pages": [],
+      "submittal_low_quality_pages": [],
+      "missing_from_unusable_text": 0,
+      "missing_model_miss": 0,
+      "gold_deviations": [
+        "ir",
+        "spd",
+        "trip"
+      ],
+      "deviations_flagged": [
+        "ir",
+        "spd",
+        "trip"
+      ],
+      "false_flags": [],
+      "wrong_complies": [],
+      "usd": 0.0587,
+      "rows": [
+        {
+          "req": "26 24 13-2.1-r1",
+          "gold_key": "ul891",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "standard Switchboard is listed and labeled to UL 891. meets UL 891 (UL 891 listing and labeling stated.)"
+        },
+        {
+          "req": "26 24 13-2.1-r2",
+          "gold_key": "volt",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "voltage 480Y/277 V, 3-phase, 4-wire, 60 Hz meets 480Y/277 V, 3-phase, 4-wire, 60 Hz (System voltage matches.)"
+        },
+        {
+          "req": "26 24 13-2.1-r3",
+          "gold_key": "bus",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "main bus current 4000 A continuous meets not less than 4000 A (Main bus meets 4000 A.)"
+        },
+        {
+          "req": "26 24 13-2.1-r4",
+          "gold_key": "sccr",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "short-circuit current rating 65 kA symmetrical at 480 V meets not less than 65 kA symmetrical at 480 V (SCCR meets the minimum.)"
+        },
+        {
+          "req": "26 24 13-2.1-r5",
+          "gold_key": "busmat",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "bus material tin-plated copper meets tin-plated copper (Bus material matches.)"
+        },
+        {
+          "req": "26 24 13-2.1-r6",
+          "gold_key": "encl",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "enclosure type NEMA 1 general purpose, front accessible meets NEMA 1 general purpose, front accessible (Enclosure matches.)"
+        },
+        {
+          "req": "26 24 13-2.1-r7",
+          "gold_key": "trip",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "trip unit: requires electronic trip unit with LSIG, submittal states thermal-magnetic, fixed trip (Thermal-magnetic fixed trip is not an electronic LSIG trip un"
+        },
+        {
+          "req": "26 24 13-2.1-r8",
+          "gold_key": "spd",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "SPD rating: requires 200 kA per phase, submittal states 100 kA per phase (SPD rating and UL 1449 edition both fail.)"
+        },
+        {
+          "req": "26 24 13-2.1-r9",
+          "gold_key": "paint",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "finish ANSI 61 light gray meets ANSI 61 (Finish matches.)"
+        },
+        {
+          "req": "26 24 13-2.1-r10",
+          "gold_key": "ir",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "infrared inspection windows: requires provided at each main bus connection, submittal states not provided (IR windows explicitly not provided.)"
+        }
+      ],
+      "rendered": {
+        "file": "cited-native.png",
+        "doc": "native-submittal",
+        "page": 2,
+        "quote": "Switchboard is listed and labeled to UL 891.",
+        "label": "TEXT"
+      }
+    },
+    "scanned": {
+      "errors": [],
+      "t_extract_s": 1.6,
+      "t_check_s": 1.5,
+      "requirements": 0,
+      "findings": {},
+      "citations_checked": 0,
+      "citation_failures": 0,
+      "bad": [],
+      "image_pages": 4,
+      "labels": [
+        "NO TEXT"
+      ],
+      "label_rows": [
+        {
+          "doc": "scanned-spec",
+          "page": 1,
+          "label": "NO TEXT",
+          "confidence": null,
+          "low_quality": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on"
+        },
+        {
+          "doc": "scanned-spec",
+          "page": 2,
+          "label": "NO TEXT",
+          "confidence": null,
+          "low_quality": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on"
+        },
+        {
+          "doc": "scanned-submittal",
+          "page": 1,
+          "label": "NO TEXT",
+          "confidence": null,
+          "low_quality": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on"
+        },
+        {
+          "doc": "scanned-submittal",
+          "page": 2,
+          "label": "NO TEXT",
+          "confidence": null,
+          "low_quality": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on"
+        }
+      ],
+      "unlabelled_image_pages": [],
+      "submittal_low_quality_pages": [
+        1,
+        2
+      ],
+      "missing_from_unusable_text": 0,
+      "missing_model_miss": 0,
+      "gold_deviations": [
+        "coil",
+        "filt",
+        "ul1995"
+      ],
+      "deviations_flagged": [],
+      "false_flags": [],
+      "wrong_complies": [],
+      "usd": 0.0056,
+      "rows": []
+    },
+    "photo": {
+      "errors": [],
+      "t_extract_s": 5.6,
+      "t_check_s": 5.1,
+      "requirements": 11,
+      "findings": {
+        "unsure": 8
+      },
+      "citations_checked": 19,
+      "citation_failures": 0,
+      "bad": [],
+      "image_pages": 2,
+      "labels": [
+        "NO TEXT"
+      ],
+      "label_rows": [
+        {
+          "doc": "photo-submittal",
+          "page": 1,
+          "label": "NO TEXT",
+          "confidence": null,
+          "low_quality": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on"
+        },
+        {
+          "doc": "photo-submittal",
+          "page": 2,
+          "label": "NO TEXT",
+          "confidence": null,
+          "low_quality": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on"
+        }
+      ],
+      "unlabelled_image_pages": [],
+      "submittal_low_quality_pages": [
+        1,
+        2
+      ],
+      "missing_from_unusable_text": 0,
+      "missing_model_miss": 0,
+      "gold_deviations": [
+        "heat",
+        "iso",
+        "sound"
+      ],
+      "deviations_flagged": [],
+      "false_flags": [],
+      "wrong_complies": [],
+      "usd": 0.0287,
+      "rows": [
+        {
+          "req": "26 32 13-2.1-r1",
+          "gold_key": "kw",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on (submittal page(s) 1, 2 have no usable text). Model said missing"
+        },
+        {
+          "req": "26 32 13-2.1-r2",
+          "gold_key": "ul2200",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on (submittal page(s) 1, 2 have no usable text). Model said missing"
+        },
+        {
+          "req": "26 32 13-2.1-r3",
+          "gold_key": "epa",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on (submittal page(s) 1, 2 have no usable text). Model said missing"
+        },
+        {
+          "req": "26 32 13-2.1-r4",
+          "gold_key": "volt",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on (submittal page(s) 1, 2 have no usable text). Model said missing"
+        },
+        {
+          "req": "26 32 13-2.1-r5",
+          "gold_key": "tank",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on (submittal page(s) 1, 2 have no usable text). Model said missing"
+        },
+        {
+          "req": "26 32 13-2.1-r6",
+          "gold_key": "sound",
+          "status": "unsure",
+          "expected": "deviates",
+          "hand_off": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on (submittal page(s) 1, 2 have no usable text). Model said missing"
+        },
+        {
+          "req": "26 32 13-2.1-r7",
+          "gold_key": "iso",
+          "status": "unsure",
+          "expected": "deviates",
+          "hand_off": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on (submittal page(s) 1, 2 have no usable text). Model said missing"
+        },
+        {
+          "req": "26 32 13-2.1-r8",
+          "gold_key": "heat",
+          "status": "unsure",
+          "expected": "deviates",
+          "hand_off": true,
+          "reason": "scanned page with no text layer and OCR is off (SPECLOCK_OCR=0); send a text PDF or turn OCR on (submittal page(s) 1, 2 have no usable text). Model said missing"
+        }
+      ],
+      "rendered": {
+        "file": "cited-photo.png",
+        "doc": "photo-spec",
+        "page": 1,
+        "quote": "Submit product data showing compliance with each requirement in Part 2.",
+        "label": "TEXT"
+      }
+    }
+  },
+  "usd": 0.093,
+  "gate": {
+    "crashes": 0,
+    "citation_failures": 0,
+    "missing_from_unusable_text": 0,
+    "unlabelled_image_pages": 0,
+    "native_has_no_ocr_labels": true,
+    "rendered": 2,
+    "pass": false
+  }
+}

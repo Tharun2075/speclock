@@ -1,0 +1,95 @@
+# Public source documents. Downloaded by data/fetch.sh into data/downloads/ (git-ignored).
+# Vendor PDFs are NEVER committed. sha256 values were recorded at fetch on 2026-12-04;
+# a mismatch means the publisher updated the file (WBDG revises UFGS sections) -> warning, not failure.
+# split: dev = used while building the parser; heldout = used only by scripts/parser_kill.py
+documents:
+  - id: ufgs-26-23-00
+    title: "UFGS 26 23 00 Low-Voltage Switchgear"
+    publisher: WBDG / US DoD (USACE, NAVFAC, AFCEC)
+    licence: "US Government work, public domain"
+    category: spec
+    split: dev
+    url: "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2023%2000.pdf"
+    sha256: 07e60178ac34d022e118f823cf0ffc08b7af35f4c8b2ae6a0405e8153db2333b
+    pages: 40
+  - id: ufgs-26-33-53
+    title: "UFGS 26 33 53 Static Uninterruptible Power Supply (UPS)"
+    publisher: WBDG / US DoD
+    licence: "US Government work, public domain"
+    category: spec
+    split: dev
+    url: "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2033%2053.pdf"
+    sha256: 80889b29aa4d617cc4bda3680837c58790fc99c544dc1f9235d8e1dba3449485
+    pages: 66
+  - id: ufgs-23-64-26
+    title: "UFGS 23 64 26 Chilled, Chilled-Hot, and Condenser Water Piping Systems"
+    publisher: WBDG / US DoD
+    licence: "US Government work, public domain"
+    category: spec
+    split: heldout
+    url: "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2023%2064%2026.pdf"
+    sha256: 8ad4437a54fd3edd92901e5c4cab125ca5a8dd2807a8a6a8536dde9d694f1f1a
+    pages: 51
+  - id: ufgs-26-24-13
+    title: "UFGS 26 24 13 Switchboards"
+    publisher: WBDG / US DoD
+    licence: "US Government work, public domain"
+    category: spec
+    split: heldout
+    url: "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf"
+    sha256: 92ba52524adba448549a22664f5a0c18e257a1a4f331406d5a1e675ce664fb5c
+    pages: 36
+  - id: eaton-magnum-ds-pa01901001e
+    title: "Eaton Magnum DS low-voltage switchgear technical data (PA01901001E)"
+    publisher: Eaton (copy hosted by eatonarabia.com)
+    licence: "manufacturer copyright; public download; not redistributed"
+    category: switchgear
+    split: dev
+    url: "https://eatonarabia.com/wp-content/uploads/2022/01/low-voltage-switchgear-pa01901001e.pdf"
+    sha256: f2d85f917e9276f7a345cac31c7113ba960551caa20627d0812e008187acd5be
+    pages: 2
+  - id: siemens-sivacon-s8plus-catalog
+    title: "Siemens SIVACON S8plus low-voltage switchboard catalog"
+    publisher: Siemens
+    licence: "manufacturer copyright; public download; not redistributed"
+    category: switchgear
+    split: heldout
+    url: "https://assets.new.siemens.com/siemens/assets/api/uuid:397b8ff6-cf9c-470b-a536-1de5508154d7/sids-b10031-01wssivacons8pluso2edeenus-144.pdf"
+    sha256: 4b5d525338e2b29bdc2985efa0e84dc54a6809e8086ae9878047ee359bbb0f61
+    pages: 142
+  - id: eaton-93pm-208-60kw-cutsheet
+    title: "Eaton 93PM 208 V 60 kW UPS cut sheet (reseller copy)"
+    publisher: Eaton (copy hosted by GlobalPWR)
+    licence: "manufacturer copyright; public download; not redistributed"
+    category: ups
+    split: dev
+    url: "https://globalpwr.com/wp-content/uploads/cut-sheets/gps-eaton-93pm-208-60-kw-ups.pdf"
+    sha256: 9e68a7a27d625e41bc2edef3d4e351866a86b6e127c884104403f4db9954dae9
+    pages: 2
+  - id: vertiv-exl-s1-sl-26092
+    title: "Vertiv Liebert EXL S1 1000-1200 kVA site planning data (SL-26092)"
+    publisher: Vertiv
+    licence: "manufacturer copyright; public download; not redistributed"
+    category: ups
+    split: dev
+    url: "https://www.vertiv.com/globalassets/products/critical-power/uninterruptible-power-supplies-ups/liebert-exl-s1-site-planning-data-1000-1200kva-sl-26092.pdf"
+    sha256: 0cd7a33dabfe39844b1593a17c97a8173925687c22f95be0fea78cd4ba981f67
+    pages: 3
+  - id: trane-rtac-140-500-prc006
+    title: "Trane Series R RTAC 140-500 ton air-cooled chiller catalog (RLC-PRC006T-EN)"
+    publisher: Trane (copy hosted by genemco.com)
+    licence: "manufacturer copyright; public download; not redistributed"
+    category: chiller
+    split: dev
+    url: "https://www.genemco.com/cdn/shop/files/rtac140tr.pdf"
+    sha256: ea23d4357be1f78226e216858fa933031209d052ef2f114c8481a41d6436a97c
+    pages: 80
+  - id: trane-rthd-prc020m
+    title: "Trane Series R RTHD 150-430 ton water-cooled chiller catalog (RLC-PRC020M-EN)"
+    publisher: Trane Technologies
+    licence: "manufacturer copyright; public download; not redistributed"
+    category: chiller
+    split: heldout
+    url: "https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/RLC-PRC020M-EN_06012025.pdf"
+    sha256: ba0ed372c351ec840d335fc96ccfd9d433b1f09bc03be6b696286bf8e17a4b9c
+    pages: 40

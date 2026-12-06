@@ -1,0 +1,40 @@
+{
+ "trap_key": "trap",
+ "deviates_row_transitions": {
+  "TP->TP": 33,
+  "FN->FN": 31,
+  "FN->TP": 6
+ },
+ "lost_baseline_tp": [],
+ "fp_flags_base": 19,
+ "fp_flags_cand": 20,
+ "fp_new_in_cand": 1,
+ "fp_gone_in_cand": 0,
+ "per_trap": {
+  "unit": {
+   "gold": 14,
+   "base_tp": 9,
+   "cand_tp": 10
+  },
+  "plain": {
+   "gold": 14,
+   "base_tp": 4,
+   "cand_tp": 5
+  },
+  "min_max": {
+   "gold": 14,
+   "base_tp": 2,
+   "cand_tp": 3
+  },
+  "footnote": {
+   "gold": 14,
+   "base_tp": 8,
+   "cand_tp": 10
+  },
+  "table_vs_text": {
+   "gold": 14,
+   "base_tp": 10,
+   "cand_tp": 11
+  }
+ }
+}

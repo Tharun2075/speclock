@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "to": {
+      "default": "engineer of record",
+      "description": "Role that must decide.",
+      "title": "To",
+      "type": "string"
+    },
+    "reason": {
+      "minLength": 1,
+      "title": "Reason",
+      "type": "string"
+    }
+  },
+  "required": [
+    "reason"
+  ],
+  "title": "Handoff",
+  "type": "object"
+}

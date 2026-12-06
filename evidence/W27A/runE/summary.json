@@ -1,0 +1,433 @@
+{
+  "tools": [
+    "extract_requirements",
+    "check_submittal",
+    "level_bids"
+  ],
+  "wall_s": 84.1,
+  "pairs": {
+    "native": {
+      "errors": [],
+      "t_extract_s": 7.9,
+      "t_check_s": 14.5,
+      "requirements": 12,
+      "findings": {
+        "complies": 7,
+        "deviates": 3,
+        "unsure": 1
+      },
+      "citations_checked": 34,
+      "citation_failures": 0,
+      "bad": [],
+      "image_pages": 0,
+      "labels": [],
+      "label_rows": [],
+      "unlabelled_image_pages": [],
+      "submittal_low_quality_pages": [],
+      "missing_from_unusable_text": 0,
+      "missing_model_miss": 0,
+      "gold_deviations": [
+        "spd",
+        "trip",
+        "volt"
+      ],
+      "deviations_flagged": [
+        "spd",
+        "trip",
+        "volt"
+      ],
+      "false_flags": [],
+      "wrong_complies": [],
+      "usd": 0.0631,
+      "rows": [
+        {
+          "req": "26 24 13-2.1-r1",
+          "gold_key": "ul891",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "standard Switchboard is listed and labeled to UL 891. meets UL 891 (Listed and labeled to UL 891.)"
+        },
+        {
+          "req": "26 24 13-2.1-r2",
+          "gold_key": "volt",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "voltage: requires 480Y/277 V, 3-phase, 4-wire, 60 Hz, submittal states 208Y/120 V, 3-phase, 4-wire, 60 Hz (System voltage is 208Y/120 V, not 480Y/277 V.)"
+        },
+        {
+          "req": "26 24 13-2.1-r3",
+          "gold_key": "bus",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "main bus current 4000 A continuous meets not less than 4000 A (Main bus is 4000 A.)"
+        },
+        {
+          "req": "26 24 13-2.1-r4",
+          "gold_key": "sccr",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "short-circuit current rating 65 kA symmetrical at 480 V meets not less than 65 kA symmetrical at 480 V (Meets the 65 kA minimum.)"
+        },
+        {
+          "req": "26 24 13-2.1-r5",
+          "gold_key": "busmat",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "bus material tin-plated copper meets tin-plated copper (Bus is tin-plated copper.)"
+        },
+        {
+          "req": "26 24 13-2.1-r6",
+          "gold_key": "encl",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "enclosure type NEMA 1 general purpose, front accessible. meets NEMA 1 general purpose, front accessible (Enclosure matches.)"
+        },
+        {
+          "req": "26 24 13-2.1-r7",
+          "gold_key": "trip",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "trip unit: requires electronic trip unit with LSIG functions, submittal states thermal-magnetic, fixed trip (Thermal-magnetic trip is not electronic LSIG.)"
+        },
+        {
+          "req": "26 24 13-2.1-r8",
+          "gold_key": "spd",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "SPD rating: requires 200 kA per phase, submittal states 100 kA per phase (100 kA is below 200 kA.)"
+        },
+        {
+          "req": "26 24 13-2.1-r9",
+          "gold_key": null,
+          "status": "unsure",
+          "expected": null,
+          "hand_off": true,
+          "reason": "the submittal line cited here is already counted as a deviation against 26 24 13-2.1-r8; check whether it also affects this requirement"
+        },
+        {
+          "req": "26 24 13-2.1-r10",
+          "gold_key": "paint",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "finish ANSI 61 light gray meets ANSI 61 light gray (Finish matches.)"
+        },
+        {
+          "req": "26 24 13-2.1-r11",
+          "gold_key": "ir",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "infrared inspection windows provided at each main bus connection meets at each main bus connection (IR windows provided.)"
+        }
+      ],
+      "rendered": {
+        "file": "cited-native.png",
+        "doc": "native-submittal",
+        "page": 1,
+        "quote": "Switchboard is listed and labeled to UL 891.",
+        "label": "TEXT"
+      }
+    },
+    "scanned": {
+      "errors": [],
+      "t_extract_s": 10.1,
+      "t_check_s": 17.0,
+      "requirements": 11,
+      "findings": {
+        "complies": 3,
+        "deviates": 3,
+        "unsure": 2
+      },
+      "citations_checked": 27,
+      "citation_failures": 0,
+      "bad": [],
+      "image_pages": 4,
+      "labels": [
+        "OCR"
+      ],
+      "label_rows": [
+        {
+          "doc": "scanned-spec",
+          "page": 1,
+          "label": "OCR",
+          "confidence": 95.5,
+          "low_quality": false,
+          "rotation": 270,
+          "skew": -1.5
+        },
+        {
+          "doc": "scanned-spec",
+          "page": 2,
+          "label": "OCR",
+          "confidence": 95.1,
+          "low_quality": false,
+          "rotation": 0,
+          "skew": 1.5
+        },
+        {
+          "doc": "scanned-submittal",
+          "page": 1,
+          "label": "OCR",
+          "confidence": 94.9,
+          "low_quality": false,
+          "rotation": 90,
+          "skew": -2.0
+        },
+        {
+          "doc": "scanned-submittal",
+          "page": 2,
+          "label": "OCR",
+          "confidence": 94.2,
+          "low_quality": false,
+          "rotation": 180,
+          "skew": 2.0
+        }
+      ],
+      "unlabelled_image_pages": [],
+      "submittal_low_quality_pages": [],
+      "missing_from_unusable_text": 0,
+      "missing_model_miss": 0,
+      "gold_deviations": [
+        "ctl",
+        "fan",
+        "ul1995"
+      ],
+      "deviations_flagged": [
+        "ctl",
+        "fan",
+        "ul1995"
+      ],
+      "false_flags": [],
+      "wrong_complies": [],
+      "usd": 0.0548,
+      "rows": [
+        {
+          "req": "23 81 23-2.1.A-r1",
+          "gold_key": "cap",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "net sensible cooling capacity 150 kW at 35 C return air meets not less than 150 kW at 35 C return air (Capacity meets the 150 kW minimum at the stated return ai"
+        },
+        {
+          "req": "23 81 23-2.1.B-r1",
+          "gold_key": "ul1995",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "listing: requires UL 1995, submittal states UL 60335-2-40 only (Unit is listed only to UL 60335-2-40, not UL 1995.)"
+        },
+        {
+          "req": "23 81 23-2.1.C-r1",
+          "gold_key": "fan",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "fan type: requires EC plug fans, submittal states belt-driven centrifugal (Fans are belt-driven constant speed, not EC plug fans with variable speed.)"
+        },
+        {
+          "req": "23 81 23-2.1.D-r1",
+          "gold_key": "filt",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "filter rating MERV 13 meets MERV 13; depth 100 mm deep meets 100 mm (Filter rating and depth match.)"
+        },
+        {
+          "req": "23 81 23-2.1.E-r1",
+          "gold_key": "volt",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "OCR could not read a number in a quoted line; check the page image. Model said complies."
+        },
+        {
+          "req": "23 81 23-2.1.F-r1",
+          "gold_key": "sound",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "OCR could not read a number in a quoted line; check the page image. Model said complies."
+        },
+        {
+          "req": "23 81 23-2.1.G-r1",
+          "gold_key": "ctl",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "protocol: requires BACnet/IP, submittal states Modbus RTU only (Only Modbus RTU offered, not BACnet/IP.)"
+        },
+        {
+          "req": "23 81 23-2.1.H-r1",
+          "gold_key": "coil",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "materials copper tube, aluminum fins meets copper tube, aluminum fins; coil pressure rating 1724 kPa meets 1724 kPa (Coil materials and pressure rating match.)"
+        }
+      ],
+      "rendered": {
+        "file": "cited-scanned.png",
+        "doc": "scanned-submittal",
+        "page": 2,
+        "quote": "Net sensible cooling capacity: 150 kW at 35 C return air.",
+        "label": "OCR"
+      }
+    },
+    "photo": {
+      "errors": [],
+      "t_extract_s": 6.1,
+      "t_check_s": 28.1,
+      "requirements": 12,
+      "findings": {
+        "deviates": 3,
+        "complies": 2,
+        "unsure": 4
+      },
+      "citations_checked": 26,
+      "citation_failures": 0,
+      "bad": [],
+      "image_pages": 2,
+      "labels": [
+        "OCR"
+      ],
+      "label_rows": [
+        {
+          "doc": "photo-submittal",
+          "page": 1,
+          "label": "OCR",
+          "confidence": 86.2,
+          "low_quality": false,
+          "rotation": 0,
+          "skew": 0.25
+        },
+        {
+          "doc": "photo-submittal",
+          "page": 2,
+          "label": "OCR",
+          "confidence": 78.8,
+          "low_quality": false,
+          "rotation": 0,
+          "skew": -1.25
+        }
+      ],
+      "unlabelled_image_pages": [],
+      "submittal_low_quality_pages": [],
+      "missing_from_unusable_text": 0,
+      "missing_model_miss": 0,
+      "gold_deviations": [
+        "kw",
+        "sound",
+        "tank"
+      ],
+      "deviations_flagged": [
+        "kw",
+        "sound",
+        "tank"
+      ],
+      "false_flags": [],
+      "wrong_complies": [],
+      "usd": 0.0643,
+      "rows": [
+        {
+          "req": "26 32 13-2.1-r1",
+          "gold_key": "kw",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "standby rating: requires not less than 2000 kW, submittal states 1750 kW (1750 kW is below the 2000 kW minimum.)"
+        },
+        {
+          "req": "26 32 13-2.1-r2",
+          "gold_key": null,
+          "status": "complies",
+          "expected": null,
+          "hand_off": false,
+          "reason": "power factor 0.8 meets 0.8 (Power factor 0.8 stated.)"
+        },
+        {
+          "req": "26 32 13-2.1-r3",
+          "gold_key": "ul2200",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "submittal page(s) 1, 2 were read by OCR, which can drop whole lines; check the page image before treating this item as missing. Model said missing."
+        },
+        {
+          "req": "26 32 13-2.1-r4",
+          "gold_key": "epa",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "submittal page(s) 1, 2 were read by OCR, which can drop whole lines; check the page image before treating this item as missing. Model said missing."
+        },
+        {
+          "req": "26 32 13-2.1-r5",
+          "gold_key": "volt",
+          "status": "complies",
+          "expected": "complies",
+          "hand_off": false,
+          "reason": "voltage 480Y/277 V meets 480Y/277 V; phase 3-phase meets 3-phase; frequency 60 Hz meets 60 Hz (Output matches.)"
+        },
+        {
+          "req": "26 32 13-2.1-r6",
+          "gold_key": "tank",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "fuel tank duration: requires 24 hours at full load, submittal states 8 hours at full load (8 hours is less than 24 hours.)"
+        },
+        {
+          "req": "26 32 13-2.1-r7",
+          "gold_key": "sound",
+          "status": "deviates",
+          "expected": "deviates",
+          "hand_off": false,
+          "reason": "sound level: requires not exceed 75 dBA at 7 m, submittal states 85 GBA at 7 m (85 dBA (OCR 'GBA') exceeds 75.)"
+        },
+        {
+          "req": "26 32 13-2.1-r8",
+          "gold_key": "iso",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "submittal page(s) 1, 2 were read by OCR, which can drop whole lines; check the page image before treating this item as missing. Model said missing."
+        },
+        {
+          "req": "26 32 13-2.1-r9",
+          "gold_key": "heat",
+          "status": "unsure",
+          "expected": "complies",
+          "hand_off": true,
+          "reason": "submittal page(s) 1, 2 were read by OCR, which can drop whole lines; check the page image before treating this item as missing. Model said missing."
+        }
+      ],
+      "rendered": {
+        "file": "cited-photo.png",
+        "doc": "photo-submittal",
+        "page": 1,
+        "quote": "Standby rating: 1750 kW at 0.8 power factor.",
+        "label": "OCR"
+      }
+    }
+  },
+  "usd": 0.1821,
+  "gate": {
+    "crashes": 0,
+    "citation_failures": 0,
+    "missing_from_unusable_text": 0,
+    "unlabelled_image_pages": 0,
+    "native_has_no_ocr_labels": true,
+    "rendered": 3,
+    "pass": true
+  }
+}

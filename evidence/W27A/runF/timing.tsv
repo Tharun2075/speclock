@@ -1,0 +1,8 @@
+git clone	rc=0	0.9s
+make venv	rc=0	9.6s
+make data	rc=0	8.7s
+make test	rc=0	20.0s
+200 passed, 1 skipped in 19.34s
+fresh pairs	rc=0	0.8s
+mcp rehearsal	rc=0	91.6s
+complies_citing_unread_number	0

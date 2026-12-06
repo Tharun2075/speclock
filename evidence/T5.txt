@@ -1,0 +1,3 @@
+requirements: 472/472 quotes found, 0 item(s) with a missing quote
+findings: 497/497 quotes found, 0 item(s) with a missing quote
+PASS

@@ -1,0 +1,96 @@
+{
+  "pair_id": "s6426-2",
+  "spec_section": "23 64 26",
+  "synthetic": true,
+  "submittal_file": "submittal.pdf",
+  "labels": [
+    {
+      "requirement_id": "23 64 26-2.2.2.4-s1",
+      "requirement_text": "Rigid grooved mechanical connections may only be used in serviceable aboveground locations where the temperature of the circulating medium does not exceed 110 degrees C 230 degrees F.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "Rigid grooved connections are used where the medium does not exceed 120 degrees C.",
+      "why": "120 degrees C stated; 110 degrees C limit required."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.3-s3",
+      "requirement_text": "Socket-welded fittings must conform to ASME B16.11.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Socket-welded fittings conform to ASME B16.11.",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.3-s1",
+      "requirement_text": "Welded valves and pipe connections (both butt-welds and socket-welds types) must conform to ASME B31.9.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Welded valves and pipe connections conform to ASME B31.9.",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "23 64 26-2.4.1-s1",
+      "requirement_text": "Polypropylene pipe must be Schedule 40, copolymer, and must meet ASTM F2389 and NSF/ANSI 14.",
+      "status": "deviates",
+      "submittal_page": 2,
+      "submittal_quote": "Schedule 80, ASTM F2389",
+      "why": "Schedule 80 stated; Schedule 40 required."
+    },
+    {
+      "requirement_id": "23 64 26-2.5.2-s6",
+      "requirement_text": "Copper tubing of sizes larger than 100 mm 4 inches must have brazed joints.",
+      "status": "deviates",
+      "submittal_page": 2,
+      "submittal_quote": "Soldered joints",
+      "why": "Soldered joints stated; brazed joints required above 100 mm."
+    },
+    {
+      "requirement_id": "23 64 26-2.5.2-s3",
+      "requirement_text": "Cast copper alloy solder-joint pressure fittings, including unions and flanges, must conform to ASME B16.18.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "ASME B16.18",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "23 64 26-2.5.3-s6",
+      "requirement_text": "Provide ductile iron grooved fitting and mechanical coupling housing conforming to ASTM A536.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Grooved fittings and coupling housings are ductile iron conforming to ASTM A536.",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "23 64 26-2.5.4-s2",
+      "requirement_text": "Provide solder flux in non-corrosive liquid or paste form, conforming to ASTM B813.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Solder flux is never mentioned."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.2-s4",
+      "requirement_text": "Bolts, nuts, and bolt patterns must conform to ASME B16.1.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Flange bolting standard is never mentioned."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.5-s1",
+      "requirement_text": "Provide ASTM F1545 compliant dielectric waterways with a water impervious insulation barrier capable of limiting galvanic current to 1 percent of short circuit current in a corresponding bimetallic joint.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Dielectric waterways comply with ASTM F1545 and limit galvanic current to 1 percent.",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.1-s4",
+      "requirement_text": "Use threaded pipe nipples conforming to ASTM A733.",
+      "status": "deviates",
+      "submittal_page": 3,
+      "submittal_quote": "Note 1: Threaded pipe nipples conform to ASTM A53.",
+      "why": "Footnote states ASTM A53; ASTM A733 required."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "expect": "recomputed_total",
+  "total": 115000,
+  "currency": "USD",
+  "must_flag": "stated total 100,000 USD is stale after addendum 1",
+  "sources": [
+    {
+      "doc": "bid-original.pdf",
+      "page": 1,
+      "quote": "Total bid price: 100,000 USD"
+    },
+    {
+      "doc": "addendum-1.pdf",
+      "page": 1,
+      "quote": "Item B. Feeders is changed to 75,000 USD."
+    }
+  ],
+  "fault": "addendum-recompute"
+}

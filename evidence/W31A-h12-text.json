@@ -1,0 +1,88 @@
+{
+ "what": "W31A h12 text live run: release defaults vs main baseline, same set (h12, dev-grade, not sealed), one run each",
+ "date": "2026-12-05",
+ "commit": "c269d2c",
+ "baseline_commit": "051b6f5",
+ "release": {
+  "strict_recall": [
+   67,
+   84
+  ],
+  "surfaced": [
+   73,
+   84
+  ],
+  "flags": 113,
+  "true_on_gold": 67,
+  "false_on_gold": 1,
+  "duplicate": 45,
+  "strict_precision": 0.5929,
+  "gold_row_precision": 0.9853,
+  "false_clears": 1,
+  "wrong_confident": 2,
+  "unsure": [
+   36,
+   480
+  ],
+  "citations": [
+   1072,
+   1072
+  ],
+  "usd": 3.665,
+  "calls": 246,
+  "slices": {
+   "addendum": "8/9/9",
+   "cross_reference": "10/10/10",
+   "general_note": "0/0/10",
+   "min_max": "7/9/9",
+   "plain": "10/10/10",
+   "spec_footnote": "9/9/9",
+   "table_vs_text": "9/9/9",
+   "unit": "8/8/9",
+   "unselected_option": "6/9/9"
+  }
+ },
+ "baseline": {
+  "strict_recall": [
+   59,
+   84
+  ],
+  "surfaced": [
+   68,
+   84
+  ],
+  "flags": 106,
+  "true_on_gold": 59,
+  "false_on_gold": 0,
+  "duplicate": 47,
+  "strict_precision": 0.5566,
+  "gold_row_precision": 1.0,
+  "false_clears": 6,
+  "wrong_confident": 6,
+  "unsure": [
+   28,
+   480
+  ],
+  "citations": [
+   1096,
+   1096
+  ],
+  "usd": 3.68,
+  "slices": {
+   "addendum": "7/8/9",
+   "cross_reference": "10/10/10",
+   "general_note": "0/0/10",
+   "min_max": "3/8/9",
+   "plain": "10/10/10",
+   "spec_footnote": "9/9/9",
+   "table_vs_text": "9/9/9",
+   "unit": "5/5/9",
+   "unselected_option": "6/9/9"
+  }
+ },
+ "slice_format": "caught/surfaced/gold",
+ "logs": [
+  "w31a/h12text.log",
+  "w31a/run-h12text/cost.json"
+ ]
+}

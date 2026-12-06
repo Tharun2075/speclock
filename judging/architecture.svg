@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="SpecLock architecture">
+  <rect width="960" height="420" fill="#F7F5EF"/>
+  <g font-family="Geist, Helvetica, Arial, sans-serif" font-size="16" fill="#14120F">
+    <rect x="30" y="40" width="170" height="70" rx="8" fill="#FCFBF7" stroke="#8F8879"/><text x="115" y="80" text-anchor="middle">MCP client</text>
+    <rect x="260" y="40" width="200" height="70" rx="8" fill="#3B4A63"/><text x="360" y="80" text-anchor="middle" fill="#F7F5EF">SpecLock MCP server</text>
+    <rect x="520" y="40" width="200" height="70" rx="8" fill="#FCFBF7" stroke="#8F8879"/><text x="620" y="72" text-anchor="middle">PDF reader + OCR</text><text x="620" y="94" text-anchor="middle" font-size="13" fill="#5C584F">text layer, tesseract</text>
+    <rect x="760" y="40" width="170" height="70" rx="8" fill="#FCFBF7" stroke="#8F8879"/><text x="845" y="72" text-anchor="middle">Model call</text><text x="845" y="94" text-anchor="middle" font-size="13" fill="#5C584F">Sonnet (cloud)</text>
+    <rect x="260" y="190" width="200" height="70" rx="8" fill="#E3E7EE" stroke="#3B4A63"/><text x="360" y="222" text-anchor="middle">Citation check</text><text x="360" y="244" text-anchor="middle" font-size="13" fill="#5C584F">exact quote on the page</text>
+    <rect x="520" y="190" width="200" height="70" rx="8" fill="#E3E7EE" stroke="#3B4A63"/><text x="620" y="222" text-anchor="middle">Confidence band</text><text x="620" y="244" text-anchor="middle" font-size="13" fill="#5C584F">A to D, not a probability</text>
+    <rect x="260" y="330" width="200" height="60" rx="8" fill="#CDD175"/><text x="360" y="366" text-anchor="middle">Result with quotes</text>
+    <rect x="520" y="330" width="200" height="60" rx="8" fill="#FCFBF7" stroke="#855A00" stroke-width="2"/><text x="620" y="366" text-anchor="middle">Engineer of record queue</text>
+  </g>
+  <g stroke="#14120F" stroke-width="2" fill="none">
+    <path d="M200 75H260"/><path d="M460 75H520"/><path d="M720 75H760"/>
+    <path d="M360 110V190"/><path d="M460 225H520"/><path d="M360 260V330"/><path d="M620 260V330"/>
+  </g>
+</svg>

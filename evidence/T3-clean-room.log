@@ -1,0 +1,60 @@
+$ git clone -q /Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/build/speclock speclock
+
+[rc=0 0.5s]
+$ make venv
+python3.11 -m venv .venv && .venv/bin/python -m pip install -q -e '.[dev]'
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: /private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/.venv/bin/python -m pip install --upgrade pip
+
+[rc=0 10.1s]
+$ make data
+PYTHON=.venv/bin/python bash data/fetch.sh
+fetch ufgs-26-23-00
+ok   ufgs-26-23-00
+fetch ufgs-26-33-53
+ok   ufgs-26-33-53
+fetch ufgs-23-64-26
+ok   ufgs-23-64-26
+fetch ufgs-26-24-13
+ok   ufgs-26-24-13
+fetch eaton-magnum-ds-pa01901001e
+ok   eaton-magnum-ds-pa01901001e
+fetch siemens-sivacon-s8plus-catalog
+ok   siemens-sivacon-s8plus-catalog
+fetch eaton-93pm-208-60kw-cutsheet
+ok   eaton-93pm-208-60kw-cutsheet
+fetch vertiv-exl-s1-sl-26092
+ok   vertiv-exl-s1-sl-26092
+fetch trane-rtac-140-500-prc006
+ok   trane-rtac-140-500-prc006
+fetch trane-rthd-prc020m
+ok   trane-rthd-prc020m
+
+[rc=0 9.3s]
+$ make test
+.venv/bin/pytest -q
+........................................................................ [ 85%]
+............                                                             [100%]
+84 passed in 3.07s
+
+[rc=0 3.6s]
+$ make demo
+PYTHONPATH=src .venv/bin/python -m speclock.cli demo
+SpecLock demo: data center UPS: UFGS 26 33 53, submittal s3353-1, 3 bids (pkg-b-ups)
+  extract_requirements   live model                            78.4s
+  check_submittal        live model                            72.2s
+  level_bids             deterministic scan + model            14.7s
+  total 165.35s, 60 model calls, 226075+129031 tokens, $1.7425
+  bid recommendation (needs human approval): recommendation_for_human_approval
+  NOTE extract_requirements: 671 extracted, 452 in PART 2 PRODUCTS sent to the check
+  wrote /private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/evidence/demo-run.json
+
+[rc=0 165.7s]
+$ make T5
+T5 on evidence/demo-run.json
+requirements: 452/452 quotes found, 0 item(s) with a missing quote
+findings: 471/471 quotes found, 0 item(s) with a missing quote
+PASS
+
+[rc=0 4.4s]

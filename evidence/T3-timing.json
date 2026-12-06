@@ -1,0 +1,88 @@
+{
+  "test": "T3",
+  "when": "2026-12-04T16:39:37+00:00",
+  "commit": "9f98c18",
+  "temp_dir_deleted": true,
+  "readme_commands": 4,
+  "install_and_test_seconds": 23.6,
+  "install_and_test_pass": true,
+  "steps": [
+    {
+      "cmd": "git clone -q /Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/build/speclock speclock",
+      "rc": 0,
+      "seconds": 0.5,
+      "last_line": ""
+    },
+    {
+      "cmd": "make venv",
+      "rc": 0,
+      "seconds": 10.1,
+      "last_line": "[notice] To update, run: /private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/.venv/bin/python -m pip install --upgrade pip"
+    },
+    {
+      "cmd": "make data",
+      "rc": 0,
+      "seconds": 9.3,
+      "last_line": "ok   trane-rthd-prc020m"
+    },
+    {
+      "cmd": "make test",
+      "rc": 0,
+      "seconds": 3.6,
+      "last_line": "84 passed in 3.07s"
+    },
+    {
+      "cmd": "make demo",
+      "rc": 0,
+      "seconds": 165.7,
+      "last_line": "  wrote /private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/evidence/demo-run.json"
+    },
+    {
+      "cmd": "make T5",
+      "rc": 0,
+      "seconds": 4.4,
+      "last_line": "PASS"
+    }
+  ],
+  "demo": {
+    "input": {
+      "ufgs-26-33-53": "/private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/data/downloads/ufgs-26-33-53.pdf",
+      "submittal": "/private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/data/benchmark/seeded/submittals/s3353-1/submittal.pdf",
+      "example-power": "/private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/data/synthetic/bids/pkg-b-ups/example-power.pdf",
+      "placeholder-energy": "/private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/data/synthetic/bids/pkg-b-ups/placeholder-energy.pdf",
+      "sample-ups": "/private/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-cleanroom-l48tazcg/speclock/data/synthetic/bids/pkg-b-ups/sample-ups.pdf"
+    },
+    "model_run": true,
+    "pipeline_seconds": 165.35,
+    "input_to_verified_seconds": 170.1,
+    "input_to_verified_minutes": 2.83,
+    "calls": 60,
+    "input_tokens": 226075,
+    "output_tokens": 129031,
+    "usd": 1.74246,
+    "requirements": 452,
+    "findings": 452,
+    "handed_off": 4,
+    "citations_verified": true,
+    "stages": {
+      "extract_requirements": {
+        "seconds": 78.42,
+        "usd": null
+      },
+      "check_submittal": {
+        "seconds": 72.25,
+        "usd": null
+      },
+      "level_bids": {
+        "seconds": 14.69,
+        "usd": null
+      }
+    }
+  },
+  "not_included": [
+    "engineer review of hand-offs and flagged deviations",
+    "time lost to false flags"
+  ],
+  "manual_baseline": "withdrawn: no manual baseline or engineer-time savings claimed; see CLAIMS.md V1-V4 and scripts/value_calc.py",
+  "pass": true
+}

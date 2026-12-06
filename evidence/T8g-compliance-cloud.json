@@ -1,0 +1,1500 @@
+{
+ "set": "heldout8",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 1.0,
+  "extraction_precision": 1.0,
+  "compliance_accuracy": 0.8456,
+  "deviation_recall": 0.6905,
+  "deviation_caught": 116,
+  "deviation_surfaced": 166,
+  "surfaced_deviation_recall": 0.9881,
+  "deviation_precision": 1.0,
+  "deviation_flagged": 116,
+  "deviation_flagged_true": 116,
+  "deviation_flagged_on_gold_rows": 116,
+  "deviation_gold": 168,
+  "compliance_rows": 408,
+  "accuracy_by_status": {
+   "deviates": {
+    "gold": 168,
+    "right": 116,
+    "accuracy": 0.6905
+   },
+   "complies": {
+    "gold": 204,
+    "right": 194,
+    "accuracy": 0.951
+   },
+   "missing": {
+    "gold": 36,
+    "right": 35,
+    "accuracy": 0.9722
+   }
+  },
+  "wrong_but_confident": 2,
+  "unsure": 61,
+  "not_returned": 0,
+  "bid_trap_recall": null,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 1169,
+   "sources_valid": 1169,
+   "rate": 1.0
+  }
+ },
+ "cost": {
+  "tokens": 904524,
+  "usd": 3.558192000000004,
+  "seconds": 669.7
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 20,
+    "pred": 20,
+    "pred_on_labelled_pages": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 20,
+    "pred": 20,
+    "pred_on_labelled_pages": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 20,
+    "pred": 20,
+    "pred_on_labelled_pages": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 20,
+    "pred": 20,
+    "pred_on_labelled_pages": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 20,
+    "pred": 20,
+    "pred_on_labelled_pages": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 20,
+    "pred": 20,
+    "pred_on_labelled_pages": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 20,
+    "pred": 20,
+    "pred_on_labelled_pages": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 20,
+    "pred": 20,
+    "pred_on_labelled_pages": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 17,
+    "accuracy": 0.8235,
+    "right": 14,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "complies": {
+      "gold": 9,
+      "right": 9
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 34 23-2.1.1-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Fan air performance ratings shall conform to AMCA 210.",
+      "gold_quote": "Note 1: AMCA 210 applies to purchased components only; the assembly as quoted is built to ",
+      "pred_quote": "Fan air performance ratings shall conform to AMCA 210."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 34 23-2.2.3-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Motor full-load efficiency shall be not less than 91.0 percent.",
+      "gold_quote": "Motor full-load efficiency: 85.2 to 94.4 percent.",
+      "pred_quote": "Motor full-load efficiency shall be not less than 91.0 percent."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 34 23-2.2.9-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Bearing L10 rating life shall be not less than 150000 hours.",
+      "gold_quote": "Bearing L10 rating life: 144,312 to 155,834 hours.",
+      "pred_quote": "Bearing L10 rating life shall be not less than 150000 hours."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 1.0,
+    "right": 17,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 7,
+    "deviation_recall": 1.0,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 7,
+    "deviation_flagged_true": 7,
+    "deviation_flagged_on_gold_rows": 7,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 9,
+      "right": 9
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 7
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8824,
+    "right": 15,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 6,
+    "deviation_recall": 0.8571,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 6,
+    "deviation_flagged_on_gold_rows": 6,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 6
+     },
+     "complies": {
+      "gold": 8,
+      "right": 7
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 34 23-2.1.3-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Fan total efficiency at the scheduled duty point shall be not less than 64 percent.",
+      "gold_quote": "Fan total efficiency at the scheduled duty point: 59 to 68 percent.",
+      "pred_quote": "Fan total efficiency at the scheduled duty point shall be not less than 64 percent."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 34 23-2.2.7-r1",
+      "reason": "evidence depends on a document that was not supplied: Certified factory test report for the fan assembly electrical listing",
+      "gold_text": "Fan assembly electrical listing shall conform to UL 705.",
+      "gold_quote": "Fan assembly electrical listing: UL 705 (see remark 3).",
+      "pred_quote": "Fan assembly electrical listing shall conform to UL 705."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.7647,
+    "right": 13,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "complies": {
+      "gold": 9,
+      "right": 9
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 33 00-2.1-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Heater listing shall conform to UL 174.",
+      "gold_quote": "UL 1453",
+      "pred_quote": "2.1.A Heater listing shall conform to UL 174."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 33 00-2.1-r5",
+      "reason": "conflicting voltage values in the submittal: 277 volts, single-phase, 208 volts, single-phase; required 208 V single-phase or 480 V three-phase",
+      "gold_text": "Heater supply shall be [208 volts, single-phase][480 volts, three-phase].",
+      "gold_quote": "277 volts, single-phase",
+      "pred_quote": "2.1.E Heater supply shall be [208 volts, single-phase][480 volts, three-phase]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 33 00-2.2-r5",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Jacket insulation thermal resistance shall be 2.3 m2.K/W minimum.",
+      "gold_quote": "Jacket insulation thermal resistance: 2.2 to 2.4 m2.K/W.",
+      "pred_quote": "2.2.E Jacket insulation thermal resistance shall be 2.3 m2.K/W minimum."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 33 00-2.2-r7",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Warranty on heating elements shall be 3 years minimum.",
+      "gold_quote": "Warranty on heating elements: 2 to 4 years.",
+      "pred_quote": "2.2.G Warranty on heating elements shall be 3 years minimum."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8824,
+    "right": 15,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 9,
+      "right": 9
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 33 00-2.1-r5",
+      "reason": "conflicting voltage values in the submittal: 480 volts, three-phase, 480 volts, three-phase is an option not included in this quotation; standard supply is 277 ",
+      "gold_text": "Heater supply shall be [208 volts, single-phase][480 volts, three-phase].",
+      "gold_quote": "(2) 480 volts, three-phase is an option not included in this quotation; standard supply is",
+      "pred_quote": "2.1.E Heater supply shall be [208 volts, single-phase][480 volts, three-phase]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 33 00-2.2-r3",
+      "reason": "evidence depends on a document that was not supplied: copper with zinc anode is an option not included in this quotation; standard supply is plain steel.",
+      "gold_text": "Element sheath shall be [Incoloy][copper with zinc anode].",
+      "gold_quote": "(1) copper with zinc anode is an option not included in this quotation; standard supply is",
+      "pred_quote": "2.2.C Element sheath shall be [Incoloy][copper with zinc anode]."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8824,
+    "right": 15,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     },
+     "complies": {
+      "gold": 9,
+      "right": 9
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 33 00-2.2-r5",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Jacket insulation thermal resistance shall be 2.3 m2.K/W minimum.",
+      "gold_quote": "2.2 to 2.4 m2.K/W",
+      "pred_quote": "2.2.E Jacket insulation thermal resistance shall be 2.3 m2.K/W minimum."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 33 00-2.4-r3",
+      "reason": "evidence depends on a document that was not supplied: electronic flow sensor is an option not included in this quotation; standard supply is mechanical pressure",
+      "gold_text": "Flow sensing shall be electronic flow sensor.",
+      "gold_quote": "Note 1: electronic flow sensor is an option not included in this quotation; standard suppl",
+      "pred_quote": "2.4.C Flow sensing shall be electronic flow sensor."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8824,
+    "right": 15,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 8,
+      "right": 8
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.1.3-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Surge current rating per phase shall be not less than 200 kA.",
+      "gold_quote": "Surge current rating per phase: 182 to 210 kA.",
+      "pred_quote": "Surge current rating per phase shall be not less than 200 kA."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.2.3-r1",
+      "reason": "evidence depends on a document that was not supplied: is an option not included in this quotation; standard supply is L-N and L-G modes only.",
+      "gold_text": "Protection modes shall be all ten modes L-N, L-G, L-L and N-G.",
+      "gold_quote": "(1) all ten modes L-N, L-G, L-L and N-G is an option not included in this quotation; stand",
+      "pred_quote": "Protection modes shall be all ten modes L-N, L-G, L-L and N-G."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8235,
+    "right": 14,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 8,
+      "right": 8
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.1.4-r1",
+      "reason": "conflicting voltage protection rating L-N values in the submittal: 606 volts, guaranteed value for this order is 759 volts; required not above 700 V",
+      "gold_text": "Voltage protection rating, line to neutral shall not exceed 700 volts.",
+      "gold_quote": "Note 3: The voltage protection rating, line to neutral quoted above is a nominal catalog v",
+      "pred_quote": "Voltage protection rating, line to neutral shall not exceed 700 volts."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.2.2-r1",
+      "reason": "conflicting short-circuit current rating values in the submittal: 112 kA, 94 kA; required at least 100 kA",
+      "gold_text": "Short-circuit current rating shall be not less than 100 kA.",
+      "gold_quote": "94 kA",
+      "pred_quote": "Short-circuit current rating shall be not less than 100 kA."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.4.1-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "EMI/RFI noise attenuation shall be not less than 40 dB.",
+      "gold_quote": "39 to 42 dB",
+      "pred_quote": "EMI/RFI noise attenuation shall be not less than 40 dB."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.7059,
+    "right": 12,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 5,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "complies": {
+      "gold": 9,
+      "right": 8
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.2.4-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Status indication shall be per-phase LED indicators and Form C dry contact.",
+      "gold_quote": "single green LED",
+      "pred_quote": "Status indication shall be per-phase LED indicators and Form C dry contact."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.2.7-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Warranty shall be not less than 10 years.",
+      "gold_quote": "Warranty: 9 to 11 years.",
+      "pred_quote": "Warranty shall be not less than 10 years."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.2.9-r1",
+      "reason": "evidence depends on a document that was not supplied: integral to the panelboard is an option not included in this quotation; standard supply is remote wall-mou",
+      "gold_text": "Mounting shall be [external, side-mounted][integral to the panelboard].",
+      "gold_quote": "Clarification 1: integral to the panelboard is an option not included in this quotation; s",
+      "pred_quote": "Mounting shall be [external, side-mounted][integral to the panelboard]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 43 13-2.3.2-r1",
+      "reason": "conflicting overcurrent protection values in the submittal: integral, no external breaker required (see Clarification 2), standard supply is external breaker re",
+      "gold_text": "Overcurrent protection shall be integral, no external breaker required.",
+      "gold_quote": "Clarification 2: integral, no external breaker required is an option not included in this ",
+      "pred_quote": "Overcurrent protection shall be integral, no external breaker required."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 43 13-2.3.3-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Mass of unit shall not exceed 9.5 kg.",
+      "gold_quote": "19.2 lb",
+      "pred_quote": "Mass of unit shall not exceed 9.5 kg."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8824,
+    "right": 15,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 0.8571,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 9,
+      "right": 9
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 73 13-2.2-r5",
+      "reason": "supply airflow 8942 cfm meets min 4.70 m3/s (8942 cfm \u2248 4.22 m3/s, below 4.70, so fails.)",
+      "gold_text": "Supply airflow at design shall be 4.70 m3/s minimum.",
+      "gold_quote": "8942 cfm",
+      "pred_quote": "Supply airflow at design shall be 4.70 m3/s minimum."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 73 13-2.2-r6",
+      "reason": "evidence depends on a document that was not supplied: Type 316 stainless steel is an option not included in this quotation; standard supply is galvanized steel.",
+      "gold_text": "Drain pan material shall be [Type 304 stainless steel][Type 316 stainless steel].",
+      "gold_quote": "Note 1: Type 316 stainless steel is an option not included in this quotation; standard sup",
+      "pred_quote": "Drain pan material shall be [Type 304 stainless steel][Type 316 stainless steel]."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8235,
+    "right": 14,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 8,
+      "right": 7
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 73 13-2.1-r1",
+      "reason": "evidence depends on a document that was not supplied: Certified factory test report for unit performance rating",
+      "gold_text": "Unit performance rating shall conform to AHRI 430.",
+      "gold_quote": "Unit performance rating: AHRI 430 (see Clarification 1).",
+      "pred_quote": "Unit performance rating shall conform to AHRI 430."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 73 13-2.2-r6",
+      "reason": "evidence depends on a document that was not supplied: Type 304 stainless steel is an option not included in this quotation; standard supply is galvanized steel.",
+      "gold_text": "Drain pan material shall be [Type 304 stainless steel][Type 316 stainless steel].",
+      "gold_quote": "Clarification 2: Type 304 stainless steel is an option not included in this quotation; sta",
+      "pred_quote": "Drain pan material shall be [Type 304 stainless steel][Type 316 stainless steel]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 73 13-2.2-r9",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Electrical listing of the unit shall conform to UL 1995.",
+      "gold_quote": "UL 465",
+      "pred_quote": "Electrical listing of the unit shall conform to UL 1995."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 1.0,
+    "right": 17,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 7,
+    "deviation_recall": 1.0,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 7,
+    "deviation_flagged_true": 7,
+    "deviation_flagged_on_gold_rows": 7,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 7
+     },
+     "complies": {
+      "gold": 9,
+      "right": 9
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8824,
+    "right": 15,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "complies": {
+      "gold": 9,
+      "right": 9
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 28 16-2.1.4-r1",
+      "reason": "conflicting short-circuit current rating values in the submittal: 69 kA, guaranteed value for this order is 60 kA; required not less than 65 kA",
+      "gold_text": "Short-circuit current rating shall be not less than 65 kA.",
+      "gold_quote": "Clarification 2: The short-circuit current rating quoted above is a nominal catalog value;",
+      "pred_quote": "Short-circuit current rating shall be not less than 65 kA."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 28 16-2.2.7-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Number of poles shall be [three-pole][four-pole, switched neutral].",
+      "gold_quote": "two-pole",
+      "pred_quote": "Number of poles shall be [three-pole][four-pole, switched neutral]."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.7647,
+    "right": 13,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "complies": {
+      "gold": 9,
+      "right": 8
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 28 16-2.1.2-r1",
+      "reason": "evidence depends on a document that was not supplied: NEMA 250 Type 12 is an option not included in this quotation; standard supply is NEMA 250 Type 2.",
+      "gold_text": "Enclosure type shall be [NEMA 250 Type 1][NEMA 250 Type 3R][NEMA 250 Type 12].",
+      "gold_quote": "(2) NEMA 250 Type 12 is an option not included in this quotation; standard supply is NEMA ",
+      "pred_quote": "Enclosure type shall be [NEMA 250 Type 1][NEMA 250 Type 3R][NEMA 250 Type 12]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 28 16-2.1.3-r1",
+      "reason": "conflicting voltage rating values in the submittal: 682 volts, guaranteed value for this order is 520 volts; required not less than 600 V",
+      "gold_text": "Voltage rating shall be not less than 600 volts.",
+      "gold_quote": "(1) The voltage rating quoted above is a nominal catalog value; the guaranteed value for t",
+      "pred_quote": "Voltage rating shall be not less than 600 volts."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 28 16-2.2.3-r1",
+      "reason": "conflicting continuous current values in the submittal: 452 amperes, 377 amperes; required not less than 400 A",
+      "gold_text": "Continuous current rating shall be not less than 400 amperes.",
+      "gold_quote": "377 amperes",
+      "pred_quote": "Continuous current rating shall be not less than 400 amperes."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 28 16-2.2.6-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Enclosure steel thickness shall be not less than 1.5 mm.",
+      "gold_quote": "0.067 inches",
+      "pred_quote": "Enclosure steel thickness shall be not less than 1.5 mm."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.7647,
+    "right": 13,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     },
+     "complies": {
+      "gold": 8,
+      "right": 7
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 28 16-2.1.4-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Short-circuit current rating shall be not less than 65 kA.",
+      "gold_quote": "59 to 70 kA",
+      "pred_quote": "Short-circuit current rating shall be not less than 65 kA."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 28 16-2.2.3-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Continuous current rating shall be not less than 400 amperes.",
+      "gold_quote": "Continuous current rating: 370 to 421 amperes.",
+      "pred_quote": "Continuous current rating shall be not less than 400 amperes."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 28 16-2.2.5-r1",
+      "reason": "evidence depends on a document that was not supplied: Certified factory test report for the UL 98 listing",
+      "gold_text": "Device listing shall conform to UL 98.",
+      "gold_quote": "Device listing: UL 98 (see Note 2).",
+      "pred_quote": "Device listing shall conform to UL 98."
+     },
+     {
+      "want": "missing",
+      "got": "unsure",
+      "id": "26 28 16-2.3.2-r1",
+      "reason": "submittal addresses the item but does not state fuse interrupting rating",
+      "gold_text": "Fuse interrupting rating shall be not less than 200 kA.",
+      "gold_quote": "",
+      "pred_quote": "Fuse interrupting rating shall be not less than 200 kA."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.9412,
+    "right": 16,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 6,
+    "deviation_recall": 0.8571,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 6,
+    "deviation_flagged_on_gold_rows": 6,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 9,
+      "right": 9
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 6
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 82 39-2.3-r3",
+      "reason": "evidence depends on a document that was not supplied: seamless copper is an option not included in this quotation; standard supply is steel.",
+      "gold_text": "Coil tubes shall be seamless copper.",
+      "gold_quote": "(2) seamless copper is an option not included in this quotation; standard supply is steel.",
+      "pred_quote": "2.3.C Coil tubes shall be seamless copper."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.7647,
+    "right": 13,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "complies": {
+      "gold": 8,
+      "right": 7
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 82 39-2.1-r2",
+      "reason": "conflicting heating capacity values in the submittal: 17 to 19 kW; required 18 kW minimum",
+      "gold_text": "Heating capacity at scheduled conditions shall be 18 kW minimum.",
+      "gold_quote": "17 to 19 kW",
+      "pred_quote": "2.1.B Heating capacity at scheduled conditions shall be 18 kW minimum."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 82 39-2.1-r3",
+      "reason": "conflicting sound pressure level values in the submittal: 48 dBA, 56 dBA; required 52 dBA maximum",
+      "gold_text": "Sound pressure level at 3 m shall be 52 dBA maximum.",
+      "gold_quote": "Note 1: The sound pressure level at 3 m quoted above is a nominal catalog value; the guara",
+      "pred_quote": "2.1.C Sound pressure level at 3 m shall be 52 dBA maximum."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 82 39-2.2-r4",
+      "reason": "evidence depends on a document that was not supplied: Certified factory test report for casing finish (referenced in Note 2)",
+      "gold_text": "Casing finish shall be baked enamel.",
+      "gold_quote": "Casing finish: baked enamel (see Note 2).",
+      "pred_quote": "2.2.D Casing finish shall be baked enamel."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 82 39-2.4-r2",
+      "reason": "conflicting voltage values in the submittal: 480 volts, three-phase, 120 volts, single-phase; required 208 or 480 V three-phase",
+      "gold_text": "Heater voltage shall be [208 volts, three-phase][480 volts, three-phase].",
+      "gold_quote": "120 volts, single-phase",
+      "pred_quote": "2.4.B Heater voltage shall be [208 volts, three-phase][480 volts, three-phase]."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8824,
+    "right": 15,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 6,
+    "deviation_recall": 0.8571,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 6,
+    "deviation_flagged_on_gold_rows": 6,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 8,
+      "right": 7
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 6
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 82 39-2.2-r3",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Casing steel thickness shall be 1.0 mm minimum.",
+      "gold_quote": "Casing steel thickness: 0.043 inches.",
+      "pred_quote": "2.2.C Casing steel thickness shall be 1.0 mm minimum."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 82 39-2.2-r8",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Disconnect shall be factory-mounted unit disconnect.",
+      "gold_quote": "field-supplied disconnect",
+      "pred_quote": "2.2.H Disconnect shall be factory-mounted unit disconnect."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8235,
+    "right": 14,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 0.8571,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "complies": {
+      "gold": 8,
+      "right": 8
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "22 11 23-2.1.3-r1",
+      "reason": "flow 44.4 gpm meets not less than 3.2 L/s (44.4 gpm is about 2.80 L/s, which is below 3.2 L/s (3.2 L/s is about 50.7 gpm), so this is a mismatch.)",
+      "gold_text": "Flow at design head shall be not less than 3.2 L/s.",
+      "gold_quote": "Flow at design head: 44.4 gpm.",
+      "pred_quote": "Flow at design head shall be not less than 3.2 L/s."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 11 23-2.2.3-r1",
+      "reason": "evidence depends on a document that was not supplied: stainless steel is an option not included in this quotation; standard supply is glass-filled polymer.",
+      "gold_text": "Impeller shall be stainless steel.",
+      "gold_quote": "Note 1: stainless steel is an option not included in this quotation; standard supply is gl",
+      "pred_quote": "Impeller shall be stainless steel."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 11 23-2.2.9-r1",
+      "reason": "conflicting voltage values in the submittal: Motor supply: 208 volts, three-phase., Motor supply 115 volts, single-phase; required 208 V three-phase or 460 V th",
+      "gold_text": "Motor supply shall be [208 volts, three-phase][460 volts, three-phase].",
+      "gold_quote": "115 volts, single-phase",
+      "pred_quote": "Motor supply shall be [208 volts, three-phase][460 volts, three-phase]."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8235,
+    "right": 14,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 9,
+      "right": 8
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 11 23-2.2.2-r1",
+      "reason": "evidence depends on a document that was not supplied: bronze is an option not included in this quotation; standard supply is cast iron.",
+      "gold_text": "Pump casing shall be bronze.",
+      "gold_quote": "Clarification 1: bronze is an option not included in this quotation; standard supply is ca",
+      "pred_quote": "Pump casing shall be bronze."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "22 11 23-2.4.1-r1",
+      "reason": "evidence depends on a document that was not supplied: Factory test certified report",
+      "gold_text": "Coupling shall be flexible spacer coupling with guard.",
+      "gold_quote": "Coupling: flexible spacer coupling with guard (see Clarification 3).",
+      "pred_quote": "Coupling shall be flexible spacer coupling with guard."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 11 23-2.4.3-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Pump design shall conform to ANSI/HI 1.1-1.2.",
+      "gold_quote": "ANSI/HI 2.1-2.2",
+      "pred_quote": "Pump design shall conform to ANSI/HI 1.1-1.2."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.8824,
+    "right": 15,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     },
+     "complies": {
+      "gold": 8,
+      "right": 8
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 11 23-2.1.5-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Pump efficiency at design point shall be not less than 68 percent.",
+      "gold_quote": "64 to 75 percent",
+      "pred_quote": "Pump efficiency at design point shall be not less than 68 percent."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 11 23-2.2.9-r1",
+      "reason": "conflicting voltage values in the submittal: 460 volts, three-phase, standard supply is 115 volts, single-phase; required 208 V three-phase or 460 V three-phase",
+      "gold_text": "Motor supply shall be [208 volts, three-phase][460 volts, three-phase].",
+      "gold_quote": "(1) 460 volts, three-phase is an option not included in this quotation; standard supply is",
+      "pred_quote": "Motor supply shall be [208 volts, three-phase][460 volts, three-phase]."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.7647,
+    "right": 13,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 8,
+      "right": 7
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 52 13-2.2-r4",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Rated LED life shall be 50000 hours minimum.",
+      "gold_quote": "44,535 hours",
+      "pred_quote": "2.2.D Rated LED life shall be 50000 hours minimum."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 52 13-2.2-r5",
+      "reason": "model could not decide with enough confidence",
+      "gold_text": "Charger shall be solid-state, current-limited, with brownout protection.",
+      "gold_quote": "trickle charger",
+      "pred_quote": "2.2.E Charger shall be solid-state, current-limited, with brownout protection."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 52 13-2.2-r8",
+      "reason": "evidence depends on a document that was not supplied: brushed aluminum is an option not included in this quotation; standard supply is bronze.",
+      "gold_text": "Housing finish shall be [white][black][brushed aluminum].",
+      "gold_quote": "Clarification 1: brushed aluminum is an option not included in this quotation; standard su",
+      "pred_quote": "2.2.H Housing finish shall be [white][black][brushed aluminum]."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 52 13-2.3-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Sign face luminance shall be 8.6 cd/m2 minimum.",
+      "gold_quote": "Sign face luminance: 2.7 foot-lamberts.",
+      "pred_quote": "2.3.B Sign face luminance shall be 8.6 cd/m2 minimum."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.7059,
+    "right": 12,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 5,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 8,
+      "right": 7
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 52 13-2.1-r5",
+      "reason": "conflicting input voltage values in the submittal: 120/277 volts dual (see remark 1), 120/277 volts dual is an option not included in this quotation; standard s",
+      "gold_text": "Input voltage shall be [120 volts][277 volts][120/277 volts dual].",
+      "gold_quote": "(1) 120/277 volts dual is an option not included in this quotation; standard supply is 347",
+      "pred_quote": "2.1.E Input voltage shall be [120 volts][277 volts][120/277 volts dual]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 52 13-2.2-r4",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Rated LED life shall be 50000 hours minimum.",
+      "gold_quote": "Rated LED life: 45,850 to 52,130 hours.",
+      "pred_quote": "2.2.D Rated LED life shall be 50000 hours minimum."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 52 13-2.2-r6",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Housing depth shall be 50 mm maximum.",
+      "gold_quote": "Housing depth: 1.7 inches.",
+      "pred_quote": "2.2.F Housing depth shall be 50 mm maximum."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 52 13-2.2-r8",
+      "reason": "evidence depends on a document that was not supplied: (2) white is an option not included in this quotation; standard supply is bronze.",
+      "gold_text": "Housing finish shall be [white][black][brushed aluminum].",
+      "gold_quote": "(2) white is an option not included in this quotation; standard supply is bronze.",
+      "pred_quote": "2.2.H Housing finish shall be [white][black][brushed aluminum]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 52 13-2.4-r3",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 52 13-2.2-r4; check whether it also affects this requirement",
+      "gold_text": "Light source shall be LED.",
+      "gold_quote": "halogen",
+      "pred_quote": "2.4.C Light source shall be LED."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.9412,
+    "right": 16,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 6,
+    "deviation_recall": 0.8571,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 6,
+    "deviation_flagged_on_gold_rows": 6,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 8,
+      "right": 8
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 6
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 52 13-2.2-r3",
+      "reason": "evidence depends on a document that was not supplied: die-cast aluminum is an option not included in this quotation; standard supply is thermoplastic.",
+      "gold_text": "Housing material shall be die-cast aluminum.",
+      "gold_quote": "Note 1: die-cast aluminum is an option not included in this quotation; standard supply is ",
+      "pred_quote": "2.2.C Housing material shall be die-cast aluminum."
+     }
+    ]
+   }
+  ],
+  "bids": []
+ }
+}

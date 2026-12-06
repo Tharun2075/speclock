@@ -1,0 +1,526 @@
+{
+ "scope_items": [
+  "Static UPS module, 500 kVA",
+  "Battery cabinet",
+  "Maintenance bypass cabinet",
+  "Delivery and rigging"
+ ],
+ "matrix": [
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "scope_item": "Static UPS module, 500 kVA",
+   "included": "included",
+   "price": 142000.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 2,
+     "quote": "Static UPS module, 500 kVA 1 ea 142,000.00 142,000.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "scope_item": "Battery cabinet",
+   "included": "included",
+   "price": 74000.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 2,
+     "quote": "Battery cabinet 4 ea 18,500.00 74,000.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "scope_item": "Maintenance bypass cabinet",
+   "included": "included",
+   "price": 21000.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 2,
+     "quote": "Maintenance bypass cabinet 1 ea 21,000.00 21,000.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "scope_item": "Delivery and rigging",
+   "included": "included",
+   "price": 8500.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 2,
+     "quote": "Delivery and rigging 1 ls 8,500.00 8,500.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "scope_item": "Static UPS module, 500 kVA",
+   "included": "included",
+   "price": 145800.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 2,
+     "quote": "Static UPS module, 500 kVA 1 ea 145,800.00 145,800.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "scope_item": "Battery cabinet",
+   "included": "included",
+   "price": 71600.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 2,
+     "quote": "Battery cabinet 4 ea 17,900.00 71,600.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "scope_item": "Maintenance bypass cabinet",
+   "included": "included",
+   "price": 20500.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 2,
+     "quote": "Maintenance bypass cabinet 1 ea 20,500.00 20,500.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "scope_item": "Delivery and rigging",
+   "included": "included",
+   "price": 9100.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 2,
+     "quote": "Delivery and rigging 1 ls 9,100.00 9,100.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "scope_item": "Static UPS module, 500 kVA",
+   "included": "included",
+   "price": 139500.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Static UPS module, 500 kVA 1 ea 139,500.00 139,500.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "scope_item": "Battery cabinet",
+   "included": "included",
+   "price": 77000.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Battery cabinet 4 ea 19,250.00 71,000.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "scope_item": "Maintenance bypass cabinet",
+   "included": "included",
+   "price": 22400.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Maintenance bypass cabinet 1 ea 22,400.00 22,400.00"
+    }
+   ],
+   "version": 1
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "scope_item": "Delivery and rigging",
+   "included": "included",
+   "price": 7900.0,
+   "currency": "USD",
+   "condition": null,
+   "gap_price": null,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Delivery and rigging 1 ls 7,900.00 7,900.00"
+    }
+   ],
+   "version": 1
+  }
+ ],
+ "totals": [
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "stated_total": 245500.0,
+   "computed_total": 245500.0,
+   "corrected_total": 245500.0,
+   "gap_estimate": 0.0,
+   "leveled_total": 245500.0,
+   "lead_weeks": 22,
+   "required_weeks": 24
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "stated_total": 247000.0,
+   "computed_total": 247000.0,
+   "corrected_total": 247000.0,
+   "gap_estimate": 0.0,
+   "leveled_total": 247000.0,
+   "lead_weeks": 23,
+   "required_weeks": 24
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "stated_total": 240800.0,
+   "computed_total": 240800.0,
+   "corrected_total": 246800.0,
+   "gap_estimate": 0.0,
+   "leveled_total": 246800.0,
+   "lead_weeks": 20,
+   "required_weeks": 24
+  }
+ ],
+ "issues": [
+  {
+   "kind": "exclusion",
+   "bidder": "Example Power Systems LLC (fictional)",
+   "reason": "Exclusion not tied to a priced line (price impact unknown): Our price assumes start-up and commissioning by others.",
+   "amount": null,
+   "is_estimate": false,
+   "confidence": 0.7,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 1,
+     "quote": "Our price assumes start-up and commissioning by others."
+    }
+   ]
+  },
+  {
+   "kind": "exclusion",
+   "bidder": "Example Power Systems LLC (fictional)",
+   "reason": "Exclusion not tied to a priced line (price impact unknown): Utility fees and permits.",
+   "amount": null,
+   "is_estimate": false,
+   "confidence": 0.7,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 3,
+     "quote": "- Utility fees and permits."
+    }
+   ]
+  },
+  {
+   "kind": "exclusion",
+   "bidder": "Example Power Systems LLC (fictional)",
+   "reason": "Exclusion not tied to a priced line (price impact unknown): Conduit and wiring between cabinets.",
+   "amount": null,
+   "is_estimate": false,
+   "confidence": 0.7,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 3,
+     "quote": "- Conduit and wiring between cabinets."
+    }
+   ]
+  },
+  {
+   "kind": "exclusion",
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "reason": "Exclusion not tied to a priced line (price impact unknown): Utility fees and permits.",
+   "amount": null,
+   "is_estimate": false,
+   "confidence": 0.7,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 3,
+     "quote": "- Utility fees and permits."
+    }
+   ]
+  },
+  {
+   "kind": "exclusion",
+   "bidder": "Sample UPS Corp. (fictional)",
+   "reason": "Exclusion not tied to a priced line (price impact unknown): Utility fees and permits.",
+   "amount": null,
+   "is_estimate": false,
+   "confidence": 0.7,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 3,
+     "quote": "- Utility fees and permits."
+    }
+   ]
+  },
+  {
+   "kind": "arithmetic_error",
+   "bidder": "Sample UPS Corp. (fictional)",
+   "reason": "'Battery cabinet': 4 x 19,250.00 = 77,000.00, but 71,000.00 is printed (difference 6,000.00).",
+   "amount": 6000.0,
+   "is_estimate": false,
+   "confidence": 0.97,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Battery cabinet 4 ea 19,250.00 71,000.00"
+    }
+   ]
+  }
+ ],
+ "recommendation": {
+  "recommended_bidder": "Example Power Systems LLC (fictional)",
+  "state": "recommendation_for_human_approval",
+  "approval_required": true,
+  "approver_role": "buyer's authorised signatory",
+  "reasons": [
+   "Example Power Systems LLC (fictional) has the lowest leveled total 245,500.00 (corrected 245,500.00 plus gap estimates 0.00) among bids that meet the schedule.",
+   "Example Power Systems LLC (fictional): stated 245500.0, leveled 245,500.00.",
+   "Sample UPS Corp. (fictional): stated 240800.0, leveled 246,800.00.",
+   "Placeholder Energy Co. (fictional): stated 247000.0, leveled 247,000.00.",
+   "This is a recommendation only. A named human approver must review the flagged issues and decide."
+  ],
+  "sources": [
+   {
+    "doc": "example-power.pdf",
+    "page": 2,
+    "quote": "TOTAL BID PRICE 245,500.00"
+   },
+   {
+    "doc": "example-power.pdf",
+    "page": 1,
+    "quote": "Our price assumes start-up and commissioning by others."
+   },
+   {
+    "doc": "example-power.pdf",
+    "page": 3,
+    "quote": "- Utility fees and permits."
+   },
+   {
+    "doc": "example-power.pdf",
+    "page": 3,
+    "quote": "- Conduit and wiring between cabinets."
+   }
+  ],
+  "confidence": 0.65
+ },
+ "notes": [],
+ "docs": {
+  "sample-ups.pdf": "docs/sample-ups.pdf",
+  "example-power.pdf": "docs/example-power.pdf",
+  "placeholder-energy.pdf": "docs/placeholder-energy.pdf"
+ },
+ "lines": [
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "scope_item": "Static UPS module, 500 kVA",
+   "price": 142000.0,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 2,
+     "quote": "Static UPS module, 500 kVA 1 ea 142,000.00 142,000.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "scope_item": "Battery cabinet",
+   "price": 74000.0,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 2,
+     "quote": "Battery cabinet 4 ea 18,500.00 74,000.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "scope_item": "Maintenance bypass cabinet",
+   "price": 21000.0,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 2,
+     "quote": "Maintenance bypass cabinet 1 ea 21,000.00 21,000.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Example Power Systems LLC (fictional)",
+   "scope_item": "Delivery and rigging",
+   "price": 8500.0,
+   "sources": [
+    {
+     "doc": "example-power.pdf",
+     "page": 2,
+     "quote": "Delivery and rigging 1 ls 8,500.00 8,500.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "scope_item": "Static UPS module, 500 kVA",
+   "price": 145800.0,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 2,
+     "quote": "Static UPS module, 500 kVA 1 ea 145,800.00 145,800.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "scope_item": "Battery cabinet",
+   "price": 71600.0,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 2,
+     "quote": "Battery cabinet 4 ea 17,900.00 71,600.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "scope_item": "Maintenance bypass cabinet",
+   "price": 20500.0,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 2,
+     "quote": "Maintenance bypass cabinet 1 ea 20,500.00 20,500.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Placeholder Energy Co. (fictional)",
+   "scope_item": "Delivery and rigging",
+   "price": 9100.0,
+   "sources": [
+    {
+     "doc": "placeholder-energy.pdf",
+     "page": 2,
+     "quote": "Delivery and rigging 1 ls 9,100.00 9,100.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "scope_item": "Static UPS module, 500 kVA",
+   "price": 139500.0,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Static UPS module, 500 kVA 1 ea 139,500.00 139,500.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "scope_item": "Battery cabinet",
+   "price": 77000.0,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Battery cabinet 4 ea 19,250.00 71,000.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "scope_item": "Maintenance bypass cabinet",
+   "price": 22400.0,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Maintenance bypass cabinet 1 ea 22,400.00 22,400.00"
+    }
+   ]
+  },
+  {
+   "bidder": "Sample UPS Corp. (fictional)",
+   "scope_item": "Delivery and rigging",
+   "price": 7900.0,
+   "sources": [
+    {
+     "doc": "sample-ups.pdf",
+     "page": 2,
+     "quote": "Delivery and rigging 1 ls 7,900.00 7,900.00"
+    }
+   ]
+  }
+ ]
+}

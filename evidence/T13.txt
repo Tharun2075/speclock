@@ -1,0 +1,2 @@
+checked 11 files, 28 stay-away phrases, 11 acknowledge groups
+T13 PASS

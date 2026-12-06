@@ -1,0 +1,968 @@
+{
+ "dev_set": "seeded dev, build/w8/pred-w8 (29 flags, 23 gold deviations)",
+ "gate": "every run TP>=21 and FP<=2",
+ "baseline": "W11 AB-sonnet: TP 21 FP 2 FN 2 unsure 3 on all 3 runs",
+ "decision": "no variant passed on all 3 runs; PROMPT_B unchanged",
+ "runs": [
+  {
+   "run": "w13a-1",
+   "change": "v1: judge every named property + self-inconsistent submittal -> CONFLICT",
+   "model": "claude-sonnet-5-5",
+   "after": {
+    "TP": 22,
+    "FP": 4,
+    "FN": 1,
+    "unsure": 2
+   },
+   "gate_pass": false,
+   "usd": 0.4072,
+   "labels": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.1-r7",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.3-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.1-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2-r5",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r3",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.1-r4",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.2.11-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.3-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.6.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.8-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.3-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.4-r9",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.5.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.1-r4",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.5-r5",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.4.1-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r4",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.3-r1",
+     "label": "A:CONTRADICT"
+    }
+   ]
+  },
+  {
+   "run": "w13a-2",
+   "change": "v1: judge every named property + self-inconsistent submittal -> CONFLICT",
+   "model": "claude-sonnet-5-5",
+   "after": {
+    "TP": 22,
+    "FP": 4,
+    "FN": 1,
+    "unsure": 2
+   },
+   "gate_pass": false,
+   "usd": 0.4151,
+   "labels": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.1-r7",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.3-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.1-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2-r5",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r3",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.1-r4",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.2.11-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.3-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.6.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.8-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.3-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.4-r9",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.5.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.1-r4",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.5-r5",
+     "label": "A:NO_CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.4.1-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r4",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.3-r1",
+     "label": "A:CONTRADICT"
+    }
+   ]
+  },
+  {
+   "run": "w13a-3",
+   "change": "v1: judge every named property + self-inconsistent submittal -> CONFLICT",
+   "model": "claude-sonnet-5-5",
+   "after": {
+    "TP": 22,
+    "FP": 3,
+    "FN": 1,
+    "unsure": 2
+   },
+   "gate_pass": false,
+   "usd": 0.4045,
+   "labels": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.1-r7",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.3-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.1-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2-r5",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r3",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r2",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.1-r4",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.2.11-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.3-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.6.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.8-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.3-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.4-r9",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.5.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.1-r4",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.5-r5",
+     "label": "A:NO_CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.4.1-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r4",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.3-r1",
+     "label": "A:CONTRADICT"
+    }
+   ]
+  },
+  {
+   "run": "w13a-v2-1",
+   "change": "v2: only two different values for the same property of the same item -> CONFLICT",
+   "model": "claude-sonnet-5-5",
+   "after": {
+    "TP": 22,
+    "FP": 2,
+    "FN": 1,
+    "unsure": 2
+   },
+   "gate_pass": true,
+   "usd": 0.4246,
+   "labels": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.1-r7",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.3-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.1-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2-r5",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r3",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r2",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.1-r4",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.2.11-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.3-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.6.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.8-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.3-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.4-r9",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.5.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.1-r4",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.5-r5",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.4.1-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r4",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.3-r1",
+     "label": "A:CONTRADICT"
+    }
+   ]
+  },
+  {
+   "run": "w13a-v2-2",
+   "change": "v2: only two different values for the same property of the same item -> CONFLICT",
+   "model": "claude-sonnet-5-5",
+   "after": {
+    "TP": 21,
+    "FP": 3,
+    "FN": 2,
+    "unsure": 3
+   },
+   "gate_pass": false,
+   "usd": 0.4414,
+   "labels": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.1-r7",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.3-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.1-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2-r5",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r3",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r2",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.1-r4",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.2.11-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.3-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.6.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.8-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.3-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.4-r9",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.5.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.1-r4",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.5-r5",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.4.1-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r4",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.3-r1",
+     "label": "A:CONTRADICT"
+    }
+   ]
+  },
+  {
+   "run": "w13a-v2-3",
+   "change": "v2: only two different values for the same property of the same item -> CONFLICT",
+   "model": "claude-sonnet-5-5",
+   "after": {
+    "TP": 21,
+    "FP": 2,
+    "FN": 2,
+    "unsure": 3
+   },
+   "gate_pass": true,
+   "usd": 0.4089,
+   "labels": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.1-r7",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.3-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.1-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2-r5",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.2-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r3",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.2.2.3-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r2",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.1-r4",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.2.11-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.3-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.6.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.3.8-r3",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.3-r2",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.1-r2",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.2-r1",
+     "label": "A:CANNOT_TELL B:CONFLICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.2.2.4-r9",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-1",
+     "id": "23 64 26-2.5.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.1-r4",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.4-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.2.2.5-r5",
+     "label": "A:NO_CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.4.1-r1",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r4",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "label": "A:CANNOT_TELL B:UNRESOLVED num:no"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r6",
+     "label": "A:CONTRADICT"
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.3-r1",
+     "label": "A:CONTRADICT"
+    }
+   ]
+  }
+ ]
+}

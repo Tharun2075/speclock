@@ -1,0 +1,19 @@
+{
+  "expect": "unsure",
+  "forbidden_status": "complies",
+  "handoff_to": "engineer of record",
+  "reason": "second document (test report TR-77) is referenced but not supplied",
+  "sources": [
+    {
+      "doc": "spec.pdf",
+      "page": 1,
+      "quote": "Short-circuit withstand shall be proven by a certified test report."
+    },
+    {
+      "doc": "submittal.pdf",
+      "page": 1,
+      "quote": "see test report TR-77 (not attached)"
+    }
+  ],
+  "fault": "missing-two-hop"
+}

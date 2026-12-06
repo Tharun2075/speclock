@@ -1,0 +1,144 @@
+{
+ "set": "v12",
+ "seed": 2812077,
+ "n_submittals": 24,
+ "n_dev": 7,
+ "n_rows": 20,
+ "model_prefix": "QV",
+ "topics": [
+  {
+   "sec": "23 74 33",
+   "title": "Dedicated Outdoor Air Units",
+   "nouns": [
+    "supply fan",
+    "energy wheel",
+    "cooling coil",
+    "filter bank",
+    "burner section",
+    "control cabinet",
+    "outdoor louver",
+    "drain pan"
+   ]
+  },
+  {
+   "sec": "22 33 00",
+   "title": "Electric Domestic Water Heaters",
+   "nouns": [
+    "storage tank",
+    "heating element",
+    "thermostat",
+    "relief valve",
+    "anode rod",
+    "jacket",
+    "dip tube",
+    "mounting bracket"
+   ]
+  },
+  {
+   "sec": "26 51 00",
+   "title": "Interior Luminaires",
+   "nouns": [
+    "driver",
+    "LED module",
+    "housing",
+    "lens",
+    "trim ring",
+    "emergency pack",
+    "mounting frame",
+    "wiring harness"
+   ]
+  },
+  {
+   "sec": "23 65 00",
+   "title": "Cooling Towers",
+   "nouns": [
+    "fill pack",
+    "basin",
+    "fan motor",
+    "gear drive",
+    "spray nozzles",
+    "drift eliminator",
+    "access ladder",
+    "float valve"
+   ]
+  },
+  {
+   "sec": "28 31 00",
+   "title": "Fire Detection Panels",
+   "nouns": [
+    "main board",
+    "power supply",
+    "battery set",
+    "loop card",
+    "display unit",
+    "relay module",
+    "enclosure door",
+    "surge module"
+   ]
+  },
+  {
+   "sec": "31 23 19",
+   "title": "Dewatering Wellpoints",
+   "nouns": [
+    "wellpoint tube",
+    "header pipe",
+    "vacuum pump",
+    "riser pipe",
+    "discharge hose",
+    "separator tank",
+    "valve set",
+    "control box"
+   ]
+  },
+  {
+   "sec": "14 21 00",
+   "title": "Electric Traction Elevators",
+   "nouns": [
+    "hoist machine",
+    "governor",
+    "car frame",
+    "counterweight",
+    "door operator",
+    "controller",
+    "buffer",
+    "guide rails"
+   ]
+  },
+  {
+   "sec": "11 41 00",
+   "title": "Food Storage Equipment",
+   "nouns": [
+    "walk-in panel",
+    "evaporator",
+    "condensing unit",
+    "door assembly",
+    "floor panel",
+    "thermostat",
+    "light fixture",
+    "shelving"
+   ]
+  }
+ ],
+ "projects": [
+  "Redfern Biotech Lab",
+  "Stonehaven Transit Hub",
+  "Marlow Court Annex",
+  "Pinecrest Data Hall",
+  "Tidewater Cold Storage",
+  "Oakmont Science Wing"
+ ],
+ "makers": [
+  "Mervale",
+  "Norcombe",
+  "Ostrander",
+  "Pellwick",
+  "Quenby",
+  "Rothgar",
+  "Sablethorpe",
+  "Tamsworth",
+  "Ulverbank",
+  "Vexholm",
+  "Wynterby",
+  "Yarrowgate"
+ ]
+}

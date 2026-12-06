@@ -1,0 +1,286 @@
+{
+ "set": "heldout2",
+ "mode": "offline",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9404,
+  "extraction_precision": 0.7496,
+  "compliance_accuracy": 0.7889,
+  "deviation_recall": 1.0,
+  "deviation_precision": 0.4545,
+  "deviation_flagged": 22,
+  "deviation_flagged_true": 10,
+  "deviation_flagged_on_gold_rows": 12,
+  "deviation_gold": 10,
+  "compliance_rows": 38,
+  "accuracy_by_status": {
+   "complies": {
+    "gold": 19,
+    "right": 16,
+    "accuracy": 0.8421
+   },
+   "deviates": {
+    "gold": 10,
+    "right": 10,
+    "accuracy": 1.0
+   },
+   "unsure": {
+    "gold": 4,
+    "right": 0,
+    "accuracy": 0.0
+   },
+   "missing": {
+    "gold": 5,
+    "right": 4,
+    "accuracy": 0.8
+   }
+  },
+  "wrong_but_confident": 3,
+  "unsure": 4,
+  "not_returned": 1,
+  "bid_trap_recall": 0.75,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 358,
+   "sources_valid": 331,
+   "rate": 0.9246
+  }
+ },
+ "cost": {
+  "tokens": 78956,
+  "usd": 0.0,
+  "seconds": 553.3
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 60,
+    "pred": 68,
+    "pred_on_labelled_pages": 68,
+    "recall": 0.9333,
+    "precision": 0.7941
+   },
+   {
+    "gold": 57,
+    "pred": 78,
+    "pred_on_labelled_pages": 78,
+    "recall": 0.9474,
+    "precision": 0.7051
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 10,
+    "accuracy": 0.9,
+    "right": 9,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 5
+     },
+     "deviates": {
+      "gold": 3,
+      "right": 3
+     },
+     "unsure": {
+      "gold": 1,
+      "right": 0
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "unsure",
+      "got": "deviates",
+      "id": "26 22 00-2.1-r10",
+      "reason": "core material: requires grain-oriented, non-aging, and silicon steel, submittal states silicon steel laminations (The submittal states that the core material is",
+      "gold_text": "Cores shall be grain-oriented, non-aging, and silicon steel",
+      "gold_quote": "Core material: silicon steel laminations.",
+      "pred_quote": "b. Cores shall be grain-oriented, non-aging, and silicon steel."
+     }
+    ]
+   },
+   {
+    "gold": 9,
+    "accuracy": 0.5556,
+    "right": 5,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 2,
+    "deviation_caught": 2,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.3333,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 2
+     },
+     "deviates": {
+      "gold": 2,
+      "right": 2
+     },
+     "unsure": {
+      "gold": 1,
+      "right": 0
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 22 00-2.1-r18",
+      "reason": "model said deviates but no submittal quote could be found on the cited page",
+      "gold_text": "All transformers rated 30 kVA and larger shall have two 2.5% full capacity taps above, and",
+      "gold_quote": "Taps on 30 kVA and larger: two 2.5% above and four 2.5% below normal primary voltage.",
+      "pred_quote": "9. Single phase transformers rated 15 kVA through 25 kVA shall have two 5% full capacity t"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 22 00-2.1-r22",
+      "reason": "model said complies but no submittal quote could be found on the cited page",
+      "gold_text": "Outdoor enclosures shall be NEMA 3R",
+      "gold_quote": "Outdoor enclosure: NEMA 3R, code gauge steel.",
+      "pred_quote": "b. Outdoor enclosures shall be NEMA 3R."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 22 00-2.1-r13",
+      "reason": "model said complies but no submittal quote could be found on the cited page",
+      "gold_text": "Primary and secondary tap connections shall be brazed or pressure type",
+      "gold_quote": "Tap connections: brazed.",
+      "pred_quote": "e. Primary and secondary tap connections shall be brazed or pressure type."
+     },
+     {
+      "want": "unsure",
+      "got": "deviates",
+      "id": "26 22 00-2.1-r7",
+      "reason": "insulation system: requires UL rated 220 \u00b0C (428 \u00b0F) system with an average maximum rise by resistance of 150 \u00b0C (302 \u00b0F) in a maximum ambient of 40 \u00b0C (104 \u00b0F)",
+      "gold_text": "Transformers 30 kVA and larger: UL rated 220 \u00b0C (428 \u00b0F) system with an average maximum ri",
+      "gold_quote": "Insulation: UL recognized high-temperature insulation system.",
+      "pred_quote": "a. Transformers 30 kVA and larger: UL rated 220 \u00b0C (428 \u00b0F) system with an average maximum"
+     }
+    ]
+   },
+   {
+    "gold": 9,
+    "accuracy": 1.0,
+    "right": 9,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 7,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.4286,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 5
+     },
+     "deviates": {
+      "gold": 3,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 10,
+    "accuracy": 0.7,
+    "right": 7,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 1,
+    "not_returned": 1,
+    "deviation_gold": 2,
+    "deviation_caught": 2,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 4,
+      "right": 4
+     },
+     "unsure": {
+      "gold": 2,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 2,
+      "right": 2
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "unsure",
+      "got": "complies",
+      "id": "26 24 16-2.1-r9",
+      "reason": "short-circuit current braced for the available short-circuit current meets braced for the available short-circuit current (The submittal states that the bus bar",
+      "gold_text": "Bus bars shall be braced for the available short-circuit current as shown on the drawings",
+      "gold_quote": "Bus bracing: standard for this panelboard family.",
+      "pred_quote": "Bus bars shall be braced for the available short-circuit current as shown on the drawings."
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "Certification by the manufacturer that the panelboards conform to the requirements of the "
+     }
+    ]
+   }
+  ],
+  "bids": [
+   {
+    "traps": 8,
+    "caught": 6,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 0.75
+   }
+  ]
+ }
+}

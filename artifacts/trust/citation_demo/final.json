@@ -1,0 +1,284 @@
+{
+ "model": "claude-sonnet-5-5",
+ "commit_at_run": "c81c0bc774c3af9eee2d5f8ac243ae6b7952e1c2",
+ "fixture_hash": "761cc4b12512a29f68fea5821b6fd4b4cc795ee6e683b1bbb4da27f9f89705aa",
+ "config_hash": "741275827bd34947b4598f6868392d12ca88e59b43dbeaf68aef7fa3da095f69",
+ "config": {
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "verify": true,
+  "offline": false
+ },
+ "unsupported_candidate_withheld": 0,
+ "cases": [
+  {
+   "case": "similar-clauses",
+   "kind": "similar clauses",
+   "final_status": "unsure",
+   "confidence": 0.4,
+   "model_decided": "unsure",
+   "dropped_quotes": [],
+   "withheld_by_citation_check": false,
+   "reason": "evidence depends on a document that was not supplied: Short-circuit withstand test report, Short-circuit withstand: see test report (not attached).",
+   "sources": [
+    {
+     "doc": "spec",
+     "page": 1,
+     "quote": "Short-circuit withstand rating shall be 65 kA for 3 cycles."
+    },
+    {
+     "doc": "submittal",
+     "page": 1,
+     "quote": "Short-circuit withstand: see test report (not attached)."
+    }
+   ],
+   "handoff": {
+    "to": "engineer of record",
+    "reason": "Needs a decision by the engineer of record: evidence depends on a document that was not supplied: Short-circuit withstand test report, Short-circuit withstand: see test report (not attached)."
+   },
+   "acceptable": [
+    "unsure",
+    "missing",
+    "deviates"
+   ],
+   "audit": {
+    "requirement_id": "r1",
+    "model_status": "unsure",
+    "model_confidence": 0.6,
+    "fields": [
+     {
+      "field": "short-circuit withstand rating",
+      "required": "65 kA",
+      "stated": [],
+      "result": "not_stated",
+      "quote_pages": [
+       1
+      ]
+     },
+     {
+      "field": "duration",
+      "required": "3 cycles",
+      "stated": [],
+      "result": "not_stated",
+      "quote_pages": []
+     }
+    ],
+    "needs_document": "Short-circuit withstand test report",
+    "decided": "unsure",
+    "dropped_quotes": [],
+    "normalized_quotes": []
+   }
+  },
+  {
+   "case": "repeated-values",
+   "kind": "repeated values",
+   "final_status": "deviates",
+   "confidence": 0.85,
+   "model_decided": "deviates",
+   "dropped_quotes": [],
+   "withheld_by_citation_check": false,
+   "reason": "enclosure type: requires NEMA 3R, submittal states Control cabinet: NEMA 12., Wiring gutter: NEMA 12. (The control cabinet, which is the enclosure, is NEMA 12 and not NEMA 3R. Only the accessory junction box is rated NEMA 3R, and that is a different item.)",
+   "sources": [
+    {
+     "doc": "spec",
+     "page": 1,
+     "quote": "Enclosure shall be NEMA 3R."
+    },
+    {
+     "doc": "submittal",
+     "page": 1,
+     "quote": "Control cabinet: NEMA 12."
+    },
+    {
+     "doc": "submittal",
+     "page": 1,
+     "quote": "Wiring gutter: NEMA 12."
+    }
+   ],
+   "handoff": null,
+   "acceptable": [
+    "deviates",
+    "unsure"
+   ],
+   "audit": {
+    "requirement_id": "r1",
+    "model_status": "deviates",
+    "model_confidence": 0.85,
+    "fields": [
+     {
+      "field": "enclosure type",
+      "required": "NEMA 3R",
+      "stated": [
+       "Control cabinet: NEMA 12.",
+       "Wiring gutter: NEMA 12."
+      ],
+      "result": "mismatch",
+      "quote_pages": [
+       1
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "deviates",
+    "dropped_quotes": [],
+    "normalized_quotes": [],
+    "verifier": "A:CANNOT_TELL B:CONFLICT"
+   }
+  },
+  {
+   "case": "nearby-nonsupporting",
+   "kind": "nearby non-supporting text",
+   "final_status": "deviates",
+   "confidence": 0.97,
+   "model_decided": "deviates",
+   "dropped_quotes": [],
+   "withheld_by_citation_check": false,
+   "reason": "winding material: requires copper, submittal states Primary and secondary windings: aluminum. (Submittal states the windings are aluminum, but the spec requires copper windings. The copper bus bars, lugs and grounding strap are different items and do not satisfy this requirement.)",
+   "sources": [
+    {
+     "doc": "spec",
+     "page": 1,
+     "quote": "Windings shall be copper."
+    },
+    {
+     "doc": "submittal",
+     "page": 1,
+     "quote": "Primary and secondary windings: aluminum."
+    }
+   ],
+   "handoff": null,
+   "acceptable": [
+    "deviates",
+    "unsure"
+   ],
+   "audit": {
+    "requirement_id": "r1",
+    "model_status": "deviates",
+    "model_confidence": 0.97,
+    "fields": [
+     {
+      "field": "winding material",
+      "required": "copper",
+      "stated": [
+       "Primary and secondary windings: aluminum."
+      ],
+      "result": "mismatch",
+      "quote_pages": [
+       1
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "deviates",
+    "dropped_quotes": [],
+    "normalized_quotes": [],
+    "verifier": "A:CONTRADICT"
+   }
+  },
+  {
+   "case": "absent-requirement",
+   "kind": "absent requirement",
+   "final_status": "missing",
+   "confidence": 0.92,
+   "model_decided": "missing",
+   "dropped_quotes": [],
+   "withheld_by_citation_check": false,
+   "reason": "the submittal does not address this requirement (The submittal gives only conductor, insulation and warranty data. It does not mention a factory test report or IEEE 400.2.)",
+   "sources": [
+    {
+     "doc": "spec",
+     "page": 1,
+     "quote": "Manufacturer shall furnish a factory test report per IEEE 400.2."
+    }
+   ],
+   "handoff": null,
+   "acceptable": [
+    "missing",
+    "unsure"
+   ],
+   "audit": {
+    "requirement_id": "r1",
+    "model_status": "missing",
+    "model_confidence": 0.92,
+    "fields": [
+     {
+      "field": "factory test report",
+      "required": "Factory test report furnished",
+      "stated": [],
+      "result": "not_stated",
+      "quote_pages": []
+     },
+     {
+      "field": "standard",
+      "required": "IEEE 400.2",
+      "stated": [],
+      "result": "not_stated",
+      "quote_pages": []
+     }
+    ],
+    "needs_document": null,
+    "decided": "missing",
+    "dropped_quotes": [],
+    "normalized_quotes": []
+   }
+  },
+  {
+   "case": "similar-rating",
+   "kind": "similar clauses + repeated values",
+   "final_status": "deviates",
+   "confidence": 0.8,
+   "model_decided": "deviates",
+   "dropped_quotes": [],
+   "withheld_by_citation_check": false,
+   "reason": "conductor insulation temperature rating: requires 90 degrees C, submittal states 75 degrees C in wet locations (Conductor insulation is stated as 75 C in wet locations, below the required 90 C. The 90 C figure on the page is the terminal rating, which is a different item, and 90 degrees F is an ambient rating.)",
+   "sources": [
+    {
+     "doc": "spec",
+     "page": 1,
+     "quote": "Conductor insulation shall be rated 90 degrees C."
+    },
+    {
+     "doc": "submittal",
+     "page": 1,
+     "quote": "Conductor insulation: 75 degrees C in wet locations."
+    }
+   ],
+   "handoff": null,
+   "acceptable": [
+    "deviates",
+    "unsure"
+   ],
+   "audit": {
+    "requirement_id": "r1",
+    "model_status": "deviates",
+    "model_confidence": 0.8,
+    "fields": [
+     {
+      "field": "conductor insulation temperature rating",
+      "required": "90 degrees C",
+      "stated": [
+       "75 degrees C in wet locations"
+      ],
+      "result": "mismatch",
+      "quote_pages": [
+       1
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "deviates",
+    "dropped_quotes": [],
+    "normalized_quotes": [],
+    "verifier": "A:CANNOT_TELL B:CONFLICT"
+   }
+  }
+ ],
+ "usage": {
+  "calls": 10,
+  "input_tokens": 12978,
+  "output_tokens": 4821,
+  "usd": 0.074166,
+  "seconds": 41.52036195897381
+ },
+ "ts": "2026-12-05T18:08:34Z"
+}

@@ -1,0 +1,7 @@
+h12[text] pairs=24 rows=480 deviation_gold=84
+strict recall 0.7024 (59/84)  surfaced recall 0.81 (68/84)
+strict precision 0.5566 flags=106 no_gold_flags=0
+false clears 6  wrong-confident 6  unsure 28/480
+citation validity 1.0 (1096/1096)  cost usd 3.68
+slices caught/surfaced/gold: {'addendum': '7/8/9', 'cross_reference': '10/10/10', 'general_note': '0/0/10', 'min_max': '3/8/9', 'plain': '10/10/10', 'spec_footnote': '9/9/9', 'table_vs_text': '9/9/9', 'unit': '5/5/9', 'unselected_option': '6/9/9'}
+summary keys: {'true_on_gold': 59, 'false_on_gold': 0, 'duplicate': 47, 'gold_row_precision': 1.0, 'protocol_precision': 1.0, 'go': False}

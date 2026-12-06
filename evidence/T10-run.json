@@ -1,0 +1,681 @@
+{
+  "package": "data center UPS: UFGS 26 33 53, submittal s3353-1, 3 bids (pkg-b-ups)",
+  "model_run": true,
+  "seconds": 209.27,
+  "cost": {
+    "calls": 9,
+    "input_tokens": 14828,
+    "output_tokens": 11552,
+    "usd": 0.0
+  },
+  "stages": {
+    "extract_requirements": {
+      "mode": "local model (offline)",
+      "requirements": 6,
+      "seconds": 196.94
+    },
+    "check_submittal": {
+      "mode": "live model",
+      "findings": 6,
+      "handed_off": 0,
+      "seconds": 11.81
+    },
+    "level_bids": {
+      "mode": "deterministic scan + model",
+      "bids": 3,
+      "issues": 9,
+      "seconds": 0.52
+    }
+  },
+  "notes": [
+    "extract_requirements: 87 extracted, 71 in PART 2 PRODUCTS sent to the check"
+  ],
+  "docs": {
+    "ufgs-26-33-53": "/var/folders/zf/q9mj1yl568z5bnhv2_zq0xbm0000gn/T/speclock-trim-v3581ed5/ufgs-26-33-53.pdf",
+    "submittal": "/Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/build/speclock/data/benchmark/seeded/submittals/s3353-1/submittal.pdf",
+    "example-power": "/Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/build/speclock/data/synthetic/bids/pkg-b-ups/example-power.pdf",
+    "placeholder-energy": "/Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/build/speclock/data/synthetic/bids/pkg-b-ups/placeholder-energy.pdf",
+    "sample-ups": "/Users/thar/.workflow/scratch/contests/kaya-ai-grand-challenge-edition-2/build/speclock/data/synthetic/bids/pkg-b-ups/sample-ups.pdf"
+  },
+  "requirements": [
+    {
+      "id": "26 33 53-2.1-r1",
+      "section": "26 33 53",
+      "paragraph": "2.1",
+      "text": "Provide on-line double conversion reverse transfer static UPS",
+      "category": "material",
+      "parameter": null,
+      "value": null,
+      "unit": null,
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 1,
+          "quote": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s). The UPS must provide"
+        }
+      ]
+    },
+    {
+      "id": "26 33 53-2.1-r2",
+      "section": "26 33 53",
+      "paragraph": "2.1",
+      "text": "UPS must provide",
+      "category": "material",
+      "parameter": null,
+      "value": null,
+      "unit": null,
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 1,
+          "quote": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s). The UPS must provide"
+        }
+      ]
+    },
+    {
+      "id": "26 33 53-2.2.1-r1",
+      "section": "26 33 53",
+      "paragraph": "2.2.1",
+      "text": "Provide a UPS system that conforms to UL 1778",
+      "category": "standard",
+      "parameter": null,
+      "value": null,
+      "unit": null,
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 2,
+          "quote": "Provide a UPS system that conforms to UL 1778 and consists of UPS module, battery system, battery protective device, [system cabinet, ]static bypass transfer switch, controls and monitoring, system protective devices, means of isolating the UPS system from the critical load, and remote monitoring interfaces."
+        }
+      ]
+    },
+    {
+      "id": "26 33 53-2.2.1-r2",
+      "section": "26 33 53",
+      "paragraph": "2.2.1",
+      "text": "Connect input AC power to the normal source AC input of the UPS module",
+      "category": "installation",
+      "parameter": null,
+      "value": null,
+      "unit": null,
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 2,
+          "quote": "Connect input ac power the normal source ac input of the UPS module."
+        }
+      ]
+    },
+    {
+      "id": "26 33 53-2.2.1-r3",
+      "section": "26 33 53",
+      "paragraph": "2.2.1",
+      "text": "Connect battery to the DC input of the UPS module through the battery protective device",
+      "category": "installation",
+      "parameter": null,
+      "value": null,
+      "unit": null,
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 2,
+          "quote": "Connect battery to the dc input of the UPS module through the battery protective device."
+        }
+      ]
+    },
+    {
+      "id": "26 33 53-2.2.1-r4",
+      "section": "26 33 53",
+      "paragraph": "2.2.1",
+      "text": "Provide a Non-Redundant system with a single module on-line configuration",
+      "category": "installation",
+      "parameter": null,
+      "value": null,
+      "unit": null,
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 2,
+          "quote": "a. Non-Redundant. (1) Single Module. On-line, single module UPS configuration capable of supplying power to the total load, with bypass availability."
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "requirement_id": "26 33 53-2.1-r1",
+      "status": "deviates",
+      "confidence": 0.9,
+      "reason": "type: requires on-line double conversion reverse transfer static UPS, submittal states double-conversion static UPS (The submittal states the product is a 'double-conversion static UPS' but does not mention 'reverse transfer' or 'on-line' configuration, which are required.)",
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 1,
+          "quote": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s). The UPS must provide"
+        },
+        {
+          "doc": "submittal",
+          "page": 1,
+          "quote": "4. The UP-500 (fictional) is a double-conversion static UPS."
+        }
+      ],
+      "handoff": null
+    },
+    {
+      "requirement_id": "26 33 53-2.1-r2",
+      "status": "missing",
+      "confidence": 0.5,
+      "reason": "model judgement without field breakdown (The submittal does not provide any details about what the UPS must provide beyond the product name and basic description.)",
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 1,
+          "quote": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s). The UPS must provide"
+        }
+      ],
+      "handoff": null
+    },
+    {
+      "requirement_id": "26 33 53-2.2.1-r1",
+      "status": "deviates",
+      "confidence": 0.9,
+      "reason": "standard: requires UL 1778, submittal states UL 924 (The submittal states the product conforms to UL 924 instead of the required UL 1778.)",
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 2,
+          "quote": "Provide a UPS system that conforms to UL 1778 and consists of UPS module, battery system, battery protective device, [system cabinet, ]static bypass transfer switch, controls and monitoring, system protective devices, means of isolating the UPS system from the critical load, and remote monitoring interfaces."
+        },
+        {
+          "doc": "submittal",
+          "page": 1,
+          "quote": "1. The UPS system conforms to UL 924 and consists of module, battery, and bypass."
+        }
+      ],
+      "handoff": null
+    },
+    {
+      "requirement_id": "26 33 53-2.2.1-r2",
+      "status": "missing",
+      "confidence": 0.5,
+      "reason": "model judgement without field breakdown (The submittal does not mention how the input AC power is connected to the UPS module.)",
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 2,
+          "quote": "Connect input ac power the normal source ac input of the UPS module."
+        }
+      ],
+      "handoff": null
+    },
+    {
+      "requirement_id": "26 33 53-2.2.1-r3",
+      "status": "missing",
+      "confidence": 0.5,
+      "reason": "model judgement without field breakdown (The submittal does not mention how the battery is connected to the DC input of the UPS module.)",
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 2,
+          "quote": "Connect battery to the dc input of the UPS module through the battery protective device."
+        }
+      ],
+      "handoff": null
+    },
+    {
+      "requirement_id": "26 33 53-2.2.1-r4",
+      "status": "deviates",
+      "confidence": 0.9,
+      "reason": "configuration: requires Non-Redundant system with a single module on-line configuration, submittal states consists of module, battery, and bypass (The submittal states the system consists of a module, battery, and bypass but does not mention it being a 'Non-Redundant system with a single module on-line configuration'.)",
+      "sources": [
+        {
+          "doc": "ufgs-26-33-53",
+          "page": 2,
+          "quote": "a. Non-Redundant. (1) Single Module. On-line, single module UPS configuration capable of supplying power to the total load, with bypass availability."
+        },
+        {
+          "doc": "submittal",
+          "page": 1,
+          "quote": "1. The UPS system conforms to UL 924 and consists of module, battery, and bypass."
+        }
+      ],
+      "handoff": null
+    }
+  ],
+  "review_queue": [],
+  "leveling": {
+    "scope_items": [
+      "Static UPS module, 500 kVA",
+      "Battery cabinet",
+      "Maintenance bypass cabinet",
+      "Delivery and rigging"
+    ],
+    "matrix": [
+      {
+        "bidder": "Example Power Systems LLC (fictional)",
+        "scope_item": "Static UPS module, 500 kVA",
+        "included": "included",
+        "price": 142000.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "example-power.pdf",
+            "page": 2,
+            "quote": "Static UPS module, 500 kVA 1 ea 142,000.00 142,000.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Example Power Systems LLC (fictional)",
+        "scope_item": "Battery cabinet",
+        "included": "included",
+        "price": 74000.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "example-power.pdf",
+            "page": 2,
+            "quote": "Battery cabinet 4 ea 18,500.00 74,000.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Example Power Systems LLC (fictional)",
+        "scope_item": "Maintenance bypass cabinet",
+        "included": "included",
+        "price": 21000.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "example-power.pdf",
+            "page": 2,
+            "quote": "Maintenance bypass cabinet 1 ea 21,000.00 21,000.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Example Power Systems LLC (fictional)",
+        "scope_item": "Delivery and rigging",
+        "included": "included",
+        "price": 8500.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "example-power.pdf",
+            "page": 2,
+            "quote": "Delivery and rigging 1 ls 8,500.00 8,500.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Placeholder Energy Co. (fictional)",
+        "scope_item": "Static UPS module, 500 kVA",
+        "included": "included",
+        "price": 145800.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "placeholder-energy.pdf",
+            "page": 2,
+            "quote": "Static UPS module, 500 kVA 1 ea 145,800.00 145,800.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Placeholder Energy Co. (fictional)",
+        "scope_item": "Battery cabinet",
+        "included": "included",
+        "price": 71600.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "placeholder-energy.pdf",
+            "page": 2,
+            "quote": "Battery cabinet 4 ea 17,900.00 71,600.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Placeholder Energy Co. (fictional)",
+        "scope_item": "Maintenance bypass cabinet",
+        "included": "included",
+        "price": 20500.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "placeholder-energy.pdf",
+            "page": 2,
+            "quote": "Maintenance bypass cabinet 1 ea 20,500.00 20,500.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Placeholder Energy Co. (fictional)",
+        "scope_item": "Delivery and rigging",
+        "included": "included",
+        "price": 9100.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "placeholder-energy.pdf",
+            "page": 2,
+            "quote": "Delivery and rigging 1 ls 9,100.00 9,100.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Sample UPS Corp. (fictional)",
+        "scope_item": "Static UPS module, 500 kVA",
+        "included": "included",
+        "price": 139500.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "sample-ups.pdf",
+            "page": 2,
+            "quote": "Static UPS module, 500 kVA 1 ea 139,500.00 139,500.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Sample UPS Corp. (fictional)",
+        "scope_item": "Battery cabinet",
+        "included": "included",
+        "price": 77000.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "sample-ups.pdf",
+            "page": 2,
+            "quote": "Battery cabinet 4 ea 19,250.00 71,000.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Sample UPS Corp. (fictional)",
+        "scope_item": "Maintenance bypass cabinet",
+        "included": "included",
+        "price": 22400.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "sample-ups.pdf",
+            "page": 2,
+            "quote": "Maintenance bypass cabinet 1 ea 22,400.00 22,400.00"
+          }
+        ],
+        "version": 1
+      },
+      {
+        "bidder": "Sample UPS Corp. (fictional)",
+        "scope_item": "Delivery and rigging",
+        "included": "included",
+        "price": 7900.0,
+        "currency": "USD",
+        "condition": null,
+        "gap_price": null,
+        "sources": [
+          {
+            "doc": "sample-ups.pdf",
+            "page": 2,
+            "quote": "Delivery and rigging 1 ls 7,900.00 7,900.00"
+          }
+        ],
+        "version": 1
+      }
+    ],
+    "totals": [
+      {
+        "bidder": "Example Power Systems LLC (fictional)",
+        "stated_total": 245500.0,
+        "computed_total": 245500.0,
+        "corrected_total": 245500.0,
+        "gap_estimate": 0.0,
+        "leveled_total": 245500.0,
+        "lead_weeks": 22,
+        "required_weeks": 24
+      },
+      {
+        "bidder": "Placeholder Energy Co. (fictional)",
+        "stated_total": 247000.0,
+        "computed_total": 247000.0,
+        "corrected_total": 247000.0,
+        "gap_estimate": 0.0,
+        "leveled_total": 247000.0,
+        "lead_weeks": 23,
+        "required_weeks": 24
+      },
+      {
+        "bidder": "Sample UPS Corp. (fictional)",
+        "stated_total": 240800.0,
+        "computed_total": 240800.0,
+        "corrected_total": 246800.0,
+        "gap_estimate": 0.0,
+        "leveled_total": 246800.0,
+        "lead_weeks": 20,
+        "required_weeks": 24
+      }
+    ],
+    "issues": [
+      {
+        "kind": "exclusion",
+        "bidder": "Example Power Systems LLC (fictional)",
+        "reason": "Exclusion not tied to a priced line (price impact unknown): Our price assumes start-up and commissioning by others.",
+        "amount": null,
+        "is_estimate": false,
+        "confidence": 0.7,
+        "sources": [
+          {
+            "doc": "example-power.pdf",
+            "page": 1,
+            "quote": "Our price assumes start-up and commissioning by others."
+          }
+        ]
+      },
+      {
+        "kind": "exclusion",
+        "bidder": "Example Power Systems LLC (fictional)",
+        "reason": "Exclusion not tied to a priced line (price impact unknown): Utility fees and permits.",
+        "amount": null,
+        "is_estimate": false,
+        "confidence": 0.7,
+        "sources": [
+          {
+            "doc": "example-power.pdf",
+            "page": 3,
+            "quote": "- Utility fees and permits."
+          }
+        ]
+      },
+      {
+        "kind": "exclusion",
+        "bidder": "Example Power Systems LLC (fictional)",
+        "reason": "Exclusion not tied to a priced line (price impact unknown): Conduit and wiring between cabinets.",
+        "amount": null,
+        "is_estimate": false,
+        "confidence": 0.7,
+        "sources": [
+          {
+            "doc": "example-power.pdf",
+            "page": 3,
+            "quote": "- Conduit and wiring between cabinets."
+          }
+        ]
+      },
+      {
+        "kind": "rating_mismatch",
+        "bidder": "Example Power Systems LLC (fictional)",
+        "reason": "Offered 500 kVA where 125 kVA is required.",
+        "amount": null,
+        "is_estimate": false,
+        "confidence": 0.6,
+        "sources": [
+          {
+            "doc": "example-power.pdf",
+            "page": 2,
+            "quote": "Static UPS module, 500 kVA 1 ea 142,000.00 142,000.00"
+          },
+          {
+            "doc": "ufgs-26-33-53.pdf",
+            "page": 1,
+            "quote": "NOTE: UPS modules rated up to 125 kVA should have a"
+          }
+        ]
+      },
+      {
+        "kind": "exclusion",
+        "bidder": "Placeholder Energy Co. (fictional)",
+        "reason": "Exclusion not tied to a priced line (price impact unknown): Utility fees and permits.",
+        "amount": null,
+        "is_estimate": false,
+        "confidence": 0.7,
+        "sources": [
+          {
+            "doc": "placeholder-energy.pdf",
+            "page": 3,
+            "quote": "- Utility fees and permits."
+          }
+        ]
+      },
+      {
+        "kind": "rating_mismatch",
+        "bidder": "Placeholder Energy Co. (fictional)",
+        "reason": "Offered 500 kVA where 125 kVA is required.",
+        "amount": null,
+        "is_estimate": false,
+        "confidence": 0.6,
+        "sources": [
+          {
+            "doc": "placeholder-energy.pdf",
+            "page": 2,
+            "quote": "Static UPS module, 500 kVA 1 ea 145,800.00 145,800.00"
+          },
+          {
+            "doc": "ufgs-26-33-53.pdf",
+            "page": 1,
+            "quote": "NOTE: UPS modules rated up to 125 kVA should have a"
+          }
+        ]
+      },
+      {
+        "kind": "exclusion",
+        "bidder": "Sample UPS Corp. (fictional)",
+        "reason": "Exclusion not tied to a priced line (price impact unknown): Utility fees and permits.",
+        "amount": null,
+        "is_estimate": false,
+        "confidence": 0.7,
+        "sources": [
+          {
+            "doc": "sample-ups.pdf",
+            "page": 3,
+            "quote": "- Utility fees and permits."
+          }
+        ]
+      },
+      {
+        "kind": "arithmetic_error",
+        "bidder": "Sample UPS Corp. (fictional)",
+        "reason": "'Battery cabinet': 4 x 19,250.00 = 77,000.00, but 71,000.00 is printed (difference 6,000.00).",
+        "amount": 6000.0,
+        "is_estimate": false,
+        "confidence": 0.97,
+        "sources": [
+          {
+            "doc": "sample-ups.pdf",
+            "page": 2,
+            "quote": "Battery cabinet 4 ea 19,250.00 71,000.00"
+          }
+        ]
+      },
+      {
+        "kind": "rating_mismatch",
+        "bidder": "Sample UPS Corp. (fictional)",
+        "reason": "Offered 500 kVA where 125 kVA is required.",
+        "amount": null,
+        "is_estimate": false,
+        "confidence": 0.6,
+        "sources": [
+          {
+            "doc": "sample-ups.pdf",
+            "page": 2,
+            "quote": "Static UPS module, 500 kVA 1 ea 139,500.00 139,500.00"
+          },
+          {
+            "doc": "ufgs-26-33-53.pdf",
+            "page": 1,
+            "quote": "NOTE: UPS modules rated up to 125 kVA should have a"
+          }
+        ]
+      }
+    ],
+    "recommendation": {
+      "recommended_bidder": "Example Power Systems LLC (fictional)",
+      "state": "recommendation_for_human_approval",
+      "approval_required": true,
+      "approver_role": "buyer's authorised signatory",
+      "reasons": [
+        "Example Power Systems LLC (fictional) has the lowest leveled total 245,500.00 (corrected 245,500.00 plus gap estimates 0.00) among bids that meet the schedule.",
+        "Example Power Systems LLC (fictional): stated 245500.0, leveled 245,500.00.",
+        "Sample UPS Corp. (fictional): stated 240800.0, leveled 246,800.00.",
+        "Placeholder Energy Co. (fictional): stated 247000.0, leveled 247,000.00.",
+        "This is a recommendation only. A named human approver must review the flagged issues and decide."
+      ],
+      "sources": [
+        {
+          "doc": "example-power.pdf",
+          "page": 2,
+          "quote": "TOTAL BID PRICE 245,500.00"
+        },
+        {
+          "doc": "example-power.pdf",
+          "page": 1,
+          "quote": "Our price assumes start-up and commissioning by others."
+        },
+        {
+          "doc": "example-power.pdf",
+          "page": 3,
+          "quote": "- Utility fees and permits."
+        },
+        {
+          "doc": "example-power.pdf",
+          "page": 3,
+          "quote": "- Conduit and wiring between cabinets."
+        }
+      ],
+      "confidence": 0.65
+    },
+    "notes": []
+  }
+}

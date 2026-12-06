@@ -1,0 +1,136 @@
+{
+ "r12-s01": {
+  "machine": {
+   "gold_deviations": 4,
+   "caught_strict": 3,
+   "surfaced": 3,
+   "flags": 4,
+   "flags_on_gold_true": 3,
+   "wall_s": 36.9,
+   "usd": 0.1309
+  },
+  "manual": {
+   "gold_deviations": 4,
+   "caught_strict": 3,
+   "flags": 4,
+   "flags_on_gold_true": 3
+  },
+  "gold_rows": 20
+ },
+ "r12-s03": {
+  "machine": {
+   "gold_deviations": 4,
+   "caught_strict": 2,
+   "surfaced": 3,
+   "flags": 3,
+   "flags_on_gold_true": 2,
+   "wall_s": 34.2,
+   "usd": 0.1359
+  },
+  "manual": {
+   "gold_deviations": 4,
+   "caught_strict": 3,
+   "flags": 4,
+   "flags_on_gold_true": 3
+  },
+  "gold_rows": 20
+ },
+ "r12-s08": {
+  "machine": {
+   "gold_deviations": 3,
+   "caught_strict": 2,
+   "surfaced": 3,
+   "flags": 4,
+   "flags_on_gold_true": 2,
+   "wall_s": 34.7,
+   "usd": 0.1552
+  },
+  "manual": {
+   "gold_deviations": 3,
+   "caught_strict": 3,
+   "flags": 3,
+   "flags_on_gold_true": 3
+  },
+  "gold_rows": 20
+ },
+ "r12-s10": {
+  "machine": {
+   "gold_deviations": 3,
+   "caught_strict": 3,
+   "surfaced": 3,
+   "flags": 4,
+   "flags_on_gold_true": 3,
+   "wall_s": 37.5,
+   "usd": 0.1489
+  },
+  "manual": {
+   "gold_deviations": 3,
+   "caught_strict": 3,
+   "flags": 3,
+   "flags_on_gold_true": 3
+  },
+  "gold_rows": 20
+ },
+ "r12-s11": {
+  "machine": {
+   "gold_deviations": 4,
+   "caught_strict": 3,
+   "surfaced": 3,
+   "flags": 4,
+   "flags_on_gold_true": 3,
+   "wall_s": 39.6,
+   "usd": 0.1549
+  },
+  "manual": {
+   "gold_deviations": 4,
+   "caught_strict": 3,
+   "flags": 4,
+   "flags_on_gold_true": 3
+  },
+  "gold_rows": 20
+ },
+ "r12-s20": {
+  "machine": {
+   "gold_deviations": 3,
+   "caught_strict": 3,
+   "surfaced": 3,
+   "flags": 3,
+   "flags_on_gold_true": 3,
+   "wall_s": 42.4,
+   "usd": 0.1458
+  },
+  "manual": {
+   "gold_deviations": 3,
+   "caught_strict": 3,
+   "flags": 3,
+   "flags_on_gold_true": 3
+  },
+  "gold_rows": 20
+ },
+ "d12-s14": {
+  "machine": {
+   "gold_deviations": 7,
+   "caught_strict": 0,
+   "surfaced": 6,
+   "flags": 0,
+   "flags_on_gold_true": 0,
+   "wall_s": 60.6,
+   "usd": 0.0743
+  },
+  "manual": null,
+  "gold_rows": 20
+ },
+ "d12-s19": {
+  "machine": {
+   "gold_deviations": 7,
+   "caught_strict": 0,
+   "surfaced": 6,
+   "flags": 0,
+   "flags_on_gold_true": 0,
+   "wall_s": 72.5,
+   "usd": 0.0733
+  },
+  "manual": null,
+  "gold_rows": 20
+ }
+}

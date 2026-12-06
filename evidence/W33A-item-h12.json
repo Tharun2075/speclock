@@ -1,0 +1,54 @@
+{
+ "raw": {
+  "protocol": "sp-1",
+  "flags": 124,
+  "true_on_gold": 77,
+  "false_on_gold": 2,
+  "duplicate": 45,
+  "no_gold": 0,
+  "adjudication": {
+   "adjudicated-true": 0,
+   "adjudicated-false": 0,
+   "unclear": 0,
+   "unadjudicated": 0
+  },
+  "strict_precision": 0.621,
+  "gold_row_precision": 0.9747,
+  "protocol_precision": 0.9747,
+  "strict_recall": 0.9167,
+  "deviation_gold": 84,
+  "deviation_caught": 77,
+  "citations_fabricated": null,
+  "go": true
+ },
+ "annotated": {
+  "protocol": "sp-1",
+  "flags": 124,
+  "true_on_gold": 77,
+  "false_on_gold": 2,
+  "duplicate": 45,
+  "no_gold": 0,
+  "adjudication": {
+   "adjudicated-true": 0,
+   "adjudicated-false": 0,
+   "unclear": 0,
+   "unadjudicated": 0
+  },
+  "strict_precision": 0.621,
+  "gold_row_precision": 0.9747,
+  "protocol_precision": 0.9747,
+  "strict_recall": 0.9167,
+  "deviation_gold": 84,
+  "deviation_caught": 77,
+  "citations_fabricated": null,
+  "go": true
+ },
+ "item": {
+  "flag_rows": 124,
+  "items": 124,
+  "true": 80,
+  "gold_complies": 44,
+  "no_gold": 0,
+  "item_precision": 0.6452
+ }
+}

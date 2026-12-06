@@ -1,0 +1,151 @@
+{
+ "what": "W29E: one scored run of frozen main on r12 (text-layer synthetic set, 24 pairs, 480 rows, 84 deviations); nothing tuned after seeing it",
+ "date": "2026-12-05",
+ "commit": "ca0d8d3",
+ "commit_full": "ca0d8d35aaffdae27320dc873a8e588aaa93fcfb",
+ "model": "Sonnet only (claude-sonnet-5-5 family), SPECLOCK_ONLY_COMPLIANCE=1, no other flags",
+ "manifest_hashes": {
+  "seed": 2812311,
+  "per_file_sha256_list": "build/w29b/r12-hashes.txt (50 files)",
+  "digest_of_that_file": "38aeacb6723f5b79",
+  "gold_json_sha256_prefix": "b2dfe7523fcdc97b"
+ },
+ "manifest_text": "# R12 manifest (2026-12-05)\n- seed 2812311; set r12; generator speclock/scripts/w28/make_r12_set.py (copy of make_w28_set.py: 3-4 deviations per pair, no scanning); pools speclock/scripts/w28/pools_r12.json\n- 24 spec + 24 submittal PDFs, 480 rows, 226 pages, all pages text layer (0 image-only pages)\n- deviations 84 / 480 = 17.5 pct; each of nine trap kinds present (rows/dev): plain 69/10, general_note 50/10, cross_reference 54/10, addendum 47/9, spec_footnote 52/9, table_vs_text 47/9, unit 56/9, min_max 57/9, unselected_option 48/9\n- hashes: per-file sha256 in w29b/r12-hashes.txt (50 files; digest of that file 38aeacb6723f5b79); gold.json sha256 starts b2dfe7523fcdc97b\n- check_w28_set.py: oracle recall=precision=1.0, 0 text-layer quote misses\n- gold audit (Sonnet reading page images, pinned 5x-2/5x-4): 2 of 480 disagree (0.42 pct), 1 unsure, 0 missing, 0 page disagreements. Rows: W-r12-21-18 (generator made a negative current -1 A; audit unsure), W-r12-24-12 (113 F vs required 104 F ambient; gold complies is right, auditor misread). Gold not edited.\n- Topics: dry-pipe sprinklers, UPS, pressure tanks, circulator pumps, PA amplifiers, hydraulic elevators, kitchen hoods, irrigation controllers; makers Thornbury..Elmstead; projects new; model prefix QR. f12 not read (distinct names chosen).\n- Difference from d12: d12 has 7 deviations per 20 (35 pct) and 40 pct submittals / 20-40 pct specs scanned as photo pages; r12 has 17.5 pct deviations and zero scanned pages, new topics, makers and projects.\n- Product never read gold; SpecLock not run on r12.\n",
+ "result": {
+  "run-main": {
+   "summary": {
+    "protocol": "sp-1",
+    "flags": 85,
+    "true_on_gold": 60,
+    "false_on_gold": 0,
+    "duplicate": 25,
+    "no_gold": 0,
+    "adjudication": {
+     "adjudicated-true": 0,
+     "adjudicated-false": 0,
+     "unclear": 0,
+     "unadjudicated": 0
+    },
+    "strict_precision": 0.7059,
+    "gold_row_precision": 1.0,
+    "protocol_precision": 1.0,
+    "strict_recall": 0.7143,
+    "deviation_gold": 84,
+    "deviation_caught": 60,
+    "citations_fabricated": null,
+    "go": false
+   },
+   "slices": {
+    "addendum": {
+     "gold": 9,
+     "caught": 7,
+     "surfaced": 8,
+     "recall": 0.778
+    },
+    "cross_reference": {
+     "gold": 10,
+     "caught": 9,
+     "surfaced": 10,
+     "recall": 0.9
+    },
+    "general_note": {
+     "gold": 10,
+     "caught": 0,
+     "surfaced": 0,
+     "recall": 0.0
+    },
+    "min_max": {
+     "gold": 9,
+     "caught": 2,
+     "surfaced": 7,
+     "recall": 0.222
+    },
+    "plain": {
+     "gold": 10,
+     "caught": 10,
+     "surfaced": 10,
+     "recall": 1.0
+    },
+    "spec_footnote": {
+     "gold": 9,
+     "caught": 9,
+     "surfaced": 9,
+     "recall": 1.0
+    },
+    "table_vs_text": {
+     "gold": 9,
+     "caught": 9,
+     "surfaced": 9,
+     "recall": 1.0
+    },
+    "unit": {
+     "gold": 9,
+     "caught": 7,
+     "surfaced": 7,
+     "recall": 0.778
+    },
+    "unselected_option": {
+     "gold": 9,
+     "caught": 7,
+     "surfaced": 8,
+     "recall": 0.778
+    }
+   },
+   "citation": {
+    "checked": 1047,
+    "valid": 1047,
+    "rate": 1.0
+   },
+   "usd": 3.487,
+   "n_miss": 24
+  },
+  "extra": {
+   "counts": {
+    "rows": 480,
+    "gold_complies|pred_complies": 332,
+    "confident": 397,
+    "gold_complies|pred_NONE": 43,
+    "gold_deviates|pred_NONE": 11,
+    "gold_deviates|pred_deviates": 60,
+    "surfaced": 68,
+    "strict": 60,
+    "pred_total": 525,
+    "gold_complies|pred_unsure": 21,
+    "unsure": 29,
+    "gold_deviates|pred_unsure": 8,
+    "gold_deviates|pred_complies": 5,
+    "wrong_confident": 5,
+    "false_clear": 5
+   },
+   "wrong_confident": [
+    [
+     "W-r12-04-01",
+     "deviates",
+     "complies"
+    ],
+    [
+     "W-r12-05-12",
+     "deviates",
+     "complies"
+    ],
+    [
+     "W-r12-13-10",
+     "deviates",
+     "complies"
+    ],
+    [
+     "W-r12-15-16",
+     "deviates",
+     "complies"
+    ],
+    [
+     "W-r12-18-04",
+     "deviates",
+     "complies"
+    ]
+   ]
+  },
+  "commit": "ca0d8d35aaffdae27320dc873a8e588aaa93fcfb",
+  "wall_s": 799
+ }
+}

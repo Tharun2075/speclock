@@ -1,0 +1,297 @@
+{
+ "totals": {
+  "before": {
+   "deviation_predicted": 29,
+   "deviation_flagged_true": 22,
+   "deviation_gold": 23,
+   "deviation_caught": 22,
+   "unsure": 1,
+   "gold": 63,
+   "TP": 22,
+   "FP": 7,
+   "FN": 1,
+   "precision": 0.7586,
+   "recall": 0.9565
+  },
+  "after": {
+   "deviation_predicted": 18,
+   "deviation_flagged_true": 17,
+   "deviation_gold": 23,
+   "deviation_caught": 17,
+   "unsure": 7,
+   "gold": 63,
+   "TP": 17,
+   "FP": 1,
+   "FN": 6,
+   "precision": 0.9444,
+   "recall": 0.7391
+  }
+ },
+ "labels": [
+  {
+   "sd": "s2623-1",
+   "id": "26 23 00-2.2-r1",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s2623-1",
+   "id": "26 23 00-2.2.2.1-r7",
+   "label": "contradict"
+  },
+  {
+   "sd": "s2623-1",
+   "id": "26 23 00-2.2.2.2-r2",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s2623-1",
+   "id": "26 23 00-2.2.2.3-r2",
+   "label": "contradict"
+  },
+  {
+   "sd": "s2623-2",
+   "id": "26 23 00-2.2.1-r6",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s2623-2",
+   "id": "26 23 00-2.2.2-r5",
+   "label": "contradict"
+  },
+  {
+   "sd": "s2623-2",
+   "id": "26 23 00-2.2.2.2-r2",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s2623-2",
+   "id": "26 23 00-2.2.2.3-r3",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s2623-2",
+   "id": "26 23 00-2.2.2.3-r6",
+   "label": "contradict"
+  },
+  {
+   "sd": "s2623-2",
+   "id": "26 23 00-2.5.2.1-r2",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s3353-1",
+   "id": "26 33 53-2.1-r4",
+   "label": "contradict"
+  },
+  {
+   "sd": "s3353-1",
+   "id": "26 33 53-2.2.11-r1",
+   "label": "contradict"
+  },
+  {
+   "sd": "s3353-1",
+   "id": "26 33 53-2.3.2-r1",
+   "label": "not-contradict"
+  },
+  {
+   "sd": "s3353-1",
+   "id": "26 33 53-2.3.3-r3",
+   "label": "contradict"
+  },
+  {
+   "sd": "s3353-2",
+   "id": "26 33 53-2.3.6.1-r2",
+   "label": "contradict"
+  },
+  {
+   "sd": "s3353-2",
+   "id": "26 33 53-2.3.8-r3",
+   "label": "contradict"
+  },
+  {
+   "sd": "s3353-2",
+   "id": "26 33 53-2.4.3-r2",
+   "label": "contradict"
+  },
+  {
+   "sd": "s6426-1",
+   "id": "23 64 26-2.2.2.1-r2",
+   "label": "contradict"
+  },
+  {
+   "sd": "s6426-1",
+   "id": "23 64 26-2.2.2.2-r1",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s6426-1",
+   "id": "23 64 26-2.2.2.4-r9",
+   "label": "contradict"
+  },
+  {
+   "sd": "s6426-1",
+   "id": "23 64 26-2.5.4-r1",
+   "label": "contradict"
+  },
+  {
+   "sd": "s6426-2",
+   "id": "23 64 26-2.2.2.1-r4",
+   "label": "contradict"
+  },
+  {
+   "sd": "s6426-2",
+   "id": "23 64 26-2.2.2.4-r1",
+   "label": "contradict"
+  },
+  {
+   "sd": "s6426-2",
+   "id": "23 64 26-2.2.2.5-r5",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s6426-2",
+   "id": "23 64 26-2.4.1-r1",
+   "label": "contradict"
+  },
+  {
+   "sd": "s6426-2",
+   "id": "23 64 26-2.5.2-r4",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s6426-2",
+   "id": "23 64 26-2.5.2-r5",
+   "label": "cannot-tell"
+  },
+  {
+   "sd": "s6426-2",
+   "id": "23 64 26-2.5.2-r6",
+   "label": "contradict"
+  },
+  {
+   "sd": "s6426-2",
+   "id": "23 64 26-2.5.3-r1",
+   "label": "contradict"
+  }
+ ],
+ "raw": [
+  {
+   "user": "Requirement: Paint color ASTM D1535 light gray No. 61 or 49 over rust inhibitor.\nSpecification quote: g. Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.\nSubmittal quote: Paint color is ASTM D1535 dark gray No. 24 over rust inhibitor.",
+   "reply": "The requirement and the submittal address the same item and property: paint color per ASTM D1535, over a rust inhibitor. The requirement calls for light gray No. 61 or No. 49. The submittal offers dark gray No. 24, which is neither of the permitted colors, so it explicitly violates the requirement. No tolerance, range, or equivalence applies to a named color designation.\n\nOne caveat: the two quotes could in principle refer to different equipment. But both use nearly identical wording (\"Paint color ... over rust inhibitor\"), which indicates the same item.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Switchgear must be certified Type 2B arc-resistant in NEMA 250 Type 1 enclosure\nSpecification quote: Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\"\nSubmittal quote: The lineup is arc-resistant Type 2B per IEEE C37.20.7 as described on page 1.\nArc-resistant type Type 1B",
+   "reply": "The submittal contains two statements about arc-resistant type that conflict with each other: \"arc-resistant Type 2B per IEEE C37.20.7\" and \"Arc-resistant type Type 1B\". The comparison is also incomplete in other ways.\n\n- The submittal says nothing about the NEMA 250 Type 1 enclosure rating.\n- The submittal says \"arc-resistant\" and cites IEEE C37.20.7, but does not say the equipment is \"certified\".\n- The \"Type 1B\" line could be a typo, could refer to a different item or section, or could be the actual rating. Nothing in the inputs resolves this.\n\nBecause the submittal states both Type 2B and Type 1B, I cannot tell which one applies to the specified switchgear. A violation would only be shown if Type 1B were clearly the governing statement, and nothing establishes that.\n\n**cannot-tell**"
+  },
+  {
+   "user": "Requirement: Switchgear must comply with IEEE C37.20.1 and UL 1558.\nSpecification quote: IEEE C37.20.1 and UL 1558.\nSubmittal quote: The assembly is built to IEEE C37.20.1 and UL 891.",
+   "reply": "The requirement says switchgear must comply with both IEEE C37.20.1 and UL 1558. The submittal says the assembly is built to IEEE C37.20.1 and UL 891. UL 891 is a different standard from UL 1558, and the submittal does not mention UL 1558.\n\nTwo things stop me from calling this a contradiction:\n- The submittal does not state that the assembly fails to comply with UL 1558. It only lists the standards it is built to, and silence does not show a violation.\n- Nothing in the three inputs says whether the \"assembly\" is the switchgear in question, or whether UL 891 is offered as a replacement for UL 1558 or in addition to it.\n\nThe submittal could also be incomplete, with UL 1558 compliance stated elsewhere. Without explicit context the comparison cannot be made.\n\n**cannot-tell**"
+  },
+  {
+   "user": "Requirement: Phase bus bars uninsulated or insulated with minimum breakdown voltage 16,000 V per ASTM D149\nSpecification quote: (1) Phase bus bars: [uninsulated][insulated with an epoxy finish coating powder or insulating sleeve providing a minimum breakdown voltage of 16,000 volts per ASTM D149].\nSubmittal quote: Phase bus insulation provides a breakdown voltage of 12,000 volts per ASTM D149.",
+   "reply": "The requirement allows two options: uninsulated phase bus bars, or insulated bars with a minimum breakdown voltage of 16,000 V per ASTM D149. The submittal says the phase bus insulation provides 12,000 V per ASTM D149, so the bars are insulated and the 16,000 V option is the one that applies.\n\nThe comparison concerns the same item (phase bus insulation), the same property (breakdown voltage), and the same test standard (ASTM D149). At 12,000 V, the submittal falls below the 16,000 V minimum. No tolerance, range, or rounding in the inputs would close that gap.\n\nOne ambiguity is that the specification text uses brackets, which may mean the options are still to be chosen. Even so, the requirement as stated permits only uninsulated bars or insulated bars at 16,000 V or more. The submittal selects insulation and does not meet the minimum, so it violates the requirement either way.\n\n**contradict**"
+  },
+  {
+   "user": "Requirement: Insulating barriers per NEMA LI 1 Type GPO-3, 6.35 mm minimum thickness.\nSpecification quote: e. Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness.\nSubmittal quote: Insulating barriers are NEMA LI 1 Type GPO-2, 3.2 mm thick.",
+   "reply": "The requirement and the submittal both concern insulating barriers, so the item and property are the same.\n\nThe requirement calls for NEMA LI 1 Type GPO-3 with a minimum thickness of 6.35 mm (0.25 in). The submittal offers Type GPO-2 at 3.2 mm thick.\n\n- **Type:** GPO-2 does not match the required GPO-3.\n- **Thickness:** 3.2 mm is below the 6.35 mm minimum.\n\nBoth mismatches are stated explicitly in the submittal, with no ambiguity about the conditions.\n\n**contradict**"
+  },
+  {
+   "user": "Requirement: Submit UL certification documents\nSpecification quote: Submit\nSubmittal quote: Note 1: Components are UL listed; the complete assembly is not UL listed as a unit.",
+   "reply": "The requirement is to submit UL certification documents, and the specification quote is just \"Submit\", which gives no detail on what must carry UL listing. The submittal says the components are UL listed but the assembly as a whole is not listed as a unit.\n\nWhether that is a deviation depends on what the specification requires to be UL listed: the components, the assembly, or just that certification documents be submitted. The quoted text doesn't say. The submittal note also doesn't state whether any UL certification documents are included. So the two statements can't be compared on the same property.\n\ncannot-tell"
+  },
+  {
+   "user": "Requirement: Neutral bus rated percent of main bus continuous current\nSpecification quote: (2) Neutral bus: rated [100][_____] percent of the main bus continuous current rating[ as indicated].\nSubmittal quote: Neutral bus rating 50 percent of main bus",
+   "reply": "The specification requires a neutral bus rated at [100] or [_____] percent of the main bus continuous current rating. The bracketed text means the value is an editable option: 100 is the default, and the blank allows a different percentage. The submittal states 50 percent of the main bus.\n\nThe question is whether the specification actually fixes 100 percent. The brackets show that the project may select 100 or fill in another value, and \"as indicated\" suggests the drawings may state the required rating. The quote as given does not show which option was selected for this project. If the blank were filled in with 50, or the drawings indicated 50, the submittal would comply. If 100 was selected, it would violate the requirement.\n\nBecause the specification text is unresolved and does not state a firm value, the comparison cannot be made explicitly.\n\ncannot-tell"
+  },
+  {
+   "user": "Requirement: Minimum 6.35 mm by 50.8 mm copper ground bus secured to each vertical section along full length\nSpecification quote: d. Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchgear.\nSubmittal quote: Ground bus Copper, 6.35 mm by 25.4 mm",
+   "reply": "The requirement is a minimum copper ground bus of 6.35 mm by 50.8 mm. The submittal gives a copper ground bus of 6.35 mm by 25.4 mm. Both concern the same item (ground bus), the same material (copper), and the same property (cross-section dimensions).\n\nThe thickness matches at 6.35 mm. The width of 25.4 mm is half the required minimum of 50.8 mm, so the cross-sectional area is also half. No tolerance or rounding could close that gap.\n\nThe submittal quote doesn't mention securing to each vertical section or the full length. Those parts are silent, but the dimensional deviation is explicit on its own.\n\nOne possible ambiguity is whether the submittal line refers to the same ground bus (e.g., a switchgear section bus versus a different ground conductor). It is labeled \"Ground bus\", and the context says the comparison is for this alleged deviation, so it is reasonable to treat it as the same item.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Switchgear must be certified Type 2B arc-resistant in NEMA 250 Type 1 enclosure\nSpecification quote: Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\"\nSubmittal quote: Enclosure is NEMA ICS 6 Type 3R, outdoor.",
+   "reply": "The requirement concerns switchgear certified Type 2B arc-resistant in a NEMA 250 Type 1 enclosure. The submittal says only \"Enclosure is NEMA ICS 6 Type 3R, outdoor.\"\n\nBoth address the enclosure rating, but several points make the comparison uncertain:\n\n- The submittal cites NEMA ICS 6 rather than NEMA 250. That is a different standard, although ICS 6 enclosure types are generally aligned with NEMA 250. Using outside knowledge to treat them as equivalent is not permitted.\n- The submittal does not say which item the enclosure belongs to. It could be the switchgear or something else.\n- The submittal says nothing about arc-resistant certification, so silence cannot support a violation on that point.\n- Type 3R is a different enclosure type from Type 1. If it applies to the same switchgear, it would explicitly conflict with the Type 1 requirement. Still, Type 3R could be a different arrangement, such as a walk-in outdoor enclosure housing the switchgear, and the text does not say.\n\nThe submittal names a different enclosure type, but the item identity and the standard reference are unclear, so I cannot confirm that the same item and property are being compared.\n\ncannot-tell"
+  },
+  {
+   "user": "Requirement: UL listed and labeled.\nSpecification quote: f. UL listed and labeled[ for its intended use][ as service entrance equipment].\nSubmittal quote: Components are UL listed; the complete assembly is not UL listed as a unit.",
+   "reply": "The requirement is \"UL listed and labeled\" for the item (apparently the equipment or assembly). The submittal states components are UL listed but the complete assembly is not UL listed as a unit.\n\nIs the spec item the complete assembly? The spec quote is item f. with no stated subject, though it is likely the equipment as a whole (e.g., a switchboard or panelboard). The submittal explicitly says the assembly is not listed as a unit. The \"UL listed and labeled\" requirement ordinarily applies to the product being furnished, but the subject is not shown in the quotes. Because the item is not identified, it could be argued either way: if the requirement applies to components, the submittal is compatible (components are listed, though \"labeled\" is not mentioned). If it applies to the assembly, it contradicts.\n\nThe requirement's subject is unspecified, so the comparison cannot be made explicitly. However, the item is likely the equipment itself, and the submittal explicitly says the complete assembly is not listed. The bracketed options \"for its intended use\" and \"as service entrance equipment\" suggest the whole product is the subject (service entrance equipment is a whole assembly). Still, the subject is not stated in the given inputs, so I will be cautious.\n\n**cannot-tell**"
+  },
+  {
+   "user": "Requirement: Do not exceed 75 percent of working voltage and current ratings on solid-state components\nSpecification quote: Do not exceed 75 percent of the working voltage and current ratings as\nSubmittal quote: Solid-state parts are loaded to no more than 90 percent of the working ratings.",
+   "reply": "The requirement limits solid-state components to 75 percent of working voltage and current ratings. The submittal says solid-state parts are loaded to no more than 90 percent of the working ratings. That is the same item (solid-state parts) and the same property (loading relative to working ratings). A 90 percent ceiling permits loading above 75 percent, so it explicitly violates the requirement.\n\nThe submittal says \"working ratings\" without naming voltage and current separately, but that is a reasonable equivalent. The specification quote is truncated (\"as\"), but the requirement statement itself is clear.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Control cabling at least No. 16 AWG extra-flexible stranded copper\nSpecification quote: Provide control cabling that is at least No. 16 AWG extra-flexible\nSubmittal quote: Note 1: Control cabling is No. 18 AWG stranded copper.",
+   "reply": "The requirement is control cabling of at least No. 16 AWG, extra-flexible stranded copper. The submittal says control cabling is No. 18 AWG stranded copper.\n\nNo. 18 AWG is a smaller conductor than No. 16 AWG (a higher gauge number means a thinner wire), so it does not meet the \"at least No. 16\" minimum. Both quotes address the same item and property, control cabling conductor size, so this is a direct comparison.\n\nThe submittal also does not say \"extra-flexible\", but that omission is not needed for the decision. The gauge alone is an explicit violation.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: UPS complies with and is labeled compliant with FCC Part 15, Subclass B, Class A\nSpecification quote: Provide a UPS that complies with and is labeled compliant, with FCC Part 15,\nSubmittal quote: FCC compliance FCC Part 15, Class A",
+   "reply": "The requirement is a UPS that complies with and is labeled compliant with FCC Part 15, Subclass B, Class A. The specification quote is truncated, but it covers the same item and the same FCC Part 15 requirement. The submittal says \"FCC compliance FCC Part 15, Class A\", which agrees with the Class A requirement.\n\nThe submittal does not say \"Subclass B\" and does not say the unit is labeled. But the absence of those words is silence, not an explicit violation. \"Subclass B, Class A\" is also an odd phrasing, and it may refer to the Part 15 Subpart B designation. The submittal's Class A is consistent with it. Nothing in the submittal conflicts with the requirement.\n\nBecause silence is not a basis for a violation, the answer is not-contradict, although the missing labeling statement could be argued as a gap. A gap would not be an explicit contradiction, so this is not a contradict case. Whether it is cannot-tell depends on whether the comparison can be made explicitly. Here the one comparable property, the Class A rating, matches, so the comparison can be made.\n\n**not-contradict**"
+  },
+  {
+   "user": "Requirement: Provide a UPS system conforming to UL 1778 with the listed components.\nSpecification quote: Provide a UPS system that conforms to UL 1778 and consists of UPS module, battery system, battery protective device,\nSubmittal quote: The UPS system conforms to UL 924 and consists of module, battery, and bypass.",
+   "reply": "The requirement and the submittal describe the same item, a UPS system, and the same property, conformance to a listed standard. They give different standards: the specification requires UL 1778, and the submittal states UL 924.\n\nUL 924 is a different standard, covering emergency lighting and power equipment, so the submittal does not meet the stated requirement. No equivalence is claimed, and none can be assumed. The submittal does not mention UL 1778 anywhere, and it states conformance to UL 924 without saying that UL 1778 is also met. Reading it as \"UL 924 only\" is the plain reading, though it could be argued the submittal is silent on UL 1778 and so no violation is shown.\n\nThe submittal also lists a \"bypass\" component and omits the \"battery protective device\" named in the specification. The specification quote is truncated after \"battery protective device,\", so the full component list is unknown and the component comparison is unreliable.\n\nThe standard mismatch alone is an explicit conflict: the submittal names a different standard than the one required, in the same sentence structure and for the same property. Given that, I judge this a contradiction.\n\n**contradict**"
+  },
+  {
+   "user": "Requirement: Label cabinets per NFPA 70 and NFPA 70E\nSpecification quote: Cabinets are to be labeled in accordance with NFPA 70 and NFPA 70E.\nSubmittal quote: Cabinets are labeled in accordance with NFPA 70 only.",
+   "reply": "The requirement calls for labeling per both NFPA 70 and NFPA 70E. The submittal says the cabinets are labeled per NFPA 70 only. \"Only\" explicitly excludes NFPA 70E, so the two statements concern the same item (cabinets), the same property (labeling standard), and the same conditions. The submittal therefore explicitly violates the requirement.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Nameplates melamine plastic, 3 mm thick, white with colored center core\nSpecification quote: Provide nameplates that are made of melamine plastic, 3 mm 0.125 inch thick, white with [black][_____] center core.\nSubmittal quote: Nameplates Melamine, 1.5 mm, white",
+   "reply": "The requirement is 3 mm thick melamine plastic nameplates (the spec quote gives \"3 mm 0.125 inch\", which is consistent since 0.125 in is about 3.18 mm). The submittal states 1.5 mm thickness, which is explicitly different from 3 mm and well outside any rounding tolerance. Both quotes refer to the same item (nameplates) and the same property (thickness), and the submittal does not state conditions that would explain the difference. The submittal's silence on the core color is not itself a violation, but the thickness mismatch is explicit.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Battery delivers [125] percent of full UPS kW load at 0.9 PF at start-up\nSpecification quote: Provide a battery that is capable of delivering [125][_____] percent of full rated UPS kW load at 0.9 power factor at initial start-up.\nSubmittal quote: Battery delivers 100 percent of full rated UPS kW load at 0.9 power factor.",
+   "reply": "The requirement is that the battery deliver 125 percent of full UPS kW load at 0.9 PF at initial start-up. The submittal says the battery delivers 100 percent of full rated UPS kW load at 0.9 PF. Both address the same item (battery capability relative to UPS kW load) and the same power factor.\n\nThere are two possible complications. First, the specification text has a bracketed placeholder, \"[125][_____]\", which could mean the value is not fixed. The stated requirement, however, gives [125], so the working value is 125 percent. Second, the submittal does not say \"at initial start-up\". That omission is minor, because the battery's stated delivery capability is plainly lower than the requirement and nothing suggests it varies with time.\n\nThe submittal's 100 percent is below the required 125 percent, so this looks like a deviation. The doubt is that the bracketed value might be editable and the submittal's start-up condition is not stated. The requirement still explicitly states 125, so the comparison can be made.\n\n**contradict**"
+  },
+  {
+   "user": "Requirement: Coupling nuts and bolts must be steel conforming to ASTM A183\nSpecification quote: Coupling nuts and bolts must be steel and must conform to ASTM A183.\nSubmittal quote: Coupling nuts and bolts are steel conforming to ASTM A307.",
+   "reply": "The requirement and the specification quote both say coupling nuts and bolts must be steel conforming to ASTM A183. The submittal says the same items are steel conforming to ASTM A307. Both address the same item (coupling nuts and bolts) and the same property (the ASTM standard they conform to). A183 and A307 are different standards, and the submittal gives no statement that A307 is equivalent to or satisfies A183. Nothing in the three inputs offers a basis for treating the two as interchangeable, so the submittal explicitly states conformance to a different standard than the one required.\n\nOutside knowledge would not change this either, and I did not use it. The submittal's stated standard simply does not match the required one.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Flanges must conform to ASME B16.1, Class 125.\nSpecification quote: Flanges must conform to ASME B16.1, Class 125.\nSubmittal quote: Flange rating ASME B16.1, Class 250\nFlanges are supplied as Class 125 per the project line list.",
+   "reply": "The submittal contains two statements about flange rating that conflict with each other: one states \"Flange rating ASME B16.1, Class 250\", and the other says \"Flanges are supplied as Class 125 per the project line list.\"\n\nIt is unclear whether both statements refer to the same flanges. They could cover different items, such as different services or different line sizes. They could also be an internal inconsistency within the submittal. The first statement would violate the requirement if it applies to the flanges in question, while the second would comply. Since the submittal does not say which one governs, no deviation can be established explicitly.\n\ncannot-tell"
+  },
+  {
+   "user": "Requirement: Solder per ASTM B32 grade Sb5\nSpecification quote: Provide solder in conformance with ASTM B32, grade Sb5, tin-antimony alloy.\nSubmittal quote: Solder is 50-50 tin-lead conforming to ASTM B32.",
+   "reply": "The requirement calls for ASTM B32 grade Sb5, a tin-antimony alloy (about 95% tin, 5% antimony). The submittal offers 50-50 tin-lead solder, which ASTM B32 designates as grade Sn50. It claims B32 conformance, but the alloy composition is explicitly different from tin-antimony. Both quotes concern the same item (solder) and the same property (alloy and grade). Tin-lead 50-50 is not a tin-antimony alloy, so this is an explicit violation. Although the submittal does not name the grade, it states the composition, and that composition is what conflicts with the requirement.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Threaded fittings must conform to ASME B16.3.\nSpecification quote: Use threaded fittings conforming to ASME B16.3.\nSubmittal quote: Threaded fittings conform to ASME B16.4.",
+   "reply": "Both quotes concern threaded fittings, and the requirement is conformance to ASME B16.3. The submittal says the fittings conform to ASME B16.4, a different standard. The question is whether \"B16.4\" explicitly violates \"B16.3\" or is just a different item.\n\nThe requirement and the specification quote both say B16.3, and the submittal explicitly states a different standard for the same item (threaded fittings). The submittal does not mention B16.3 at all, so one could argue the fittings might conform to both. But the submittal names only B16.4 for the same property, and nothing says it also meets B16.3. That reads as a substitution, not a compatible statement.\n\nThere is also the possibility of a typo, but I can't infer that from the inputs. Taken at face value, the submittal specifies the wrong standard for the same item and property.\n\nStanding alone, B16.4 could be read as a different fitting type, but the submittal describes it as \"Threaded fittings\", the same item as the requirement. So the property being compared is the same.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Polypropylene pipe Schedule 40 copolymer meeting ASTM F2389 and NSF/ANSI 14\nSpecification quote: Polypropylene pipe must be Schedule 40, copolymer, and must meet ASTM F2389 and NSF/ANSI 14.\nSubmittal quote: Polypropylene pipe Schedule 80, ASTM F2389",
+   "reply": "The requirement and the specification quote both call for polypropylene pipe that is Schedule 40, copolymer, and meets ASTM F2389 and NSF/ANSI 14. The submittal quote describes polypropylene pipe as Schedule 80 with ASTM F2389.\n\nBoth concern the same item (polypropylene pipe) and the same property (schedule rating). The requirement says Schedule 40 and the submittal says Schedule 80. Those are different schedules, and no stated tolerance or equivalence makes them interchangeable. The submittal therefore explicitly violates the requirement.\n\nThe submittal's silence on copolymer and NSF/ANSI 14 would not justify a violation by itself, but the Schedule mismatch does.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Rigid grooved connections only in serviceable aboveground locations with medium not exceeding 110 C (230 F)\nSpecification quote: Rigid grooved mechanical connections may only be used in serviceable aboveground locations where the temperature of the circulating medium does not exceed 110 degrees C 230 degrees F.\nSubmittal quote: Rigid grooved connections are used where the medium does not exceed 120 degrees C.",
+   "reply": "The requirement limits rigid grooved connections to a medium temperature of no more than 110 \u00b0C (230 \u00b0F). The submittal says they are used where the medium does not exceed 120 \u00b0C. That upper limit is higher than the specification allows, so it permits operation between 110 and 120 \u00b0C, which the specification prohibits.\n\nThe submittal does not mention the serviceable aboveground condition, but that omission is not what creates the conflict. The temperature limit is the same property for the same item, and the submittal's stated limit exceeds the specified one.\n\nOne caveat is whether \"does not exceed 120 \u00b0C\" is a design limit or the actual operating temperature. Read as a limit on the use of rigid grooved connections, it explicitly allows use above 110 \u00b0C. That is a deviation.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Cast copper alloy flared fittings conform to ASME B16.26 and ASTM B62\nSpecification quote: alloy fittings for flared copper tube must conform to ASME B16.26 and ASTM B62.\nSubmittal quote: Cast copper fittings ASME B16.18",
+   "reply": "The requirement covers cast copper alloy flared fittings, which must conform to ASME B16.26 and ASTM B62. The submittal lists \"Cast copper fittings ASME B16.18\". B16.18 is the standard for cast copper alloy solder-joint pressure fittings, which is a different fitting type and standard. Using it as outside knowledge to infer that the submittal item is a solder-joint fitting would be going beyond the three inputs.\n\nBased on the text alone, the submittal does not say whether these fittings are flared or what type they are. It cites B16.18 and omits B16.26 and B62. That could be a different item, such as solder-joint fittings, with no deviation shown. It could also be the flared fittings submitted under the wrong standard. The text does not establish which, so the same-item comparison can't be made explicitly.\n\ncannot-tell"
+  },
+  {
+   "user": "Requirement: Copper pipe nipples conform to ASTM B42\nSpecification quote: ASTM B42 copper pipe nipples with threaded end connections must conform to ASTM B42.\nSubmittal quote: Note 1: Threaded pipe nipples conform to ASTM A53.",
+   "reply": "The requirement covers copper pipe nipples and calls for ASTM B42. The submittal covers \"threaded pipe nipples\" conforming to ASTM A53, which is a standard for steel pipe (black and hot-dipped zinc-coated). However, \"using only the three inputs\" means outside knowledge of A53 as steel should not be relied on to infer a violation. The submittal does not say the nipples are copper, so it is unclear whether they are the same item.\n\nCould they be the same item? \"Threaded pipe nipples\" is generic and could include the copper ones. If it applies to the copper nipples, A53 would conflict with B42, since the submittal names a different standard. But it is unclear whether the note covers copper nipples or other nipples, such as steel ones for other services. Without material stated, the match of items cannot be established explicitly.\n\ncannot-tell"
+  },
+  {
+   "user": "Requirement: Threaded pipe nipples must conform to ASTM A733.\nSpecification quote: Use threaded pipe nipples conforming to ASTM A733.\nSubmittal quote: Note 1: Threaded pipe nipples conform to ASTM A53.",
+   "reply": "The requirement says threaded pipe nipples must conform to ASTM A733. The submittal says the same item, threaded pipe nipples, conforms to ASTM A53. Both statements concern the same item and the same property, which is the governing standard.\n\nASTM A733 covers welded and seamless carbon and stainless steel pipe nipples. ASTM A53 covers welded and seamless steel pipe. Using only the three inputs, the submittal names a different standard from the one required. Nothing in the inputs says that A53 satisfies A733 or that the two are equivalent, and I will not rely on outside knowledge for that. So the explicit statement is conformance to A53, and the requirement is A733. The submittal does not state conformance to A733.\n\nThe question is whether this is an explicit violation or only silence. The submittal affirmatively names a different standard for the same item, and it does not mention A733 at all. It could be argued that the submittal might also meet A733 without saying so, but the requirement is that the nipples conform to A733. The submittal's stated basis is A53. That is a direct mismatch in the stated standard, with no tolerance, range, or equivalence that would reconcile it.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Dielectric flanges with same pressure ratings as standard flanges and complete electrical isolation\nSpecification quote: Provide dielectric flanges with the same pressure ratings as standard flanges and provide complete electrical isolation between connecting pipe\nSubmittal quote: Dielectric waterways comply with ASTM F1545 and limit galvanic current to 1 percent.",
+   "reply": "The requirement concerns dielectric flanges with the same pressure ratings as standard flanges and complete electrical isolation. The submittal quote concerns dielectric waterways, which are a different product from flanges, and states compliance with ASTM F1545 and a galvanic current limit of 1 percent.\n\nTwo issues stand in the way of a clear finding:\n\n1. **Item mismatch.** \"Dielectric waterways\" and \"dielectric flanges\" may be different items, or the submittal may be using the terms loosely. The quote doesn't say.\n2. **Property mismatch.** Limiting galvanic current to 1 percent is not the same as \"complete electrical isolation.\" That could be a deviation if the items were the same. But the quote says nothing about pressure ratings, and it does not say whether the 1 percent figure refers to a reduction in current (which would leave 99 percent isolation) or something else.\n\nBecause the items appear different and the context is unclear, no explicit violation can be shown. Treating waterways as flanges would be an inference the text doesn't support. Calling them different items would point to not-contradict, but the terminology may overlap, so the safer conclusion is that the comparison cannot be made explicitly.\n\n**cannot-tell**"
+  },
+  {
+   "user": "Requirement: Copper tubing larger than 100 mm (4 in) must have brazed joints\nSpecification quote: Copper tubing of sizes larger than 100 mm 4 inches must have brazed joints.\nSubmittal quote: Copper over 100 mm Soldered joints",
+   "reply": "The requirement: copper tubing larger than 100 mm (4 in) must have brazed joints. The submittal: \"Copper over 100 mm Soldered joints\". This is the same item (copper tubing over 100 mm) and the same property (joint type). Soldered versus brazed are distinct joining methods, differing by filler metal melting temperature (below vs. above 450\u00b0C/840\u00b0F). The submittal states soldered joints for copper over 100 mm, which does not meet the requirement of brazed joints.\n\nA minor ambiguity is that \"Copper\" is not explicitly stated as tubing, but the context (size over 100 mm, joints) strongly suggests it is tubing. Since the submittal is a short line item and the match on size and the property is clear, I read it as the same item.\n\ncontradict"
+  },
+  {
+   "user": "Requirement: Rigid grooved connections only aboveground serviceable, medium not exceeding 110 C\nSpecification quote: Rigid grooved mechanical connections may only be used in serviceable aboveground locations where the temperature of the circulating medium does not exceed 110 degrees C 230 degrees F.\nSubmittal quote: Rigid grooved connections are used where the medium does not exceed 120 degrees C.",
+   "reply": "The requirement limits the medium temperature to 110 \u00b0C for rigid grooved connections. The submittal says they are used where the medium does not exceed 120 \u00b0C. This is the same item (rigid grooved connections) and the same property (maximum medium temperature). The submittal's limit of 120 \u00b0C is higher than the 110 \u00b0C maximum, so it allows use at temperatures between 110 and 120 \u00b0C that the spec prohibits.\n\nA possible counterargument is that the submittal does not say the actual medium reaches above 110 \u00b0C. It states only a limit of 120 \u00b0C. Still, stating that the connections are used where the medium does not exceed 120 \u00b0C explicitly sets a limit that exceeds the requirement. The submittal also says nothing about aboveground or serviceable locations, but that is silence on a separate condition and does not change the temperature comparison.\n\nBecause the stated 120 \u00b0C limit exceeds the 110 \u00b0C maximum, this is a deviation.\n\ncontradict"
+  }
+ ],
+ "usd": 0.0988,
+ "calls": 29
+}

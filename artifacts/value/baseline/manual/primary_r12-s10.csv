@@ -1,0 +1,5 @@
+ref,parameter,submitted,requirement,spec_page,sub_page,verdict
+11,output breaker static pressure drop,224 Pa (0.90 in. w.g.),max 0.8 in. w.g. (2.2.N),,,deviates
+12,battery cabinet design pressure,98 psi,min 113 psi (2.2.S text governs over Table 2.9 97 psi),,,deviates
+15,output breaker operating weight,3761 to 4166 lb,max 4093 lb (2.2.M) - upper bound exceeds,,,deviates
+2,cooling fan sound level,-2 dB(A),max 50 dB(A) (Table note 1) - negative value implausible,,,unsure

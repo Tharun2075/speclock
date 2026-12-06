@@ -1,0 +1,90 @@
+{
+  "pair_id": "s2623-1",
+  "spec_section": "26 23 00",
+  "synthetic": true,
+  "submittal_file": "submittal.pdf",
+  "labels": [
+    {
+      "requirement_id": "26 23 00-2.2-s1",
+      "requirement_text": "IEEE C37.20.1 and UL 1558.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "The assembly is built to IEEE C37.20.1 and UL 891.",
+      "why": "UL 891 stated where UL 1558 is required."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.1-a-s1",
+      "requirement_text": "Voltage rating: [480Y/277][208Y/120][_____] volts AC, [3][4]-wire [three-phase, [3][4]-wire][as indicated].",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Voltage rating is 480Y/277 volts AC, 4-wire three-phase.",
+      "why": "Matches the 480Y/277 four-wire option.",
+      "assumed_option": "480Y/277 V, 4-wire"
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2-e-s1",
+      "requirement_text": "Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Insulating barriers are NEMA LI 1 Type GPO-3, 6.35 mm 0.25 inch thick.",
+      "why": "Matches barrier standard and thickness."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.1-g-s1",
+      "requirement_text": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "Paint color is ASTM D1535 dark gray No. 24 over rust inhibitor.",
+      "why": "Dark gray No. 24 stated; light gray No. 61 or No. 49 required."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.2-s2",
+      "requirement_text": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\"",
+      "status": "deviates",
+      "submittal_page": 2,
+      "submittal_quote": "Type 1B",
+      "why": "Table cell says Type 1B and conflicts with the Type 2B stated in the prose; Type 2B required."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.3-a.1-s1",
+      "requirement_text": "Phase bus bars: [uninsulated][insulated with an epoxy finish coating powder or insulating sleeve providing a minimum breakdown voltage of 16,000 volts per ASTM D149].",
+      "status": "deviates",
+      "submittal_page": 3,
+      "submittal_quote": "Note 1: Phase bus insulation provides a breakdown voltage of 12,000 volts per ASTM D149.",
+      "why": "Footnote states 12,000 volts; 16,000 volts required."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.3-a.2-s1",
+      "requirement_text": "Neutral bus: rated [100][_____] percent of the main bus continuous current rating[ as indicated].",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Neutral bus is rated 100 percent of the main bus continuous current rating.",
+      "why": "Matches the 100 percent option.",
+      "assumed_option": "100 percent"
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.3-d-s1",
+      "requirement_text": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchgear.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Ground bus size is never mentioned."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.3-a-s1",
+      "requirement_text": "IEEE C37.13.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "IEEE C37.13",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.1-f-s1",
+      "requirement_text": "Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and ASTM A153/A153M, as applicable.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Galvanized steel coating standards are never mentioned."
+    }
+  ]
+}

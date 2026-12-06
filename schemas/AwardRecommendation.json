@@ -1,0 +1,96 @@
+{
+  "$defs": {
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "doc": {
+          "description": "Document id or file name as given in the input.",
+          "minLength": 1,
+          "title": "Doc",
+          "type": "string"
+        },
+        "page": {
+          "description": "1-based page number in that document.",
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "quote": {
+          "description": "Exact text copied from that page.",
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "doc",
+        "page",
+        "quote"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "A recommendation for human approval. There is deliberately no 'awarded' or 'final' state.",
+  "properties": {
+    "recommended_bidder": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Recommended Bidder"
+    },
+    "state": {
+      "const": "recommendation_for_human_approval",
+      "default": "recommendation_for_human_approval",
+      "title": "State",
+      "type": "string"
+    },
+    "approval_required": {
+      "const": true,
+      "default": true,
+      "title": "Approval Required",
+      "type": "boolean"
+    },
+    "approver_role": {
+      "default": "buyer's authorised signatory",
+      "title": "Approver Role",
+      "type": "string"
+    },
+    "reasons": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Reasons",
+      "type": "array"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "minItems": 1,
+      "title": "Sources",
+      "type": "array"
+    },
+    "confidence": {
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Confidence",
+      "type": "number"
+    }
+  },
+  "required": [
+    "reasons",
+    "sources",
+    "confidence"
+  ],
+  "title": "AwardRecommendation",
+  "type": "object"
+}

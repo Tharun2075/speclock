@@ -1,0 +1,50 @@
+{
+  "requirements": 10,
+  "findings": {
+    "missing": 7,
+    "unsure": 3
+  },
+  "citations_checked": 23,
+  "citations_not_found": 0,
+  "not_found": [],
+  "ocr_pages_labelled": 9,
+  "all_cited_pages_labelled_ocr": true,
+  "usd": 0.0628,
+  "rendered": [
+    "cited-1.png",
+    "cited-2.png",
+    "cited-3.png"
+  ],
+  "picked": [
+    {
+      "doc": "scanned-submittal",
+      "page": 1,
+      "quote": "consists of module, battery, and bypass"
+    },
+    {
+      "doc": "scanned-submittal",
+      "page": 2,
+      "quote": "FCC compliance FCC Part 15, Class A"
+    },
+    {
+      "doc": "scanned-spec",
+      "page": 4,
+      "quote": "the discharge limit, then the UPS system must: disconnect from the critical - load to safeguard. the battery."
+    }
+  ],
+  "cited_pages_viewed": {
+    "cited-1.png": "quote visible (submittal p1, page turned 270)",
+    "cited-2.png": "quote visible",
+    "cited-3.png": "quote visible (spec p4, page upside down)"
+  },
+  "text_layer_comparison": {
+    "note": "same 10 requirements, original text-layer submittal, one run",
+    "findings": {
+      "missing": 8,
+      "unsure": 1,
+      "complies": 1
+    },
+    "ocr_vs_text": "8 of 10 rows same status; 1 missing->unsure and 1 complies->unsure on OCR; no row flipped to a different verdict",
+    "usd": 0.0222
+  }
+}

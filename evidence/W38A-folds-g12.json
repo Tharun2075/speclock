@@ -1,0 +1,482 @@
+[
+ {
+  "pair": "g12-s01-submittal",
+  "pi": 18,
+  "req": "23 81 23-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Fan deck airflow shall be at least 10714 CFM"
+ },
+ {
+  "pair": "g12-s01-submittal",
+  "pi": 20,
+  "req": "23 81 23-2.9-r5",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Control board design pressure shall be at least 389 psi"
+ },
+ {
+  "pair": "g12-s01-submittal",
+  "pi": 21,
+  "req": "23 81 23-2.9-r6",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Fan deck design life shall be at least 40 years"
+ },
+ {
+  "pair": "g12-s01-submittal",
+  "pi": 22,
+  "req": "23 81 23-2.9-r7",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Compressor module wall thickness shall be at least 3.19 in"
+ },
+ {
+  "pair": "g12-s03-submittal",
+  "pi": 14,
+  "req": "23 64 16-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Oil sump seasonal efficiency shall be at least 93.7 %"
+ },
+ {
+  "pair": "g12-s03-submittal",
+  "pi": 16,
+  "req": "23 64 16-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Oil sump static pressure drop maximum 1.0 in. w.g."
+ },
+ {
+  "pair": "g12-s05-submittal",
+  "pi": 19,
+  "req": "08 71 00-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Hinge set coil face velocity shall be no more than 257 fpm"
+ },
+ {
+  "pair": "g12-s05-submittal",
+  "pi": 20,
+  "req": "08 71 00-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Exit trim wall thickness minimum 3.11 in"
+ },
+ {
+  "pair": "g12-s05-submittal",
+  "pi": 21,
+  "req": "08 71 00-2.9-r5",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Hinge set wall thickness shall be at least 2.70 in"
+ },
+ {
+  "pair": "g12-s06-submittal",
+  "pi": 3,
+  "req": "22 47 00-2.2.E-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.E Bottle filler wall thickness minimum 1.87 in."
+ },
+ {
+  "pair": "g12-s06-submittal",
+  "pi": 7,
+  "req": "22 47 00-2.2.J-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": true,
+  "quote": "2.2.J Filter cartridge sound level shall be no more than 58 dB(A)."
+ },
+ {
+  "pair": "g12-s06-submittal",
+  "pi": 11,
+  "req": "22 47 00-2.2.N-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.N Filter cartridge operating weight shall not exceed 2740 lb."
+ },
+ {
+  "pair": "g12-s07-submittal",
+  "pi": 1,
+  "req": "26 36 00-2.2.B-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.B Contactor pair coil face velocity maximum 417 fpm."
+ },
+ {
+  "pair": "g12-s07-submittal",
+  "pi": 2,
+  "req": "26 36 00-2.2.D-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.D Arc chute sound level shall not exceed 46 dB(A)."
+ },
+ {
+  "pair": "g12-s07-submittal",
+  "pi": 3,
+  "req": "26 36 00-2.2.E-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.E Bypass handle operating weight maximum 672 lb."
+ },
+ {
+  "pair": "g12-s07-submittal",
+  "pi": 4,
+  "req": "26 36 00-2.2.G-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.G Lug kit operating weight shall not exceed 693 lb."
+ },
+ {
+  "pair": "g12-s07-submittal",
+  "pi": 8,
+  "req": "26 36 00-2.2.L-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.L Lug kit service clearance shall be at least 72 in."
+ },
+ {
+  "pair": "g12-s08-submittal",
+  "pi": 20,
+  "req": "23 82 39-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Thermostat well design life minimum 15 years"
+ },
+ {
+  "pair": "g12-s09-submittal",
+  "pi": 5,
+  "req": "23 81 23-2.2.J-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Fan deck airflow minimum 6653 CFM."
+ },
+ {
+  "pair": "g12-s10-submittal",
+  "pi": 17,
+  "req": "26 22 00-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Tap changer sound level maximum 52 dB(A)"
+ },
+ {
+  "pair": "g12-s11-submittal",
+  "pi": 4,
+  "req": "23 64 16-2.2.G-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.G Evaporator barrel coil face velocity shall not exceed 314 fpm."
+ },
+ {
+  "pair": "g12-s11-submittal",
+  "pi": 9,
+  "req": "23 64 16-2.2.O-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.O Oil sump airflow shall be at least 7673 CFM."
+ },
+ {
+  "pair": "g12-s11-submittal",
+  "pi": 12,
+  "req": "23 64 16-2.2.S-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.S Evaporator barrel service clearance shall be at least 36 in."
+ },
+ {
+  "pair": "g12-s12-submittal",
+  "pi": 20,
+  "req": "27 13 00-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Patch panel rated capacity shall be at least 794 MBH"
+ },
+ {
+  "pair": "g12-s13-submittal",
+  "pi": 7,
+  "req": "08 71 00-2.2.I-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.I Threshold plate seasonal efficiency minimum 91.1 %."
+ },
+ {
+  "pair": "g12-s13-submittal",
+  "pi": 17,
+  "req": "08 71 00-2.2.S-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.S Exit trim design life shall be at least 32 years."
+ },
+ {
+  "pair": "g12-s14-submittal",
+  "pi": 14,
+  "req": "22 47 00-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Drain strainer service clearance shall be at least 65 in"
+ },
+ {
+  "pair": "g12-s14-submittal",
+  "pi": 15,
+  "req": "22 47 00-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Wall bracket operating weight shall not exceed 1552 lb"
+ },
+ {
+  "pair": "g12-s15-submittal",
+  "pi": 6,
+  "req": "26 36 00-2.2.H-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.H Interlock plate operating weight shall be no more than 2008 lb."
+ },
+ {
+  "pair": "g12-s16-submittal",
+  "pi": 17,
+  "req": "23 82 39-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Louver set operating weight shall be no more than 2982 lb"
+ },
+ {
+  "pair": "g12-s16-submittal",
+  "pi": 18,
+  "req": "23 82 39-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Thermostat well wall thickness shall be not less than 1.74 in"
+ },
+ {
+  "pair": "g12-s16-submittal",
+  "pi": 21,
+  "req": "23 82 39-2.9-r5",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Louver set service clearance shall be not less than 56 in"
+ },
+ {
+  "pair": "g12-s17-submittal",
+  "pi": 17,
+  "req": "23 81 23-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Compressor module sound level maximum 57 dB(A)"
+ },
+ {
+  "pair": "g12-s17-submittal",
+  "pi": 20,
+  "req": "23 81 23-2.9-r7",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": true,
+  "quote": "Evaporator coil static pressure drop shall be no more than 1.7 in. w.g."
+ },
+ {
+  "pair": "g12-s18-submittal",
+  "pi": 11,
+  "req": "26 22 00-2.2.N-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.N Core stack operating weight shall not exceed 3013 lb."
+ },
+ {
+  "pair": "g12-s18-submittal",
+  "pi": 14,
+  "req": "26 22 00-2.2.Q-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.Q Core stack coil face velocity shall not exceed 379 fpm."
+ },
+ {
+  "pair": "g12-s19-submittal",
+  "pi": 2,
+  "req": "23 64 16-2.2.C-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.C Evaporator barrel wall thickness minimum 0.86 in."
+ },
+ {
+  "pair": "g12-s19-submittal",
+  "pi": 14,
+  "req": "23 64 16-2.2.S-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.S Evaporator barrel coil face velocity maximum 457 fpm."
+ },
+ {
+  "pair": "g12-s20-submittal",
+  "pi": 14,
+  "req": "27 13 00-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Patch panel seasonal efficiency shall be not less than 117.0 %"
+ },
+ {
+  "pair": "g12-s20-submittal",
+  "pi": 18,
+  "req": "27 13 00-2.9-r5",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Fiber tray wall thickness minimum 4.10 in"
+ },
+ {
+  "pair": "g12-s20-submittal",
+  "pi": 20,
+  "req": "27 13 00-2.9-r7",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Riser cable coil face velocity maximum 342 fpm"
+ },
+ {
+  "pair": "g12-s21-submittal",
+  "pi": 1,
+  "req": "08 71 00-2.2.C-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": true,
+  "quote": "2.2.C Closer arm service clearance shall be not less than 43 in."
+ },
+ {
+  "pair": "g12-s21-submittal",
+  "pi": 5,
+  "req": "08 71 00-2.2.H-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.H Strike plate design pressure shall be at least 225 psi."
+ },
+ {
+  "pair": "g12-s21-submittal",
+  "pi": 8,
+  "req": "08 71 00-2.2.L-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.L Exit trim full-load current shall not exceed 71 A."
+ },
+ {
+  "pair": "g12-s22-submittal",
+  "pi": 1,
+  "req": "22 47 00-2.2.D-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Refrigeration deck airflow shall be at least 7408 CFM."
+ },
+ {
+  "pair": "g12-s23-submittal",
+  "pi": 13,
+  "req": "26 36 00-2.2.S-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.S Arc chute airflow shall be not less than 8354 CFM."
+ },
+ {
+  "pair": "g12-s24-submittal",
+  "pi": 5,
+  "req": "23 82 39-2.2.L-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.L Blower wheel seasonal efficiency shall be at least 114.5 %."
+ },
+ {
+  "pair": "g12-s24-submittal",
+  "pi": 11,
+  "req": "23 82 39-2.2.S-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.S Hanger rod design pressure minimum 99 psi."
+ }
+]

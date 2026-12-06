@@ -1,0 +1,7 @@
+g12[scan] pairs=10 rows=200 deviation_gold=70
+strict recall 0.7857 (55/70)  surfaced recall 0.929 (65/70)
+strict precision 0.9016 flags=61 no_gold_flags=0
+gold-row precision 0.9649 (55/57)
+false clears 0  wrong-confident 2  unsure 105/200 (0.525)
+citation validity 1.0 (435/435)  cost usd 0.0
+slices caught/surfaced/gold: {'SCANNED': '44/52/56', 'addendum': '7/8/8', 'cross_reference': '7/7/8', 'general_note': '4/4/8', 'min_max': '3/7/7', 'plain': '7/8/8', 'spec_footnote': '8/8/8', 'table_vs_text': '7/8/8', 'unit': '7/8/8', 'unselected_option': '5/7/7'}

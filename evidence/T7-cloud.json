@@ -1,0 +1,128 @@
+{
+ "set": "heldout",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 1.0,
+  "extraction_precision": 0.2626,
+  "compliance_accuracy": 1.0,
+  "deviation_recall": 1.0,
+  "deviation_precision": 0.6,
+  "deviation_flagged": 5,
+  "deviation_flagged_true": 3,
+  "deviation_flagged_on_gold_rows": 3,
+  "deviation_gold": 3,
+  "compliance_rows": 7,
+  "accuracy_by_status": {
+   "complies": {
+    "gold": 3,
+    "right": 3,
+    "accuracy": 1.0
+   },
+   "deviates": {
+    "gold": 3,
+    "right": 3,
+    "accuracy": 1.0
+   },
+   "missing": {
+    "gold": 1,
+    "right": 1,
+    "accuracy": 1.0
+   }
+  },
+  "wrong_but_confident": 0,
+  "unsure": 0,
+  "not_returned": 0,
+  "bid_trap_recall": 1.0,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 980,
+   "sources_valid": 965,
+   "rate": 0.9847
+  }
+ },
+ "cost": {
+  "tokens": 263830,
+  "usd": 1.347788,
+  "seconds": 149.6
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 12,
+    "pred": 286,
+    "pred_on_labelled_pages": 56,
+    "recall": 1.0,
+    "precision": 0.3036
+   },
+   {
+    "gold": 4,
+    "pred": 110,
+    "pred_on_labelled_pages": 21,
+    "recall": 1.0,
+    "precision": 0.3333
+   },
+   {
+    "gold": 16,
+    "pred": 257,
+    "pred_on_labelled_pages": 70,
+    "recall": 1.0,
+    "precision": 0.3
+   },
+   {
+    "gold": 4,
+    "pred": 117,
+    "pred_on_labelled_pages": 44,
+    "recall": 1.0,
+    "precision": 0.1136
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 7,
+    "accuracy": 1.0,
+    "right": 7,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.6,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 3,
+      "right": 3
+     },
+     "deviates": {
+      "gold": 3,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": []
+   }
+  ],
+  "bids": [
+   {
+    "traps": 6,
+    "caught": 6,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   }
+  ]
+ }
+}

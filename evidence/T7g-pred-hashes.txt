@@ -1,0 +1,24 @@
+# paths relative to build/w18a (prediction dumps kept outside the repo)
+507ab4869d3e662ed8f7d28ade46d606b08184f813e6a4a886df5d4730091922  base/heldout-compliance-sub-2118-a.json
+9c0bb03d1bc691f8cc08e1b650586deac14b55f282ad711ef23d315a8c045674  base/heldout-compliance-sub-2118-b.json
+6f27d5670b00d4419fcc84331990d94ee4adbce2402d7deb4da7a1be04f1b584  base/heldout-compliance-sub-2612-a.json
+5673b77a3f73857061a2c222b502ed5c6eeb054c17737343c389aef698d7bcd8  base/heldout-compliance-sub-2612-b.json
+834b871724bba2f334c4819c0b0964a19316b18197a2d094b40dc25deb627721  base/heldout-compliance-sub-2627-a.json
+ff2ba1275e5ea64343797cb9c8bd3d42dae12f74043d1a14056b748266cc7b26  base/heldout-compliance-sub-2627-b.json
+022e31718ae55dc206feed3ac08447435a591ee565472ae5c3bcd0d3f7d6341a  base/heldout-compliance-sub-2641-a.json
+a14d2396b45254e08452fe84d792184a1082945f157e314c2357bea5670c08ce  base/heldout-compliance-sub-2641-b.json
+e4752d5f748445ea067527e662e9114f255b437c4c5abc77da1f333e3701b445  base/heldout-compliance-sub-2831-a.json
+47db2acf675ff078e6924d90004b7cf571c526487246c3f6eb164e6c736763fd  base/heldout-compliance-sub-2831-b.json
+f2d905c99a60db39dafd3f4ddd453b28852bcec95fa6270ee5b81b4d981a89f4  cand/heldout-compliance-sub-2118-a.json
+83de8a268d87dbeeab6e3114cbfd26ecd9f72893bc8fdc1075aeb05cbe20ce18  cand/heldout-compliance-sub-2118-b.json
+6f27d5670b00d4419fcc84331990d94ee4adbce2402d7deb4da7a1be04f1b584  cand/heldout-compliance-sub-2612-a.json
+5673b77a3f73857061a2c222b502ed5c6eeb054c17737343c389aef698d7bcd8  cand/heldout-compliance-sub-2612-b.json
+c62fe067b2e0223937a8d4975ae1d255296f30ab04c95110742e7780bbe376b7  cand/heldout-compliance-sub-2627-a.json
+4afedf716676dc664c78b2e846bdd2d6fe992a2683c61a375581b49f17314f4b  cand/heldout-compliance-sub-2627-b.json
+022e31718ae55dc206feed3ac08447435a591ee565472ae5c3bcd0d3f7d6341a  cand/heldout-compliance-sub-2641-a.json
+a14d2396b45254e08452fe84d792184a1082945f157e314c2357bea5670c08ce  cand/heldout-compliance-sub-2641-b.json
+e4752d5f748445ea067527e662e9114f255b437c4c5abc77da1f333e3701b445  cand/heldout-compliance-sub-2831-a.json
+65596d7d9883c4fb2c32bd3311b629291e91cce353b81eedbd868b8d10a3ed0c  cand/heldout-compliance-sub-2831-b.json
+68828f956cb1389802a4da1383475413da80904ed925bf75e862657313cce244  base (concatenated, sorted names)
+b995de2714cf778a1e07d2bd305d5e948cb163c34dbf9c7ca81b00f50c3e3c38  cand (concatenated, sorted names)
+hashed 2026-12-05T02:16:15Z

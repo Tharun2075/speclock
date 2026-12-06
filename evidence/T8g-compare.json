@@ -1,0 +1,103 @@
+{
+ "compare_processed": {
+  "label": "T8g",
+  "base": {
+   "tp": 116,
+   "fp": 0,
+   "fn": 52,
+   "flags": 116,
+   "strict_precision": 1.0,
+   "strict_recall": 0.6905,
+   "deviation_gold": 168,
+   "wrong_but_confident": 2,
+   "citation_failures": 0
+  },
+  "cand": {
+   "tp": 116,
+   "fp": 0,
+   "fn": 52,
+   "flags": 116,
+   "strict_precision": 1.0,
+   "strict_recall": 0.6905,
+   "deviation_gold": 168,
+   "wrong_but_confident": 2,
+   "citation_failures": 0
+  },
+  "true_deviations_lost": 0,
+  "true_deviations_gained": 0,
+  "lost_rows": [],
+  "wbc_change": 0
+ },
+ "compare_raw": {
+  "label": "T8g-raw",
+  "base": {
+   "tp": 116,
+   "fp": 0,
+   "fn": 52,
+   "flags": 116,
+   "strict_precision": 1.0,
+   "strict_recall": 0.6905,
+   "deviation_gold": 168,
+   "wrong_but_confident": 2,
+   "citation_failures": 0
+  },
+  "cand": {
+   "tp": 116,
+   "fp": 0,
+   "fn": 52,
+   "flags": 116,
+   "strict_precision": 1.0,
+   "strict_recall": 0.6905,
+   "deviation_gold": 168,
+   "wrong_but_confident": 2,
+   "citation_failures": 0
+  },
+  "true_deviations_lost": 0,
+  "true_deviations_gained": 0,
+  "lost_rows": [],
+  "wbc_change": 0
+ },
+ "bands_v1": {
+  "A": [
+   55,
+   55
+  ],
+  "B": [
+   55,
+   55
+  ],
+  "C": [
+   6,
+   6
+  ],
+  "D": [
+   0,
+   0
+  ]
+ },
+ "bands_candidate": {
+  "A": [
+   55,
+   55
+  ],
+  "B": [
+   55,
+   55
+  ],
+  "C": [
+   6,
+   6
+  ],
+  "D": [
+   0,
+   0
+  ]
+ },
+ "derive": {
+  "pairs": 24,
+  "raw": 480,
+  "reported": 480,
+  "merges": 0,
+  "demoted": 0
+ }
+}

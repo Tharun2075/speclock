@@ -1,0 +1,1270 @@
+{
+ "set": "heldout6",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9428,
+  "extraction_precision": 0.937,
+  "compliance_accuracy": 0.4981,
+  "deviation_recall": 0.4,
+  "deviation_caught": 28,
+  "deviation_surfaced": 46,
+  "surfaced_deviation_recall": 0.6571,
+  "deviation_precision": 0.7368,
+  "deviation_flagged": 38,
+  "deviation_flagged_true": 28,
+  "deviation_flagged_on_gold_rows": 34,
+  "deviation_gold": 70,
+  "compliance_rows": 255,
+  "accuracy_by_status": {
+   "complies": {
+    "gold": 172,
+    "right": 95,
+    "accuracy": 0.5523
+   },
+   "deviates": {
+    "gold": 70,
+    "right": 28,
+    "accuracy": 0.4
+   },
+   "missing": {
+    "gold": 13,
+    "right": 8,
+    "accuracy": 0.6154
+   }
+  },
+  "wrong_but_confident": 13,
+  "unsure": 35,
+  "not_returned": 69,
+  "bid_trap_recall": null,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 858,
+   "sources_valid": 858,
+   "rate": 1.0
+  }
+ },
+ "cost": {
+  "tokens": 552907,
+  "usd": 2.273158000000001,
+  "seconds": 382.5
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 46,
+    "pred": 27,
+    "pred_on_labelled_pages": 27,
+    "recall": 0.913,
+    "precision": 0.963
+   },
+   {
+    "gold": 26,
+    "pred": 32,
+    "pred_on_labelled_pages": 32,
+    "recall": 1.0,
+    "precision": 0.75
+   },
+   {
+    "gold": 57,
+    "pred": 36,
+    "pred_on_labelled_pages": 36,
+    "recall": 0.9123,
+    "precision": 0.9722
+   },
+   {
+    "gold": 68,
+    "pred": 49,
+    "pred_on_labelled_pages": 49,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 54,
+    "pred": 36,
+    "pred_on_labelled_pages": 36,
+    "recall": 0.8889,
+    "precision": 1.0
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 23,
+    "accuracy": 0.7391,
+    "right": 17,
+    "wrong": 2,
+    "wrong_but_confident": 2,
+    "unsure": 3,
+    "not_returned": 1,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 0.8571,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.6,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 14,
+      "right": 12
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 30 00-2.1-r1",
+      "reason": "satisfactory prior use: requires at least 2 years before bid opening, submittal states in field service at customer sites for 18 months (Field service of 18 mon",
+      "gold_text": "Provide materials and equipment that are standard products of a manufacturer regularly eng",
+      "gold_quote": "Halvorsen Pumpworks has manufactured listed fire pump packages as a standard catalog line ",
+      "pred_quote": "a. Provide materials and equipment that are standard products of a manufacturer regularly "
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "essentially duplicates items that have been in satisfactory use for at least 2 years prior"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 30 00-2.2-r6",
+      "reason": "evidence depends on a document that was not supplied: The automatic air release valve is a field-installed option not included in the base package; a manual ven",
+      "gold_text": "Equip horizontal pump with automatic air release devices",
+      "gold_quote": "Note 1: The automatic air release valve is a field-installed option not included in the ba",
+      "pred_quote": "Equip horizontal pump with automatic air release devices."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 30 00-2.2-r8",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Provide pump that is [automatic start and manual stop][manual pushbutton start and stop][a",
+      "gold_quote": "Automatic start, automatic stop with run timer",
+      "pred_quote": "Provide pump that is [automatic start and manual stop][manual pushbutton start and stop][a"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 30 00-2.2-r9",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Provide pump conforming to the requirements of UL 448.",
+      "gold_quote": "The pump assembly is constructed and tested in accordance with UL 1478.",
+      "pred_quote": "Provide pump conforming to the requirements of UL 448."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "21 30 00-2.1-r7",
+      "reason": "the submittal does not address this requirement (No pressure maintenance (jockey) pump is mentioned.)",
+      "gold_text": "Provide Materials and Equipment that have been tested by Underwriters Laboratories, Inc. a",
+      "gold_quote": "Note 2: UL listing applies to the pump and controller as shipped; unauthorized field modif",
+      "pred_quote": "(2) Pressure maintenance pump and controller."
+     }
+    ]
+   },
+   {
+    "gold": 22,
+    "accuracy": 0.6364,
+    "right": 14,
+    "wrong": 4,
+    "wrong_but_confident": 3,
+    "unsure": 2,
+    "not_returned": 2,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.5714,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.6,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 14,
+      "right": 10
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 30 00-2.1-r1",
+      "reason": "satisfactory prior use: requires at least 2 years before bid opening, submittal states 22 months prior to the bid date (22 months is less than the required 2 ye",
+      "gold_text": "Provide materials and equipment that are standard products of a manufacturer regularly eng",
+      "gold_quote": "Halvorsen has built listed fire pump packages as a standard catalog line for more than thi",
+      "pred_quote": "a. Provide materials and equipment that are standard products of a manufacturer regularly "
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "essentially duplicates items that have been in satisfactory use for at least 2 years prior"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "21 30 00-2.1-r3",
+      "reason": "data annotated with model: submittal states marked up to highlight the exact model being furnished, a qualified value, while the spec requires annotated to show",
+      "gold_text": "Indicate the name of the manufacturer of each item of equipment, with data annotated to in",
+      "gold_quote": "Each data sheet names its manufacturer and is marked up to highlight the exact model being",
+      "pred_quote": "Indicate the name of the manufacturer of each item of equipment, with data annotated to in"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "21 30 00-2.1-r6",
+      "reason": "the submittal does not address this requirement (Curve is furnished with the submittal, which is earlier than required, but timing is not addressed explicitly.)",
+      "gold_text": "Shop test curve may be submitted after approval of catalog data but must be submitted prio",
+      "gold_quote": "A certified shop test characteristic curve is furnished for each pump, together with the d",
+      "pred_quote": "Shop test curve may be submitted after approval of catalog data but must be submitted prio"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "21 30 00-2.2-r1",
+      "reason": "driver type Diesel-engine-driven, water-lubricated vertical turbine fire pump package meets electric motor driven or diesel engine driven (A diesel-engine-drive",
+      "gold_text": "Provide [electric motor driven] [diesel engine driven] fire pump.",
+      "gold_quote": "Diesel engine, 6-cylinder turbocharged",
+      "pred_quote": "Provide [electric motor driven] [diesel engine driven] fire pump."
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "21 30 00-2.2-r5",
+      "reason": "pump type water-lubricated vertical shaft turbine centrifugal fire pump meets centrifugal, water lubricated vertical shaft turbine (or other listed option) (The",
+      "gold_text": "Provide centrifugal [horizontal split case][water lubricated, vertical shaft turbine][end-",
+      "gold_quote": "The pump is a water-lubricated vertical shaft turbine centrifugal fire pump with lineshaft",
+      "pred_quote": "Provide centrifugal [horizontal split case][water lubricated, vertical shaft turbine][end-"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 30 00-2.2-r8",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Provide pump that is [automatic start and manual stop][manual pushbutton start and stop][a",
+      "gold_quote": "Automatic start, automatic stop",
+      "pred_quote": "Provide pump that is [automatic start and manual stop][manual pushbutton start and stop][a"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "or approved by Factory Mutual and listed in FM APP GUIDE."
+     }
+    ]
+   },
+   {
+    "gold": 16,
+    "accuracy": 0.375,
+    "right": 6,
+    "wrong": 2,
+    "wrong_but_confident": 2,
+    "unsure": 6,
+    "not_returned": 2,
+    "deviation_gold": 7,
+    "deviation_caught": 2,
+    "deviation_recall": 0.2857,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.5714,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 9,
+      "right": 4
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 51 00-2.6.1-r3",
+      "reason": "conflicting location rating values in the submittal: UL listed for installation in damp locations, UL listed, dry locations only; required meeting criteria",
+      "gold_text": "Provide LED Exit Signs that meet the following criteria:",
+      "gold_quote": "The sign face is illuminated by an array of long-life LEDs that provide uniform brightness",
+      "pred_quote": "Provide LED Exit Signs that meet the following criteria:"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "[Edge-lit type with clear acrylic, edge-lit face and aluminum trim having [clear aluminum]"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 51 00-2.6.1-r5",
+      "reason": "conflicting UL listing for damp or wet location values in the submittal: UL listed for installation in damp locations, UL listed, dry locations only; required U",
+      "gold_text": "UL listed for [damp][wet] location. c. Configured for",
+      "gold_quote": "UL listed, dry locations only",
+      "pred_quote": "b. UL listed for [damp][wet] location."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 51 00-2.6.1-r6",
+      "reason": "model could not decide with enough confidence",
+      "gold_text": "location. c. Configured for [universal][ceiling][wall][end] mounting.",
+      "gold_quote": "Field-selectable directional chevron knockouts and a universal canopy simplify installatio",
+      "pred_quote": "c. Configured for [universal][ceiling][wall][end] mounting."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 51 00-2.6.1-r7",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "150 mm 6 inch high, 19 mm 3/4 inch stroke",
+      "gold_quote": "Legend letters measure 152 mm high with an 18 mm stroke width for clear visibility at view",
+      "pred_quote": "d. 150 mm 6 inch high, 19 mm 3/4 inch stroke [red][green] lettering on face of sign with c"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "3/4 inch stroke [red][green] lettering on face of sign"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 51 00-2.6.2-r2",
+      "reason": "model could not decide with enough confidence",
+      "gold_text": "with chevrons on either side of lettering to indicate direction.",
+      "gold_quote": "Field-selectable directional chevron knockouts and a universal canopy simplify installatio",
+      "pred_quote": "Provide emergency lighting units (ELUs) completely assembled with wiring and mounting devi"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 51 00-2.6.2-r6",
+      "reason": "LED sources array of long-life LEDs meets LED; power failure device automatic power failure transfer circuit meets yes; test switch push-to-test switch meets ye",
+      "gold_text": "and fully automatic high/low trickle charger in a self-contained power pack. Battery must ",
+      "gold_quote": "Note 1: The charger operates at a single constant charge rate; dual high/low trickle charg",
+      "pred_quote": "Equip with [two] [_____] LED light sources, automatic power failure device, test switch, a"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 51 00-2.6.2-r7",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Battery must be sealed, maintenance free nickel-cadmium type,",
+      "gold_quote": "Note 3: Replacement battery packs are available from the factory and use the same sealed n",
+      "pred_quote": "Battery must be sealed, maintenance free [lead-calcium] [nickel-cadmium] [_____] type, and"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 51 00-2.6.2-r9",
+      "reason": "LED life 80,000 hours continuous operation meets minimum 10 years (80,000 hours is about 9.1 years of continuous operation, which is below 10 years (87,600 h). ",
+      "gold_text": "1-1/2 hours. LEDs must have a minimum rated life of 10 years.",
+      "gold_quote": "80,000 hours continuous operation",
+      "pred_quote": "LEDs must have a minimum rated life of 10 years."
+     }
+    ]
+   },
+   {
+    "gold": 17,
+    "accuracy": 0.3529,
+    "right": 6,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 3,
+    "not_returned": 7,
+    "deviation_gold": 7,
+    "deviation_caught": 1,
+    "deviation_recall": 0.1429,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.4286,
+    "deviation_predicted": 1,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 1,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 1
+     },
+     "complies": {
+      "gold": 8,
+      "right": 4
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 51 00-2.5-r3",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Provide electronic type time clock that meets the following criteria:",
+      "gold_quote": "All timing and switching logic is fully electronic, microprocessor based, with no mechanic",
+      "pred_quote": "Provide electronic type time clock that meets the following criteria:"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "[Astronomic][24 hour][7 day][365 day] programming function, providing"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 51 00-2.5-r4",
+      "reason": "programming with total on/off set points total of 48 on/off set points meets total on/off set points (number not specified) (Programming with 48 total on/off se",
+      "gold_text": "a total of [56][96][2000][4000] on/off set points.",
+      "gold_quote": "The program memory holds a total of 48 on/off set points shared across all schedules.",
+      "pred_quote": "a. [Astronomic][24 hour][7 day][365 day] programming function, providing a total of [56][9"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Power outage back-up for time clock utilizing [a capacitor][alkaline batteries][lithium ba"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 51 00-2.5-r6",
+      "reason": "backup duration: submittal states up to 160 hours, a qualified value, while the spec requires 7 or 4 days (or specified value)",
+      "gold_text": "which provides coverage for a minimum of [seven][four][_____] days.",
+      "gold_quote": "Outage carryover keeps the real-time clock running for up to 160 hours without line power.",
+      "pred_quote": "c. Power outage back-up for time clock utilizing [a capacitor][alkaline batteries][lithium"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 51 00-2.5-r8",
+      "reason": "conflicting contact current values in the submittal: 30 A rated output, 8.0 kW resistive at 277 VAC and 3.5 kW resistive at 120 VAC; required 30 A at 120-277 VA",
+      "gold_text": "Contacts are rated for [30] [_____] amps at 120-277 VAC resistive load",
+      "gold_quote": "Each output contact is rated 8.0 kW resistive at 277 VAC and 3.5 kW resistive at 120 VAC.",
+      "pred_quote": "e. Contacts are rated for [30] [_____] amps at 120-277 VAC resistive load"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "in a [SPST][DPST][SPDT][DPST] [normally open (NO)][normally closed (NC)] configuration."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "selected days of the week][manual bypass or remote override control]"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "[daylight savings time automatic adjustment][EEPROM memory"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "adjustment][EEPROM memory module][momentary function for output contacts]"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "[momentary function for output contacts][ability for photosensor input]."
+     }
+    ]
+   },
+   {
+    "gold": 16,
+    "accuracy": 0.5,
+    "right": 8,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 6,
+    "not_returned": 2,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "complies": {
+      "gold": 8,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 11 16-2.2.1.4-r14",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 11 16-2.2.1.4-r2; check whether it also affects this requirement",
+      "gold_text": "Provide a three-pole, single-throw, deadfront, metal-enclosed, load interrupter switch",
+      "gold_quote": "3-pole, double-throw",
+      "pred_quote": "e. SF6 gas interrupter switch must have three distinct positions of closed, opened and gro"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 11 16-2.2.1.7-r5",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 11 16-2.2.1.4-r1; check whether it also affects this requirement",
+      "gold_text": "Provide a three-pole, single-throw, deadfront, metal-enclosed, load interrupter switch",
+      "gold_quote": "Deadfront, metal-enclosed steel section",
+      "pred_quote": "Circuit interrupter shall consist of automatic visible blade disconnects in series with va"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 11 16-2.2.1.6-r1",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 11 16-2.2.1.4-r2; check whether it also affects this requirement",
+      "gold_text": "load interrupter switch with manual stored energy operator",
+      "gold_quote": "Switching is performed through a manual stored-energy operator mounted on the front of the",
+      "pred_quote": "SF6 filled, puffer-type load interrupter switches shall be [fused][ or ][non-fused] as ind"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 11 16-2.2.1.4-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Switch must be[ fused, with fuses mounted on a single frame][ non-fused][ in series with [",
+      "gold_quote": "Fused construction is standard, with each current-limiting fuse held in its own individual",
+      "pred_quote": "Switch must be[ fused, with fuses mounted on a single frame][ non-fused][ in series with ["
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "designed for easy inspection[ and fuse replacement]"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 11 16-2.2.1.4-r11",
+      "reason": "submittal addresses the item but does not state continuous current",
+      "gold_text": "without affecting its continuous current carrying or load interrupting ability",
+      "gold_quote": "After a fault-close operation, the switch keeps its full continuous current rating and ful",
+      "pred_quote": "b. The switch must be capable of carrying continuously or interrupting [_____] amperes wit"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 11 16-2.2.1.4-r12",
+      "reason": "evidence depends on a document that was not supplied: Padlocking in the closed position requires optional kit HGA-PL2, which is not included in this submittal.",
+      "gold_text": "Switch must have provision for padlocking in the open and closed positions.",
+      "gold_quote": "Note 1: Padlocking in the closed position requires optional kit HGA-PL2, which is not incl",
+      "pred_quote": "c. Switch must have provision for padlocking in the open and closed positions."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Connections between the primary protective device and transformer must be [cable][bus] mou"
+     }
+    ]
+   },
+   {
+    "gold": 30,
+    "accuracy": 0.6,
+    "right": 18,
+    "wrong": 3,
+    "wrong_but_confident": 1,
+    "unsure": 1,
+    "not_returned": 8,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.7143,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 22,
+      "right": 14
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide a three-pole, single-throw, deadfront, metal-enclosed, load interrupter switch"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide a three-pole, single-throw, deadfront, metal-enclosed, load interrupter switch"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 11 16-2.2.1.4-r2",
+      "reason": "fusing non-fused meets fused or non-fused; interrupter type SF6 puffer interrupter meets vacuum or SF6; inspection ready access for routine inspection meets des",
+      "gold_text": "Switch must be[ fused, with fuses mounted on a single frame][ non-fused][ in series with [",
+      "gold_quote": "The PSX-15S is supplied as a non-fused switch, and no fuse mounts or fuse frame are furnis",
+      "pred_quote": "Switch must be[ fused, with fuses mounted on a single frame][ non-fused][ in series with ["
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "designed for easy inspection[ and fuse replacement]"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 11 16-2.2.1.7-r10",
+      "reason": "conflicting interrupter switch ratings values in the submittal: Momentary rating of the PSX-15S is 25 kA asymmetrical., load-interrupting rating is reduced to 5",
+      "gold_text": "without affecting its continuous current carrying or load interrupting ability",
+      "gold_quote": "Note 1: After any fault-close operation at full momentary rating, the load-interrupting ra",
+      "pred_quote": "Local interrupter switch shall be rated [_____] continuous, [_____] kA momentary, [_____] "
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 11 16-2.2.1.4-r8",
+      "reason": "the submittal does not address this requirement (The bus is bolted to the enclosure frame, which arguably connects the frame to the bus, but no explicit stateme",
+      "gold_text": "Connect frame of unit to ground bus.",
+      "gold_quote": "The copper ground bus is 34 in. long and is bolted directly to the frame of the 36 in. wid",
+      "pred_quote": "Connect frame of unit to ground bus."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "and sized and braced to withstand the specified short-circuit and short-time currents."
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "and an internal absorbent to neutralize arc by-products."
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "26 11 16-2.2.1.6-r4",
+      "reason": "dead-front barriers: requires dead-front barriers, submittal states grounded dead-front metal barriers, Glass-polyester sheet, non-metallic (Barrier material is",
+      "gold_text": "Switch contacts shall be enclosed and sealed in maintenance-free, SF6 filled, molded epoxy",
+      "gold_quote": "Contacts are sealed for life inside a maintenance-free, SF6-filled, molded epoxy insulated",
+      "pred_quote": "Switch contacts shall be enclosed and sealed in maintenance-free, SF6 filled, molded epoxy"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "surrounded by dead-front metallic barriers."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "shall include removable operating handle with storage provision,"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "positive position indicators, and padlock provisions."
+     }
+    ]
+   },
+   {
+    "gold": 12,
+    "accuracy": 0.5,
+    "right": 6,
+    "wrong": 2,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 2,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.5714,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.75,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "complies": {
+      "gold": 5,
+      "right": 3
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 13 13-2.7.5-r3",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Sprinklers must comply with UL 199 and NFPA 13.",
+      "gold_quote": "Both the QR-56 and CP-56 models are listed by the testing laboratory to UL 1626 for automa",
+      "pred_quote": "have a [polished-chrome][white polyester][_____] finish. Sprinkler must"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "21 13 13-2.7-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Sprinklers must comply with UL 199 and NFPA 13.",
+      "gold_quote": "The series is designed for installation, spacing and obstruction rules in accordance with ",
+      "pred_quote": "Sprinklers must comply with UL 199 and NFPA 13."
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "21 13 13-2.7-r3",
+      "reason": "temperature classification ordinary-temperature 68 C bulb is offered for maximum ceiling temperatures of 49 C meets per NFPA 13 for high heat areas (The data sh",
+      "gold_text": "Sprinklers in high heat areas including attic spaces or in close proximity to unit heaters",
+      "gold_quote": "For attic spaces and areas near unit heaters, the ordinary-temperature 68 C bulb is offere",
+      "pred_quote": "Sprinklers in high heat areas including attic"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 13 13-2.7.5-r2",
+      "reason": "finish: requires selected finish (residential sprinkler), submittal states bright polished chrome finish, Rough brass, unplated, Chrome, factory applied (Page 1",
+      "gold_text": "dry pendent] type with nominal K-factor of [80][115][160][_____][5.6][8.0][11.2][_____].",
+      "gold_quote": "The QR-56 pendent has a nominal K-factor of 5.6 gpm/psi^0.5, equivalent to about 80.6 L/mi",
+      "pred_quote": "with nominal K-factor of [60][80][4.2][5.6]. Residential sprinkler must"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "[white polyester] [quick-response type][_____] and have a nominal K-factor of"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "and have a nominal K-factor of [80][115][160][_____][5.6][8.0][11.2][_____]. Coverplate mu"
+     }
+    ]
+   },
+   {
+    "gold": 22,
+    "accuracy": 0.2273,
+    "right": 5,
+    "wrong": 3,
+    "wrong_but_confident": 2,
+    "unsure": 2,
+    "not_returned": 12,
+    "deviation_gold": 7,
+    "deviation_caught": 2,
+    "deviation_recall": 0.2857,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.4286,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 13,
+      "right": 3
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 2
+     },
+     "missing": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "contain SPDT (Form C) contacts arranged to transfer"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "arranged to transfer upon removal of the housing cover or closure of the valve of more tha"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "21 13 13-2.5-r2",
+      "reason": "the submittal does not address this requirement (Checks are mentioned but no drain on each check is stated.)",
+      "gold_text": "[Reduced-pressure principle][Double-check] valve assembly backflow preventer",
+      "gold_quote": "The backflow preventer is a reduced-pressure principle assembly with two independent check",
+      "pred_quote": "Each check"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "valve assembly backflow preventer complying with ASSE 1013, ASSE 1015 and AWWA M14."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "backflow preventer complying with ASSE 1013, ASSE 1015 and AWWA M14."
+     },
+     {
+      "want": "missing",
+      "got": "deviates",
+      "id": "21 13 13-2.5-r3",
+      "reason": "fire protection listing: requires listed for fire protection use, submittal states listed for fire protection service applications, listed for domestic water se",
+      "gold_text": "Each check valve must have a drain.",
+      "gold_quote": "",
+      "pred_quote": "valve must have a drain. Backflow prevention assemblies must have current"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "21 13 13-2.5-r4",
+      "reason": "evidence depends on a document that was not supplied: FCCCHR approval sheet / List entry",
+      "gold_text": "Backflow prevention assemblies must have current \"Certificate of Approval from the Foundat",
+      "gold_quote": "Note 3: The FCCCHR certificate number and its expiration date are printed on the approval ",
+      "pred_quote": "Listing of the specific make, model, design, and size in the FCCCHR"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "FCCCHR List\" and be listed for fire protection use."
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "21 13 13-2.5.1-r1",
+      "reason": "thread size: requires 65-mm 2 1/2-inch male hose threads, submittal states 2-1/4 inch NST male outlets (Outlet size is 2-1/4 inch, not 2-1/2 inch.)",
+      "gold_text": "Test connection must consist of a series of listed hose valves",
+      "gold_quote": "The test header consists of a manifold carrying a series of UL listed angle hose valves fo",
+      "pred_quote": "Test connection must consist of a series of listed hose valves with 65-mm2"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "listed hose valves with 65-mm2 1/2-inch National Standard male hose threads"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "1/2-inch National Standard male hose threads with cap and chain."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Fire department connection must be [freestanding][projecting][flush] type"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "[freestanding][projecting][flush] type with cast-brass body,"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "matching [wall] escutcheon lettered \"Auto Spkr\""
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "individual self-closing clappers, caps with drip drains and chains.]"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "21 13 13-2.6-r3",
+      "reason": "inlet diameter: submittal states 2.36 in nominal, a qualified value, while the spec requires selected diameter",
+      "gold_text": "Female inlets must have [65-mm2 1/2-inch][100 mm4-inch][125 mm5-inch ][_____] diameter",
+      "gold_quote": "2.36 in nominal",
+      "pred_quote": "Female inlets must have [65-mm2 1/2-inch][100 mm4-inch][125 mm5-inch"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "diameter [American National Fire Hose Connection Screw Threads (NH) per NFPA 1963] [Storz]"
+     }
+    ]
+   },
+   {
+    "gold": 47,
+    "accuracy": 0.5106,
+    "right": 24,
+    "wrong": 2,
+    "wrong_but_confident": 2,
+    "unsure": 5,
+    "not_returned": 16,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.5714,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 38,
+      "right": 19
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "for these units according to test procedures based on AHRI 350"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1-r4",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Provide room fan-coil units that are certified as complying with AHRI 440",
+      "gold_quote": "HZC-300 room fan-coil units are certified by AHRI as complying with AHRI 440 performance r",
+      "pred_quote": "Provide room fan-coil units that are certified as complying with AHRI 440, and meet the re"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "and meet the requirements of UL 60335-2-40."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Fabricate enclosures from not lighter than 1.3 mm 18 gauge steel"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide enclosures with front panels that are removable"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 30 00-2.15.1.1-r3",
+      "reason": "air velocity up to 70 ft/s meets up to 23 m/s; high density erosion-proof exposed side high density erosion-resistant facing meets high density, erosion-proof (",
+      "gold_text": "Make the exposed side of a high density, erosion-proof material suitable for use in air st",
+      "gold_quote": "The exposed insulation face is a high density erosion-resistant facing rated for air veloc",
+      "pred_quote": "Make the exposed side of a high density, erosion-proof material suitable for use in air st"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.1-r6",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Provide galvanized or factory finished ferrous metal surfaces with corrosion resistant ena",
+      "gold_quote": "All ferrous sheet metal components are G90 galvanized steel to resist corrosion in ceiling",
+      "pred_quote": "Provide galvanized or factory finished ferrous metal surfaces with corrosion resistant ena"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "and access doors or removable panels for piping and control compartments,"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "removable panels for piping and control compartments, plus easy access for filter replacem"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide steel or aluminum, multiblade, centrifugal type fans."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "with copper or aluminum fins mechanically bonded or soldered to the tubes."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.3-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Provide coils with not less than 13 mm 1/2 inch outside diameter flare or sweat connectors",
+      "gold_quote": "16 mm (5/8 in) OD sweat",
+      "pred_quote": "Provide coils with not less than 13 mm 1/2 inch outside diameter flare or sweat connectors"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "accessory piping package with thermal connections suitable for connection to the type of c"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "suitable for connection to the type of control valve supplied, and manual air vent."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.4-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Provide condensate drain pans designed for self-drainage to preclude the buildup of microb",
+      "gold_quote": "The condensate pan is self-draining by design to prevent accumulation of microbial growth.",
+      "pred_quote": "Provide condensate drain pans designed for self-drainage to preclude the buildup of microb"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "of microbial slime and thermally insulated to prevent condensation"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "constructed of not lighter than 0.9 mm 21 gauge type 304 stainless steel"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 30 00-2.15.1.7-r3",
+      "reason": "the submittal does not address this requirement (No solid-state variable-speed controller mentioned; it is an optional alternative.)",
+      "gold_text": "a smoke developed rating no higher than 50,",
+      "gold_quote": "50",
+      "pred_quote": "In lieu of the above multiple fan speed control, a solid-state variable-speed controller h"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "and of a waterproof type or coated with a waterproofing material."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.6-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Provide disposable type filter that complies with ASHRAE 52.2.",
+      "gold_quote": "Permanent washable aluminum mesh",
+      "pred_quote": "Provide disposable type filter that complies with ASHRAE 52.2."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "or ECM type, directly connected to unit fans."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "and mounted on an identified plate [inside the unit below or behind an access door][ or ]["
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "with vibration isolating mountings suitable for continuous duty."
+     }
+    ]
+   },
+   {
+    "gold": 50,
+    "accuracy": 0.54,
+    "right": 27,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 5,
+    "not_returned": 17,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 0.8571,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 41,
+      "right": 23
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "for these units according to test procedures based on AHRI 350"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Fabricate enclosures from not lighter than 1.3 mm 18 gauge steel"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide enclosures with front panels that are removable"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide galvanized or factory finished ferrous metal surfaces with corrosion resistant ena"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "removable panels for piping and control compartments, plus easy access for filter replacem"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Provide steel or aluminum, multiblade, centrifugal type fans."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "with copper or aluminum fins mechanically bonded or soldered to the tubes."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "accessory piping package with thermal connections suitable for connection to the type of c"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "suitable for connection to the type of control valve supplied, and manual air vent."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.3-r4",
+      "reason": "conflicting working pressure values in the submittal: 200 psi working pressure, 150 psi (1034 kPa); required 1400 kPa",
+      "gold_text": "Provide coils suitable for 1400 kPa 200 psi working pressure.",
+      "gold_quote": "150 psi (1034 kPa)",
+      "pred_quote": "Provide coils suitable for 1400 kPa 200 psi working pressure."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.4-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Provide condensate drain pans designed for self-drainage to preclude the buildup of microb",
+      "gold_quote": "Condensate pans are designed to be fully self-draining to prevent the buildup of microbial",
+      "pred_quote": "Provide condensate drain pans designed for self-drainage to preclude the buildup of microb"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "of microbial slime and thermally insulated to prevent condensation"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "constructed of not lighter than 0.9 mm 21 gauge type 304 stainless steel"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "a smoke developed rating no higher than 50,"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "and of a waterproof type or coated with a waterproofing material."
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.5-r1",
+      "reason": "conflicting damper type values in the submittal: manually operated outside air damper, Parallel blade airfoil, galvanized steel; required manual, parallel airfo",
+      "gold_text": "Provide manually operated outside air dampers according to the arrangement indicated,",
+      "gold_quote": "A manually operated outside air damper is mounted in the rear cabinet opening, with a hand",
+      "pred_quote": "Provide manually operated outside air dampers according to the arrangement indicated, and "
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "and parallel airfoil type dampers of galvanized construction."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.5-r2",
+      "reason": "conflicting damper bearings values in the submittal: nylon sleeve bearings, oil-impregnated bronze sleeve bushings; required stainless steel or nylon sleeve",
+      "gold_text": "Provide blades that rotate on stainless steel or nylon sleeve bearings.",
+      "gold_quote": "Note 1: On current production units the damper blade axles turn in oil-impregnated bronze ",
+      "pred_quote": "Provide blades that rotate on stainless steel or nylon sleeve bearings."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "or ECM type, directly connected to unit fans."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "and mounted on an identified plate [inside the unit below or behind an access door][ or ]["
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 30 00-2.15.1.7-r3",
+      "reason": "the submittal does not address this requirement (This is an optional alternative; the variable-speed dial is mentioned but no percent reduction is given. The th",
+      "gold_text": "if an ECM motor is provided, occupant interface to the vary the airflow via the ECM may be",
+      "gold_quote": "An optional wall-mounted occupant dial can vary airflow continuously through the ECM motor",
+      "pred_quote": "In lieu of the above multiple fan speed control, a solid-state variable-speed controller h"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "with vibration isolating mountings suitable for continuous duty."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 30 00-2.15.1.7-r5",
+      "reason": "evidence depends on a document that was not supplied: Spec table of maximum motor power values",
+      "gold_text": "Provide a motor power consumption, shown in watts, at the fan operating speed selected to ",
+      "gold_quote": "104 W",
+      "pred_quote": "Provide a motor power consumption, shown in watts, at the fan operating speed selected to "
+     }
+    ]
+   }
+  ],
+  "bids": []
+ }
+}

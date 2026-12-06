@@ -1,0 +1,636 @@
+{
+ "set": "heldout5",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9857,
+  "extraction_precision": 0.9487,
+  "compliance_accuracy": 0.8245,
+  "deviation_recall": 0.6809,
+  "deviation_caught": 32,
+  "deviation_surfaced": 44,
+  "surfaced_deviation_recall": 0.9362,
+  "deviation_precision": 0.9143,
+  "deviation_flagged": 35,
+  "deviation_flagged_true": 32,
+  "deviation_flagged_on_gold_rows": 32,
+  "deviation_gold": 47,
+  "compliance_rows": 198,
+  "accuracy_by_status": {
+   "deviates": {
+    "gold": 47,
+    "right": 32,
+    "accuracy": 0.6809
+   },
+   "missing": {
+    "gold": 16,
+    "right": 13,
+    "accuracy": 0.8125
+   },
+   "complies": {
+    "gold": 135,
+    "right": 120,
+    "accuracy": 0.8889
+   }
+  },
+  "wrong_but_confident": 2,
+  "unsure": 23,
+  "not_returned": 6,
+  "bid_trap_recall": null,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 693,
+   "sources_valid": 693,
+   "rate": 1.0
+  }
+ },
+ "cost": {
+  "tokens": 392320,
+  "usd": 1.6810959999999995,
+  "seconds": 280.5
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 35,
+    "pred": 51,
+    "pred_on_labelled_pages": 51,
+    "recall": 0.9714,
+    "precision": 0.8235
+   },
+   {
+    "gold": 39,
+    "pred": 38,
+    "pred_on_labelled_pages": 38,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   {
+    "gold": 35,
+    "pred": 35,
+    "pred_on_labelled_pages": 35,
+    "recall": 0.9714,
+    "precision": 0.9714
+   },
+   {
+    "gold": 23,
+    "pred": 23,
+    "pred_on_labelled_pages": 23,
+    "recall": 1.0,
+    "precision": 1.0
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 15,
+    "accuracy": 0.8,
+    "right": 12,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 5,
+    "deviation_recall": 0.8333,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 0.8333,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 6,
+      "right": 5
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     },
+     "complies": {
+      "gold": 7,
+      "right": 6
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 52 00-2.2-r4",
+      "reason": "conflicting auxiliary excess capacity values in the submittal: 10 percent excess capacity (note 1), margin is 5 percent, not 10 percent on sizes 200 through 250",
+      "gold_text": "Provide boiler auxiliaries including fans, motors, drives, and similar equipment with at l",
+      "gold_quote": "On sizes 200 through 250 hp the burner fan and motor margin is 5 percent, not 10 percent.",
+      "pred_quote": "Provide boiler auxiliaries including fans, motors, drives, and similar equipment with at l"
+     },
+     {
+      "want": "missing",
+      "got": "unsure",
+      "id": "23 52 00-2.2.6-r2",
+      "reason": "conflicting rated continuous capacity at minimum efficiency values in the submittal: Combustion efficiency at low fire, natural gas 80.5 %, The boiler achieves ",
+      "gold_text": "The rated capacity is the capacity at which the boiler will operate continuously while mai",
+      "gold_quote": "",
+      "pred_quote": "The rated capacity is the capacity at which the boiler will operate continuously while mai"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 52 00-2.2.6-r5",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 52 00-2.2.3-r1; check whether it also affects this requirement",
+      "gold_text": "c. Hot water temperature [70] [80] [_____] degrees C [160] [180] [_____] degrees F.",
+      "gold_quote": "Maximum hot water supply temperature rating 160 \u00b0F (71 \u00b0C)",
+      "pred_quote": "c. Hot water temperature [70] [80] [_____] degrees C [160] [180] [_____]"
+     }
+    ]
+   },
+   {
+    "gold": 19,
+    "accuracy": 0.7895,
+    "right": 15,
+    "wrong": 2,
+    "wrong_but_confident": 1,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 3,
+    "deviation_recall": 0.6,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.8,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.6,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 5,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     },
+     "complies": {
+      "gold": 12,
+      "right": 11
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 52 00-2.2.4-r5",
+      "reason": "separate air intake, exhaust, condensate drain Sealed combustion with a separate air intake, exhaust and condensate drain for each boiler. meets separate for ea",
+      "gold_text": "Provide each boiler with a separate air intake, exhaust, and condensate drain.",
+      "gold_quote": "Combustion air source in the standard configuration Boiler room air",
+      "pred_quote": "Provide each boiler with a separate air intake, exhaust, and condensate drain."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 52 00-2.2.4-r4",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 52 00-2.2.3-r1; check whether it also affects this requirement",
+      "gold_text": "effects of condensate for each part which may be in contact with the condensate at all pos",
+      "gold_quote": "The flue collector is fabricated from painted carbon steel.",
+      "pred_quote": "Each boiler must withstand the corrosive"
+     },
+     {
+      "want": "missing",
+      "got": "complies",
+      "id": "23 52 00-2.2.6-r1",
+      "reason": "operation at maximum continuous capacity without damage Rated capacity is a continuous rating held at the specified minimum efficiency. meets capable of operati",
+      "gold_text": "Provide hot water heating boiler capable of operating at the specified maximum continuous ",
+      "gold_quote": "",
+      "pred_quote": "Provide hot water heating boiler capable of operating at the specified maximum continuous "
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 52 00-2.2.6-r2",
+      "reason": "conflicting continuous capacity at minimum efficiency values in the submittal: Rated capacity is a continuous rating held at the specified minimum efficiency., ",
+      "gold_text": "The rated capacity is the capacity at which the boiler will operate continuously while mai",
+      "gold_quote": "Rated capacity is a continuous rating held at the specified minimum efficiency.",
+      "pred_quote": "The rated capacity is the capacity at which the boiler will operate continuously while mai"
+     }
+    ]
+   },
+   {
+    "gold": 32,
+    "accuracy": 0.8125,
+    "right": 26,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 2,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 7,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "complies": {
+      "gold": 23,
+      "right": 20
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 65 00-2.5.1.5-r5",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 65 00-2.5.1.5-r4; check whether it also affects this requirement",
+      "gold_text": "Chlorinated polyvinyl chloride(CPVC) fill must be used for applications where inlet temper",
+      "gold_quote": "Standard PVC fill is furnished for the scheduled hot water inlet temperature of 130 \u00b0F.",
+      "pred_quote": "Chlorinated polyvinyl chloride(CPVC) fill must be used for applications where inlet temper"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 65 00-2.5.1.8-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "axial propeller-type fans having not less than four aluminum alloy or glass-reinforced pol",
+      "gold_quote": "Fan blade quantity and blade material 3, aluminum alloy",
+      "pred_quote": "The towers must have axial propeller-type fans having not less than four aluminum alloy or"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Inlet air louvers must permit free air passage but no splash out,"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 65 00-2.5.1.7-r1",
+      "reason": "pipe connections and fittings: submittal states Fittings are of the same material, class and grade as the pipe., a qualified value, while the spec requires incl",
+      "gold_text": "Include[ galvanized steel][ Type 304 stainless steel] sump with stainless steel removable ",
+      "gold_quote": "The galvanized steel sump includes a stainless steel removable screen, vortex breaker and ",
+      "pred_quote": "Include[ galvanized steel][ Type 304 stainless steel] sump with stainless steel removable "
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "sufficient capacity to maintain the basin water temperature above 4.4 degrees C 40 degrees"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 65 00-2.5.1.5-r4",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Polyvinyl chloride (PVC) fill is suitable for inlet temperatures to 51.7 degrees C 125 deg",
+      "gold_quote": "Standard PVC fill is furnished for the scheduled hot water inlet temperature of 130 \u00b0F.",
+      "pred_quote": "Polyvinyl chloride (PVC) fill is suitable for inlet temperatures to 51.7 degrees C 125 deg"
+     }
+    ]
+   },
+   {
+    "gold": 33,
+    "accuracy": 0.8788,
+    "right": 29,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 2,
+    "deviation_gold": 6,
+    "deviation_caught": 6,
+    "deviation_recall": 1.0,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 6,
+    "deviation_flagged_on_gold_rows": 6,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 6,
+      "right": 6
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "complies": {
+      "gold": 25,
+      "right": 21
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Inlet air louvers must permit free air passage but no splash out,"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 65 00-2.5.1.5-r5",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 65 00-2.5.1.5-r4; check whether it also affects this requirement",
+      "gold_text": "Chlorinated polyvinyl chloride(CPVC) fill must be used for applications where inlet temper",
+      "gold_quote": "Standard PVC fill is furnished for the scheduled hot water inlet temperature of 95 \u00b0F.",
+      "pred_quote": "Chlorinated polyvinyl chloride(CPVC) fill must be used for applications where inlet temper"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 65 00-2.5.1.7-r1",
+      "reason": "pipe connections and fittings: submittal states Fittings are of the same material, class and grade as the pipe., a qualified value, while the spec requires incl",
+      "gold_text": "Include[ galvanized steel][ Type 304 stainless steel] sump with stainless steel removable ",
+      "gold_quote": "The galvanized steel sump includes a stainless steel removable screen, vortex breaker and ",
+      "pred_quote": "Include[ galvanized steel][ Type 304 stainless steel] sump with stainless steel removable "
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "sufficient capacity to maintain the basin water temperature above 4.4 degrees C 40 degrees"
+     }
+    ]
+   },
+   {
+    "gold": 19,
+    "accuracy": 0.7895,
+    "right": 15,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 2,
+    "deviation_recall": 0.4,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 5,
+      "right": 2
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "complies": {
+      "gold": 12,
+      "right": 11
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 56 00-2.3.1-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Emit white light and have a nominal Correlated Color Temperature (CCT) of [3000][2700][350",
+      "gold_quote": "Correlated color temperature, catalog number submitted 4000 K",
+      "pred_quote": "a. NEMA ANSLG C78.377. Emit white light and have a nominal Correlated Color Temperature (C"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 56 00-2.4-r7",
+      "reason": "evidence depends on a document that was not supplied: Standard surge protection is 6kV/3kA; the 10kV/10kA Elevated level is an option not included in this submi",
+      "gold_text": "f. Meets the \"Elevated\" (10kV/10kA) requirements per IEEE C62.41.2",
+      "gold_quote": "Standard surge protection is 6kV/3kA; the 10kV/10kA Elevated level is an option not includ",
+      "pred_quote": "f. Meets the \"Elevated\" (10kV/10kA) requirements per IEEE C62.41.2 -2002."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 56 00-2.4-r5",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "d. Maximum Total Harmonic Distortion (THD) less than or equal to 20 percent at full input ",
+      "gold_quote": "Total harmonic distortion at full input power, typical 0.24",
+      "pred_quote": "d. Maximum Total Harmonic Distortion (THD) less than or equal to 20 percent at full input "
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 56 00-2.4-r1",
+      "reason": "type: submittal states electronic, UL Class 1, constant-current type, a qualified value, while the spec requires electronic, constant-current",
+      "gold_text": "Provide LED Drivers that are electronic, UL Class 1 or Class 2, constant-current type",
+      "gold_quote": "The LED driver is electronic, UL Class 1, constant-current type.",
+      "pred_quote": "NEMA SSL 1, UL 1310. Provide LED Drivers that are electronic, UL Class 1 or Class 2, const"
+     }
+    ]
+   },
+   {
+    "gold": 19,
+    "accuracy": 0.7895,
+    "right": 15,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 4,
+    "deviation_recall": 0.6667,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.8333,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 6,
+      "right": 4
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "complies": {
+      "gold": 11,
+      "right": 9
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 56 00-2.3.1-r2",
+      "reason": "CRI minimum 70 minimum meets 80 or 70 (Both values 70 and 80 are acceptable options.)",
+      "gold_text": "b. Minimum Color Rendering Index (CRI) of [80][70].",
+      "gold_quote": "Color rendering index (CRI), standard light engine 70 minimum",
+      "pred_quote": "b. Minimum Color Rendering Index (CRI) of [80][70]."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 56 00-2.4-r15",
+      "reason": "evidence depends on a document that was not supplied: Units ordered without the DMG option are non-dimmable; DMG is not included in the catalog number submitted",
+      "gold_text": "l. [Dimmable, and compatible with a standard dimming control circuit of 0 - 10V][Non-dimma",
+      "gold_quote": "Units ordered without the DMG option are non-dimmable; DMG is not included in the catalog ",
+      "pred_quote": "l. [Dimmable, and compatible with a standard dimming control circuit of 0 - 10V][Non-dimma"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 56 00-2.4-r1",
+      "reason": "driver type: submittal states electronic, UL Class 2, constant-current type, a qualified value, while the spec requires electronic, constant-current",
+      "gold_text": "Provide LED Drivers that are electronic, UL Class 1 or Class 2, constant-current type",
+      "gold_quote": "The LED driver is electronic, UL Class 2, constant-current type.",
+      "pred_quote": "NEMA SSL 1, UL 1310. Provide LED Drivers that are electronic, UL Class 1 or Class 2, const"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 56 00-2.4-r7",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 56 00-2.4-r9; check whether it also affects this requirement",
+      "gold_text": "f. Meets the \"Elevated\" (10kV/10kA) requirements per IEEE C62.41.2",
+      "gold_quote": "Surge protection meets the Elevated 10kV/10kA level per IEEE C62.41.2.",
+      "pred_quote": "f. Meets the \"Elevated\" (10kV/10kA) requirements per IEEE C62.41.2 -2002."
+     }
+    ]
+   },
+   {
+    "gold": 31,
+    "accuracy": 0.9032,
+    "right": 28,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 1,
+    "deviation_gold": 6,
+    "deviation_caught": 5,
+    "deviation_recall": 0.8333,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 6,
+      "right": 5
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     },
+     "complies": {
+      "gold": 23,
+      "right": 21
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 81 00-2.3.6.2-r3",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "Test unit surfaces [500] [1,000] [_____] hours in a salt spray test in compliance with AST",
+      "gold_quote": "The 500 hour salt spray rating applies to the coastal coating option only; the standard fi",
+      "pred_quote": "Test unit surfaces [500] [1,000] [_____] hours in a salt spray test in compliance with AST"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 81 00-2.3.6.10-r3",
+      "reason": "submittal addresses the item but does not state reset by interrupting power",
+      "gold_text": "Wire high pressure, low temperature, and low pressure safety switches through a latching l",
+      "gold_quote": "High pressure, low temperature and low pressure switches are wired through a latching lock",
+      "pred_quote": "Wire high pressure, low temperature, and low pressure safety switches through a latching l"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "maintain temperature setting. Include system selector switch"
+     }
+    ]
+   },
+   {
+    "gold": 30,
+    "accuracy": 0.8333,
+    "right": 25,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 3,
+    "not_returned": 1,
+    "deviation_gold": 6,
+    "deviation_caught": 3,
+    "deviation_recall": 0.5,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.8333,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 6,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     },
+     "complies": {
+      "gold": 22,
+      "right": 21
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 81 00-2.3.6.4-r1",
+      "reason": "centrifugal oil pump centrifugal oil pump meets centrifugal oil pump; not stated (not a rating): compressor type (The centrifugal oil pump is stated, but direct",
+      "gold_text": "Provide direct-drive, [variable speed] [digital scroll] [hermetic scroll] type compressors",
+      "gold_quote": "Compressor type and capacity control method Two-stage scroll",
+      "pred_quote": "Provide direct-drive, [variable speed] [digital scroll] [hermetic scroll] type compressors"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 81 00-2.3.6.3-r3",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "Factory supply 50 mm 2.0 inch, MERV [8][13], throwaway filters on all units above 19 kW 6 ",
+      "gold_quote": "Return air filters, factory supplied 1 in. MERV 8 throwaway",
+      "pred_quote": "Factory supply 50 mm 2.0 inch, MERV [8][13], throwaway filters on all units above 19 kW 6 "
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 81 00-2.3.6.4-r3",
+      "reason": "evidence depends on a document that was not supplied: Note 1: The crankcase heater is not included; it is a field-installed accessory ordered separately.",
+      "gold_text": "Use internal overloads and crankcase heaters with all compressors.",
+      "gold_quote": "The crankcase heater is not included; it is a field-installed accessory ordered separately",
+      "pred_quote": "Use internal overloads and crankcase heaters with all compressors."
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "maintain temperature setting. Include system selector switch"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 81 00-2.3.6.5-r2",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 81 00-2.3.6.5-r1; check whether it also affects this requirement",
+      "gold_text": "independent fixed orifice or thermostatic expansion devices, service pressure ports, and r",
+      "gold_quote": "Thermostatic expansion valve, service pressure ports and filter drier are factory installe",
+      "pred_quote": "Provide each refrigerant circuit with independent fixed orifice or thermostatic expansion "
+     }
+    ]
+   }
+  ],
+  "bids": []
+ }
+}

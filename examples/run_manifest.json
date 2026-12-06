@@ -1,0 +1,38 @@
+{
+ "generated_utc": "2026-12-05T18:16:37Z",
+ "commit_base": "1f56add",
+ "model": "claude-sonnet-5-5",
+ "commands": {
+  "extract": "speclock extract docs/r12-s01-spec.pdf",
+  "check": "speclock check docs/r12-s08-spec.pdf docs/r12-s08-submittal.pdf (output from scripts/w30g_machine_runs.py)",
+  "level": "speclock level docs/example-power.pdf docs/placeholder-energy.pdf docs/sample-ups.pdf"
+ },
+ "runs": {
+  "extract": {
+   "wall_s": 13.8,
+   "usd": 0.03122,
+   "calls": 1
+  },
+  "check": {
+   "wall_s": 34.7,
+   "usd": 0.1552,
+   "calls": 11
+  },
+  "level": {
+   "usd": 0.0,
+   "calls": 0
+  }
+ },
+ "input_sha256_16": {
+  "example-power.pdf": "f996cf3df3b223a3",
+  "placeholder-energy.pdf": "76f1fab28bd5b5dc",
+  "r12-s01-spec.pdf": "f514fa420f3e14a8",
+  "r12-s08-spec.pdf": "f9c903422d38b305",
+  "r12-s08-submittal.pdf": "a6c1aa2dd848d747",
+  "sample-ups.pdf": "84e2cfaa9368e060"
+ },
+ "notes": [
+  "Synthetic documents; error bar about +/-10 points on any rate measured on them.",
+  "withheld_INJECTED_demo.json is an injected example, not a real model error."
+ ]
+}

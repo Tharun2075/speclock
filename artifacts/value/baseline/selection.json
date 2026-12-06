@@ -1,0 +1,21 @@
+{
+ "selected_utc": "2026-12-05T18:06:25.853446Z",
+ "seed": 3030,
+ "text": [
+  "r12-s01",
+  "r12-s03",
+  "r12-s08",
+  "r12-s10",
+  "r12-s11",
+  "r12-s20"
+ ],
+ "scan": [
+  "d12-s14",
+  "d12-s19"
+ ],
+ "rule": "random.Random(3030).sample(range(1,25),6) from r12; sample([4,9,14,19,24],2) from d12 (submittal fully scanned, spec tail scanned); chosen before any timing; gold not opened",
+ "double_review": [
+  "r12-s01",
+  "r12-s10"
+ ]
+}

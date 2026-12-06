@@ -1,0 +1,197 @@
+{
+  "package": "pkg-c-hvac-piping",
+  "spec_section": "23 64 26",
+  "synthetic": true,
+  "required_line_items": [
+    "Chilled water pipe, 6 in",
+    "Hot water pipe, 4 in",
+    "Pipe insulation",
+    "Isolation valves",
+    "Pressure testing"
+  ],
+  "bids": [
+    {
+      "bidder": "Sample Mechanical LLC (fictional)",
+      "file": "sample-mechanical.pdf",
+      "total_as_written": 112752.5,
+      "total_corrected": 112752.5,
+      "line_items": [
+        {
+          "item": "Chilled water pipe, 6 in",
+          "qty": 800,
+          "unit": "lf",
+          "unit_price": 62.5,
+          "extended": 50000.0
+        },
+        {
+          "item": "Hot water pipe, 4 in",
+          "qty": 650,
+          "unit": "lf",
+          "unit_price": 41.0,
+          "extended": 26650.0
+        },
+        {
+          "item": "Pipe insulation",
+          "qty": 1450,
+          "unit": "lf",
+          "unit_price": 14.25,
+          "extended": 20662.5
+        },
+        {
+          "item": "Isolation valves",
+          "qty": 24,
+          "unit": "ea",
+          "unit_price": 385.0,
+          "extended": 9240.0
+        },
+        {
+          "item": "Pressure testing",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 6200.0,
+          "extended": 6200.0
+        }
+      ],
+      "traps": []
+    },
+    {
+      "bidder": "Example Piping Co. (fictional)",
+      "file": "example-piping.pdf",
+      "total_as_written": 109275.0,
+      "total_corrected": 109275.0,
+      "line_items": [
+        {
+          "item": "Chilled water pipe, 6 in",
+          "qty": 800,
+          "unit": "lf",
+          "unit_price": 59.0,
+          "extended": 47200.0
+        },
+        {
+          "item": "Hot water pipe, 4 in",
+          "qty": 650,
+          "unit": "lf",
+          "unit_price": 43.5,
+          "extended": 28275.0
+        },
+        {
+          "item": "Pipe insulation",
+          "qty": 1450,
+          "unit": "lf",
+          "unit_price": 12.8,
+          "extended": 18560.0
+        },
+        {
+          "item": "Isolation valves",
+          "qty": 24,
+          "unit": "ea",
+          "unit_price": 410.0,
+          "extended": 9840.0
+        },
+        {
+          "item": "Pressure testing",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 5400.0,
+          "extended": 5400.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "lead_time",
+          "page": 3,
+          "quote": "Delivery: 22 weeks after award.",
+          "note": "22 weeks breaks the required 16 weeks after award stated in the package."
+        }
+      ]
+    },
+    {
+      "bidder": "Imaginary Pipeworks Ltd. (fictional)",
+      "file": "imaginary-pipeworks.pdf",
+      "total_as_written": 108023.0,
+      "total_corrected": 108023.0,
+      "line_items": [
+        {
+          "item": "Chilled water pipe, 6 in",
+          "qty": 800,
+          "unit": "lf",
+          "unit_price": 64.0,
+          "extended": 51200.0
+        },
+        {
+          "item": "Hot water pipe, 4 in",
+          "qty": 650,
+          "unit": "lf",
+          "unit_price": 40.0,
+          "extended": 26000.0
+        },
+        {
+          "item": "Pipe insulation",
+          "qty": 1450,
+          "unit": "lf",
+          "unit_price": 15.1,
+          "extended": 21895.0
+        },
+        {
+          "item": "Isolation valves",
+          "qty": 24,
+          "unit": "ea",
+          "unit_price": 372.0,
+          "extended": 8928.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "missing_line_item",
+          "page": 2,
+          "quote": "TOTAL BID PRICE",
+          "note": "Line item 'Pressure testing' is not priced; other bidders price it."
+        }
+      ]
+    },
+    {
+      "bidder": "Demo Hydronics Inc. (fictional)",
+      "file": "demo-hydronics.pdf",
+      "total_as_written": 111635.0,
+      "total_corrected": 111635.0,
+      "line_items": [
+        {
+          "item": "Chilled water pipe, 6 in",
+          "qty": 800,
+          "unit": "lf",
+          "unit_price": 61.0,
+          "extended": 48800.0
+        },
+        {
+          "item": "Hot water pipe, 4 in",
+          "qty": 650,
+          "unit": "lf",
+          "unit_price": 42.0,
+          "extended": 27300.0
+        },
+        {
+          "item": "Pipe insulation",
+          "qty": 1450,
+          "unit": "lf",
+          "unit_price": 13.9,
+          "extended": 20155.0
+        },
+        {
+          "item": "Isolation valves",
+          "qty": 24,
+          "unit": "ea",
+          "unit_price": 395.0,
+          "extended": 9480.0
+        },
+        {
+          "item": "Pressure testing",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 5900.0,
+          "extended": 5900.0
+        }
+      ],
+      "traps": []
+    }
+  ]
+}

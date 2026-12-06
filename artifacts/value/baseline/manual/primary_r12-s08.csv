@@ -1,0 +1,5 @@
+ref,parameter,submitted,requirement,spec_page,sub_page,verdict
+11,enclosure door housing colour,RAL 7035,Option B RAL 9003 selected (1.4/2.2.I),,,deviates
+13,weather module airflow,3983 to 4439 CFM,min 4116 CFM (2.2.T) - range low end below,,,deviates
+16,weather module operating weight,3092 lb,max 2748 lb (2.2.H),,,deviates
+18,surge protector full-load current,-3 A,max 78 A (2.2.A) - negative value implausible,,,unsure

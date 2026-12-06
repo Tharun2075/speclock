@@ -1,0 +1,101 @@
+{
+  "pair_id": "s2623-2",
+  "spec_section": "26 23 00",
+  "synthetic": true,
+  "submittal_file": "submittal.pdf",
+  "labels": [
+    {
+      "requirement_id": "26 23 00-2.2.2.1-a-s1",
+      "requirement_text": "Enclosure: [ outdoor] NEMA ICS 6 Type [3R][1][_____][as indicated][fabricated entirely of 12 gauge ASTM A240/A240M type 304 or 304L stainless steel].",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Enclosure is NEMA ICS 6 Type 3R, outdoor.",
+      "why": "Matches the Type 3R option.",
+      "assumed_option": "Type 3R"
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.3-a-s1",
+      "requirement_text": "Bus bars: [copper with silver-plated contact surfaces][ or ][aluminum with tin-plated contact surfaces].",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Bus bars are copper with silver-plated contact surfaces.",
+      "why": "Matches the copper option.",
+      "assumed_option": "copper, silver-plated"
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.3-a.2-s1",
+      "requirement_text": "Neutral bus: rated [100][_____] percent of the main bus continuous current rating[ as indicated].",
+      "status": "deviates",
+      "submittal_page": 2,
+      "submittal_quote": "50 percent of main bus",
+      "why": "50 percent stated; 100 percent option required.",
+      "assumed_option": "100 percent"
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.3-d-s1",
+      "requirement_text": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchgear.",
+      "status": "deviates",
+      "submittal_page": 2,
+      "submittal_quote": "Copper, 6.35 mm by 25.4 mm",
+      "why": "Ground bus is 25.4 mm wide; 50.8 mm required."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2-e-s1",
+      "requirement_text": "Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "Insulating barriers are NEMA LI 1 Type GPO-2, 3.2 mm thick.",
+      "why": "GPO-2 at 3.2 mm stated; GPO-3 at 6.35 mm required."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.2-s1",
+      "requirement_text": "Provide low-voltage metal enclosed, draw-out switchgear constructed to IEEE C37.20.1 standards and designed to contain the effects of arc flash events inside the switchgear per IEEE C37.20.7.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Draw-out switchgear built to IEEE C37.20.1 and designed for arc flash containment per IEEE C37.20.7.",
+      "why": "Matches both standards."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.3-d-s1",
+      "requirement_text": "Provide relays capable of communicating with [Modbus RTU][Modbus TCP][RS485][_____].",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "Modbus TCP",
+      "why": "Modbus TCP is one of the listed options.",
+      "assumed_option": "Modbus TCP"
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.1-i.1-s1",
+      "requirement_text": "The infrared viewing window must be a UL recognized component.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Infrared viewing window is never mentioned."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.1-g-s1",
+      "requirement_text": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Paint colour is never mentioned."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.1-f-s1",
+      "requirement_text": "UL listed and labeled[ for its intended use][ as service entrance equipment].",
+      "status": "deviates",
+      "submittal_page": 3,
+      "submittal_quote": "Note 1: Components are UL listed; the complete assembly is not UL listed as a unit.",
+      "why": "Footnote limits listing to components; assembly must be UL listed and labeled."
+    },
+    {
+      "requirement_id": "26 23 00-2.2.2.1-h-s1",
+      "requirement_text": "Paint coating system: comply with[ IEEE C57.12.28 for galvanized steel][ and][ IEEE C57.12.29 for stainless steel].",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Paint coating system complies with IEEE C57.12.28 for galvanized steel.",
+      "why": "Matches the galvanized steel option.",
+      "assumed_option": "IEEE C57.12.28"
+    }
+  ]
+}

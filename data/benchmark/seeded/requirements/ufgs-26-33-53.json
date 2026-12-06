@@ -1,0 +1,5295 @@
+{
+ "doc": "ufgs-26-33-53",
+ "section": "26 33 53",
+ "method": "pdftotext -layout draft, see HANDCHECK.md",
+ "count": 406,
+ "requirements": [
+  {
+   "id": "26 33 53-2.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 15,
+     "quote": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "The performance of the UPS must not be degraded when operating without a system battery, provided the input AC source is within tolerance.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "The performance of the UPS must not be degraded when operating without a system battery, provided the input AC source is within tolerance."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-s3",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Provide a UPS system that conforms to UL 1778 and consists of UPS module, battery system, battery protective device, [system cabinet, ]static bypass transfer switch, controls and monitoring, system protective devices, means of isolating the UPS system from the critical load, and remote monitoring interfaces.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "Provide a UPS system that conforms to UL 1778 and consists of UPS module, battery system, battery protective device, [system cabinet, ]static bypass transfer switch, controls and monitoring, system protective devices, means of isolating the UPS system from the critical load, and remote monitoring interfaces."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-s4",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Connect input ac power the normal source ac input of the UPS module.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "Connect input ac power the normal source ac input of the UPS module."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-s5",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "[Connect alternate power source bypass/maintenance bypass. ]Connect battery to the dc input of the UPS module through the battery protective device.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "[Connect alternate power source bypass/maintenance bypass. ]Connect battery to the dc input of the UPS module through the battery protective device."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-a.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "On-line, single module UPS configuration capable of supplying power to the total load, with bypass availability.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "On-line, single module UPS configuration capable of supplying power to the total load, with bypass availability."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-a.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Two or more UPS modules, of the same size, on-line, operating in parallel, with enough capacity to supply the total load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "Two or more UPS modules, of the same size, on-line, operating in parallel, with enough capacity to supply the total load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Isolated Redundant System (Segmented Redundant or Hot Standby).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "Isolated Redundant System (Segmented Redundant or Hot Standby)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "One unit on-line supporting the load, while the other unit is operating to provide the bypass source.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "One unit on-line supporting the load, while the other unit is operating to provide the bypass source."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Two or more UPS modules, of the same size, on-line, operating in parallel, with more capability than is required to support the total load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "Two or more UPS modules, of the same size, on-line, operating in parallel, with more capability than is required to support the total load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "If any unit fails, the remaining unit(s) will be able to support the critical load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "If any unit fails, the remaining unit(s) will be able to support the critical load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Two parallel redundant systems that may be operated separately or through a tie breaker for increased redundancy.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "Two parallel redundant systems that may be operated separately or through a tie breaker for increased redundancy."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Each UPS system on either side of the split bus is able to support the total critical load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "Each UPS system on either side of the split bus is able to support the total critical load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Distributed redundant configurations is also called tri-redundant.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "Distributed redundant configurations is also called tri-redundant."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.4-s2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "The basis of this design uses three or more UPS modules with independent input and output feeders.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "The basis of this design uses three or more UPS modules with independent input and output feeders."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-b.4-s3",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "The independent output buses are connected to the critical load via multiple PDUs. ]][",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "The independent output buses are connected to the critical load via multiple PDUs. ]]["
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Non-redundant:scalable unit consists of a UPS system module with one or more power modules.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "Non-redundant:scalable unit consists of a UPS system module with one or more power modules."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "The power modules provided are all required to handle the critical load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "The power modules provided are all required to handle the critical load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Internal Redundant: scalable unit consists of a UPS system module with more than one power module.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "Internal Redundant: scalable unit consists of a UPS system module with more than one power module."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "There is at least one additional power module that is not required to handle the load within the system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "There is at least one additional power module that is not required to handle the load within the system."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.2-s3",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "The additional power module or power modules can be sized to handle only part of the critical load or all the critical load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "The additional power module or power modules can be sized to handle only part of the critical load or all the critical load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.2-s4",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "This is not a true parallel redundant system system since it still uses one UPS system module.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "This is not a true parallel redundant system system since it still uses one UPS system module."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Redundant:scalable unit consists of a UPS system module with one or more power modules.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "Redundant:scalable unit consists of a UPS system module with one or more power modules."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "The number of power modules can be to just support the load or also have at least one extra power module to internal redundancy.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "The number of power modules can be to just support the load or also have at least one extra power module to internal redundancy."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-c.3-s3",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "This UPS system module is parallel with a matching scalable unit previously discussed under \"Redundant System\". ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "This UPS system module is parallel with a matching scalable unit previously discussed under \"Redundant System\". ]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.1",
+   "text": "The UPS module [rectifier][charger] must convert the incoming ac input power to dc power for the inverter and for float charging the battery.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "The UPS module [rectifier][charger] must convert the incoming ac input power to dc power for the inverter and for float charging the battery."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.2.1",
+   "text": "The inverter output must synchronize with the bypass ac power source, provided that the bypass ac power source is within the specified voltage and frequency range.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "The inverter output must synchronize with the bypass ac power source, provided that the bypass ac power source is within the specified voltage and frequency range."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.2",
+   "text": "Whenever the ac input power source deviates from the specified tolerances including complete failure, the inverter must draw power from the battery system and supply AC power to the critical load without any interruption or switching transient.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "Whenever the ac input power source deviates from the specified tolerances including complete failure, the inverter must draw power from the battery system and supply AC power to the critical load without any interruption or switching transient."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.2.2",
+   "text": "The battery system must supply power to the inverter for the specified protection time or until return of ac input source.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "The battery system must supply power to the inverter for the specified protection time or until return of ac input source."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.2-s3",
+   "section": "26 33 53",
+   "paragraph": "2.2.2",
+   "text": "Provide an audible alarm to indicate the UPS is on battery and provide provisions for a remote alarm signal to be sent via the communication network and a relay output, allowing startup of a secondary power source or orderly shutdown of the critical load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 17,
+     "quote": "Provide an audible alarm to indicate the UPS is on battery and provide provisions for a remote alarm signal to be sent via the communication network and a relay output, allowing startup of a secondary power source or orderly shutdown of the critical load.",
+     "continues_to_page": 18
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.3",
+   "text": "If the ac input power fails to return before the battery voltage reaches the discharge limit, then the UPS system must disconnect from the critical load to safeguard the battery.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 18,
+     "quote": "If the ac input power fails to return before the battery voltage reaches the discharge limit, then the UPS system must disconnect from the critical load to safeguard the battery."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.4",
+   "text": "Upon restoration of normal power to the UPS unit, the input converter and output inverter must simultaneously recharge the batteries and provide regulated power to the critical load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 18,
+     "quote": "Upon restoration of normal power to the UPS unit, the input converter and output inverter must simultaneously recharge the batteries and provide regulated power to the critical load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.5",
+   "text": "[When the UPS controller senses an overload, two or more inverter shutdown signals or degradation of the inverter output, the static bypass switch automatically transfers the critical load from the inverter output to the bypass ac power source without an interruption of power.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 18,
+     "quote": "[When the UPS controller senses an overload, two or more inverter shutdown signals or degradation of the inverter output, the static bypass switch automatically transfers the critical load from the inverter output to the bypass ac power source without an interruption of power."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.5-s2",
+   "section": "26 33 53",
+   "paragraph": "2.2.5",
+   "text": "Transfer to bypass does not take place under these conditions: 100 percent stepload; and, loss or return of input power, momentary sags, surges or spikes on the input to the UPS. ] When the UPS controller senses an overload, two or more inverter shutdown signals or degradation of the inverter output, the static bypass switch automatically transfers the critical load from the inverter output to the bypass ac power source without an interruption of power only if the connected load exceeds the capacity of the remaining on-line modules.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 18,
+     "quote": "Transfer to bypass does not take place under these conditions: 100 percent stepload; and, loss or return of input power, momentary sags, surges or spikes on the input to the UPS. ] When the UPS controller senses an overload, two or more inverter shutdown signals or degradation of the inverter output, the static bypass switch automatically transfers the critical load from the inverter output to the bypass ac power source without an interruption of power only if the connected load exceeds the capacity of the remaining on-line modules."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.5-s3",
+   "section": "26 33 53",
+   "paragraph": "2.2.5",
+   "text": "Transfer to bypass does not take place under these conditions: 100 percent stepload; and, loss or return of input power, momentary sags, surges or spikes on the input to the UPS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 18,
+     "quote": "Transfer to bypass does not take place under these conditions: 100 percent stepload; and, loss or return of input power, momentary sags, surges or spikes on the input to the UPS."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.6-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.6",
+   "text": "Provide a static bypass switch that is capable of automatically transferring the load back to the inverter output after the inverter overload condition has returned to normal conditions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 18,
+     "quote": "Provide a static bypass switch that is capable of automatically transferring the load back to the inverter output after the inverter overload condition has returned to normal conditions."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.6-s2",
+   "section": "26 33 53",
+   "paragraph": "2.2.6",
+   "text": "UPS system logic is to monitor the number of retransfer's within any one-hour period and is to allow 1 to 3 transfers in order to prevent cyclical transfers caused by overloads.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 18,
+     "quote": "UPS system logic is to monitor the number of retransfer's within any one-hour period and is to allow 1 to 3 transfers in order to prevent cyclical transfers caused by overloads."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.7-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.7",
+   "text": "Provide the system with an external make-before-break maintenance bypass cabinet/panel to electrically isolate the UPS during routine maintenance and service.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 19,
+     "quote": "Provide the system with an external make-before-break maintenance bypass cabinet/panel to electrically isolate the UPS during routine maintenance and service."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.8-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.8",
+   "text": "Provide a battery protective device which disconnects the battery from the rectifier/charger and inverter for maintenance.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 19,
+     "quote": "Provide a battery protective device which disconnects the battery from the rectifier/charger and inverter for maintenance."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.10-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.10",
+   "text": "Provide a means to manually disconnect the UPS modules from the critical load bus for maintenance without disturbing the critical load bus.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 19,
+     "quote": "Provide a means to manually disconnect the UPS modules from the critical load bus for maintenance without disturbing the critical load bus."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.11-s1",
+   "section": "26 33 53",
+   "paragraph": "2.2.11",
+   "text": "Do not exceed 75 percent of the working voltage and current ratings as established by the manufacturer on solid-state power components and electronic devices.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 19,
+     "quote": "Do not exceed 75 percent of the working voltage and current ratings as established by the manufacturer on solid-state power components and electronic devices."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.11-s2",
+   "section": "26 33 53",
+   "paragraph": "2.2.11",
+   "text": "Do not exceed 75 percent of the operating temperature of solid-state component sub-assemblies.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 19,
+     "quote": "Do not exceed 75 percent of the operating temperature of solid-state component sub-assemblies."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.2.11-s3",
+   "section": "26 33 53",
+   "paragraph": "2.2.11",
+   "text": "Use computer grade electrolytic capacitors and operate at no more than 95 percent of the voltage rating at the rectifier charging voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 19,
+     "quote": "Use computer grade electrolytic capacitors and operate at no more than 95 percent of the voltage rating at the rectifier charging voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.1",
+   "text": "Indicator lamp or display panel denoting blown fuse conditions must be readily observable by the operator without removing panels or opening cabinet doors.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Indicator lamp or display panel denoting blown fuse conditions must be readily observable by the operator without removing panels or opening cabinet doors."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.2",
+   "text": "Provide a UPS that complies with and is labeled compliant, with FCC Part 15, Subclass B, Class A.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Provide a UPS that complies with and is labeled compliant, with FCC Part 15, Subclass B, Class A."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.3",
+   "text": "Wiring practices, materials, and coding must be in accordance with the requirements of NFPA 70, OSHA, UL 1778, and other applicable standards.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Wiring practices, materials, and coding must be in accordance with the requirements of NFPA 70, OSHA, UL 1778, and other applicable standards."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.3.3",
+   "text": "Provide control cabling that is at least No. 16 AWG extra-flexible stranded copper.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Provide control cabling that is at least No. 16 AWG extra-flexible stranded copper."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.3-s3",
+   "section": "26 33 53",
+   "paragraph": "2.3.3",
+   "text": "Provide ribbon cables that are at least minimum No. 22 AWG.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Provide ribbon cables that are at least minimum No. 22 AWG."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.3-s4",
+   "section": "26 33 53",
+   "paragraph": "2.3.3",
+   "text": "Provide control wiring with permanently attached wire numbers.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Provide control wiring with permanently attached wire numbers."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.4",
+   "text": "Provide cable connections to the trays that are sufficiently long to allow easy access to all components.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Provide cable connections to the trays that are sufficiently long to allow easy access to all components."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.4-s2",
+   "section": "26 33 53",
+   "paragraph": "2.3.4",
+   "text": "Include self-test and diagnostic circuitry in the logic circuits such that a fault can be isolated down to the PCB subassembly level.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Include self-test and diagnostic circuitry in the logic circuits such that a fault can be isolated down to the PCB subassembly level."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.5.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.5.1",
+   "text": "Provide appropriate compression type lugs or pre-drilled bus bars on all ac and dc power connections to the UPS system and battery as required.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Provide appropriate compression type lugs or pre-drilled bus bars on all ac and dc power connections to the UPS system and battery as required."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.5.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.5.2",
+   "text": "Provide terminal blocks for field wiring terminals.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Provide terminal blocks for field wiring terminals."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.5.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.3.5.2",
+   "text": "Provide terminal blocks that are the heavy-duty, strap-screw type or screw terminals that are integrated into removable plugs.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 20,
+     "quote": "Provide terminal blocks that are the heavy-duty, strap-screw type or screw terminals that are integrated into removable plugs."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.6",
+   "text": "Install the UPS system in cabinets of heavy-duty structure meeting the NEMA PE 1 standards for floor mounting.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Install the UPS system in cabinets of heavy-duty structure meeting the NEMA PE 1 standards for floor mounting."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6-s2",
+   "section": "26 33 53",
+   "paragraph": "2.3.6",
+   "text": "Provide a structurally adequate UPS module that can be forklift handled and lifted.[ Provide removable lifting eyes on top of each cabinet.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide a structurally adequate UPS module that can be forklift handled and lifted.[ Provide removable lifting eyes on top of each cabinet.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6-s3",
+   "section": "26 33 53",
+   "paragraph": "2.3.6",
+   "text": "Provide the UPS module cabinet with hinged and key lockable doors on the front only and with assemblies and components accessible from the front.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide the UPS module cabinet with hinged and key lockable doors on the front only and with assemblies and components accessible from the front."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6-s4",
+   "section": "26 33 53",
+   "paragraph": "2.3.6",
+   "text": "Provide dead-front construction behind the door for those UPS module cabinets that are not lockable.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide dead-front construction behind the door for those UPS module cabinets that are not lockable."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6-s5",
+   "section": "26 33 53",
+   "paragraph": "2.3.6",
+   "text": "Install input, output, and battery cables through the top or bottom of the cabinet.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Install input, output, and battery cables through the top or bottom of the cabinet."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.6.1",
+   "text": "Provide an equipment cabinet that is cleaned, primed and painted in the manufacturer's standard colors, in accordance with accepted industry standards.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide an equipment cabinet that is cleaned, primed and painted in the manufacturer's standard colors, in accordance with accepted industry standards."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.3.6.1",
+   "text": "Cabinets are to be labeled in accordance with NFPA 70 and NFPA 70E.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Cabinets are to be labeled in accordance with NFPA 70 and NFPA 70E."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.6.2",
+   "text": "Provide electrical equipment with a factory-applied painting systems which, as a minimum, meets the requirements of NEMA 250 corrosion-resistance test.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide electrical equipment with a factory-applied painting systems which, as a minimum, meets the requirements of NEMA 250 corrosion-resistance test."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.6.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.6.3",
+   "text": "Provide a means of lifting, either an overhead device or a hoisting device for drawout assemblies weighing 23 kg 50 lbs or more.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide a means of lifting, either an overhead device or a hoisting device for drawout assemblies weighing 23 kg 50 lbs or more."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.7-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.7",
+   "text": "Provide a nameplate for each item of equipment bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide a nameplate for each item of equipment bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.8-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.8",
+   "text": "Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device; as specified or as indicated on the drawings.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device; as specified or as indicated on the drawings."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.8-s2",
+   "section": "26 33 53",
+   "paragraph": "2.3.8",
+   "text": "Provide an inscription on each nameplate that identifies the name of the item, calculated short circuit rating with date, and source of power e.g. 'Panel A in Electrical Room 103'.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 21,
+     "quote": "Provide an inscription on each nameplate that identifies the name of the item, calculated short circuit rating with date, and source of power e.g. 'Panel A in Electrical Room 103'.",
+     "continues_to_page": 22
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.8-s3",
+   "section": "26 33 53",
+   "paragraph": "2.3.8",
+   "text": "Provide nameplates that are made of melamine plastic, 3 mm 0.125 inch thick, white with [black][_____] center core.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide nameplates that are made of melamine plastic, 3 mm 0.125 inch thick, white with [black][_____] center core."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.8-s4",
+   "section": "26 33 53",
+   "paragraph": "2.3.8",
+   "text": "Provide the nameplate with a surface that is matte finished and that has square corners.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide the nameplate with a surface that is matte finished and that has square corners."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.8-s5",
+   "section": "26 33 53",
+   "paragraph": "2.3.8",
+   "text": "Provide nameplates that are at least 25 by 65 mm 1.0 by 2.5 inches with a minimum lettering size of 6.35 mm 0.25 inch high normal block style.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide nameplates that are at least 25 by 65 mm 1.0 by 2.5 inches with a minimum lettering size of 6.35 mm 0.25 inch high normal block style."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.9-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.9",
+   "text": "Provide UPS with instruction plates including warnings and cautions, suitably located, and describing any special or important procedures to be followed in operating and servicing the equipment.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide UPS with instruction plates including warnings and cautions, suitably located, and describing any special or important procedures to be followed in operating and servicing the equipment."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.9-s2",
+   "section": "26 33 53",
+   "paragraph": "2.3.9",
+   "text": "Provide control panel displays, which also provide warning messages prior to performing a critical function.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide control panel displays, which also provide warning messages prior to performing a critical function."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.9.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.9.1",
+   "text": "Provide the system with the ability to isolate the static switch to enable repair when the UPS is bypassed.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide the system with the ability to isolate the static switch to enable repair when the UPS is bypassed."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.9.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.3.9.2",
+   "text": "Provide a remote emergency power off switch that is separate from the UPS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide a remote emergency power off switch that is separate from the UPS."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.3.9.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.3.9.2",
+   "text": "Provide a red, pushbutton with a cover with a label indicating \"UPS Emergency Power Off\".",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide a red, pushbutton with a cover with a label indicating \"UPS Emergency Power Off\"."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4",
+   "text": "Unless stated otherwise, the parameters listed are under full output load over the range of 0.9 lagging power factor to 0.9 leading power factor, with batteries fully charged and floating on the dc bus and with nominal input voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Unless stated otherwise, the parameters listed are under full output load over the range of 0.9 lagging power factor to 0.9 leading power factor, with batteries fully charged and floating on the dc bus and with nominal input voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Provide a UPS system that is compatible with the load characteristics defined in the LOAD PROFILE below and load configuration.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 22,
+     "quote": "Provide a UPS system that is compatible with the load characteristics defined in the LOAD PROFILE below and load configuration."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Size of load: [_____][kVA][kW], [_____]voltage, [[_____]power factor].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 23,
+     "quote": "Size of load: [_____][kVA][kW], [_____]voltage, [[_____]power factor]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s3",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Motors - type [_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 23,
+     "quote": "Motors - type [_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s4",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Size of load: [_____]horsepower, [_____]voltage[, [_____] full load amps, [_____] locked rotor code letter].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 23,
+     "quote": "Size of load: [_____]horsepower, [_____]voltage[, [_____] full load amps, [_____] locked rotor code letter]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s5",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Size of load: [_____][kVA][kW], [_____]voltage, [[_____]power factor].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 23,
+     "quote": "Size of load: [_____][kVA][kW], [_____]voltage, [[_____]power factor]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s6",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Size of load: [_____]horsepower, [_____]voltage",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 23,
+     "quote": "Size of load: [_____]horsepower, [_____]voltage"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s7",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Load switching pattern: [unswitched][cycled daily][cycled hourly][operated by thermostat][building management system control][_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 23,
+     "quote": "Load switching pattern: [unswitched][cycled daily][cycled hourly][operated by thermostat][building management system control][_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s8",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Steady-state characteristics: [0.9 lagging][_____] power factor.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 23,
+     "quote": "Steady-state characteristics: [0.9 lagging][_____] power factor."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.1-s9",
+   "section": "26 33 53",
+   "paragraph": "2.4.1",
+   "text": "Special factors: [harmonic characteristics - Total Harmonic Distortion [_____] percent][high elevation][nonstandard input and output voltages][_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 23,
+     "quote": "Special factors: [harmonic characteristics - Total Harmonic Distortion [_____] percent][high elevation][nonstandard input and output voltages][_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.2",
+   "text": "The UPS is to support and maintain full battery charging under the following conditions: indicated environmental conditions, a.c input voltage range, air filters blocked up to 50 percent and a single failed fan.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "The UPS is to support and maintain full battery charging under the following conditions: indicated environmental conditions, a.c input voltage range, air filters blocked up to 50 percent and a single failed fan."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.4.2",
+   "text": "Provide one UPS sized for [_____] kVA and [_____] kW.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "Provide one UPS sized for [_____] kVA and [_____] kW."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.2-s3",
+   "section": "26 33 53",
+   "paragraph": "2.4.2",
+   "text": "Parallel System is comprised of [_____] UPS system-level redundancy.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "Parallel System is comprised of [_____] UPS system-level redundancy."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.2-s4",
+   "section": "26 33 53",
+   "paragraph": "2.4.2",
+   "text": "The parallel system is sized for [_____] kVA and [_____] kW.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "The parallel system is sized for [_____] kVA and [_____] kW."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.2-s5",
+   "section": "26 33 53",
+   "paragraph": "2.4.2",
+   "text": "Each UPS power module is rated [10][20][25][_____] kVA.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "Each UPS power module is rated [10][20][25][_____] kVA."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.2-s6",
+   "section": "26 33 53",
+   "paragraph": "2.4.2",
+   "text": "Provide at least [_____] UPS power modules to handle the system load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "Provide at least [_____] UPS power modules to handle the system load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.2-s7",
+   "section": "26 33 53",
+   "paragraph": "2.4.2",
+   "text": "[Provide one additional UPS power modules for internal redundancy] The total load is [_____] kVA and [_____] kW.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "[Provide one additional UPS power modules for internal redundancy] The total load is [_____] kVA and [_____] kW."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.2-s8",
+   "section": "26 33 53",
+   "paragraph": "2.4.2",
+   "text": "The UPS system module is sized for [_____] kVA and [_____] kW.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "The UPS system module is sized for [_____] kVA and [_____] kW."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.3",
+   "text": "Discharge time to end voltage: [10][15][30][_____] minutes, at 25 degrees C 77 degrees F.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "Discharge time to end voltage: [10][15][30][_____] minutes, at 25 degrees C 77 degrees F."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.4.3",
+   "text": "Provide a battery that is capable of delivering [125][_____] percent of full rated UPS kW load at 0.9 power factor at initial start-up.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 24,
+     "quote": "Provide a battery that is capable of delivering [125][_____] percent of full rated UPS kW load at 0.9 power factor at initial start-up."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.4",
+   "text": "[_____] amperes (continuous duty)",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 25,
+     "quote": "[_____] amperes (continuous duty)"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.5",
+   "text": "Braced for at least [_____] amperes symmetrical interrupting capacity.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 25,
+     "quote": "Braced for at least [_____] amperes symmetrical interrupting capacity."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Voltage [208][240][480][_____] volts line-to-line.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 25,
+     "quote": "Voltage [208][240][480][_____] volts line-to-line."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Number of phases: Three-phase[ + neutral] + ground configuration..",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 25,
+     "quote": "Number of phases: Three-phase[ + neutral] + ground configuration.."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Voltage Range: Plus 10 percent, minus 15 percent nominal (no battery discharge), without affecting battery float voltage or output voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 25,
+     "quote": "Voltage Range: Plus 10 percent, minus 15 percent nominal (no battery discharge), without affecting battery float voltage or output voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-d-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Frequency: [60][50] Hz, plus or minus 5 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 25,
+     "quote": "Frequency: [60][50] Hz, plus or minus 5 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-e-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Power walk-in: 20 percent to 100 percent input current over 10 to 15 seconds. 0 percent to 100 percent input current over 10 to 15 seconds with an adjustable setting that can be set from 5 seconds to 30 seconds.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 25,
+     "quote": "Power walk-in: 20 percent to 100 percent input current over 10 to 15 seconds. 0 percent to 100 percent input current over 10 to 15 seconds with an adjustable setting that can be set from 5 seconds to 30 seconds."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-f-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Total harmonic current distortion (THD) reflected into the primary line: [5][10] percent maximum at full load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "Total harmonic current distortion (THD) reflected into the primary line: [5][10] percent maximum at full load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-g-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Sub-cycle magnetizing inrush: [2 to 3][_____] times full load current for modules without an isolation transformer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "Sub-cycle magnetizing inrush: [2 to 3][_____] times full load current for modules without an isolation transformer."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-h-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Input surge protection: per IEEE C62.41.1 and IEEE C62.41.2, meeting IEEE C62.41 requirement of Category B3 6kV, 100k Hz ring wave and 6kV, combined wave.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "Input surge protection: per IEEE C62.41.1 and IEEE C62.41.2, meeting IEEE C62.41 requirement of Category B3 6kV, 100k Hz ring wave and 6kV, combined wave."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-i-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Input power factor: Lagging from 1-100 percent load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "Input power factor: Lagging from 1-100 percent load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.6-j-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.6",
+   "text": "Transformer sub-cycle magnetizing inrush: [5 to 8][_____] times full load current with optional isolation transformer and optional input filter. ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "Transformer sub-cycle magnetizing inrush: [5 to 8][_____] times full load current with optional isolation transformer and optional input filter. ]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Voltage [208][220][240][480][_____] volts line-to-line[, [120][127][277][_____] volts line-to-neutral].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "Voltage [208][220][240][480][_____] volts line-to-line[, [120][127][277][_____] volts line-to-neutral]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Number of phases: Three-phase[ + neutral] + ground configuration.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "Number of phases: Three-phase[ + neutral] + ground configuration."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-c.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Balanced load: Plus or minus 1.0 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "Balanced load: Plus or minus 1.0 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-c.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "50 percent load imbalance, phase-to-phase: Plus or minus 2 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "50 percent load imbalance, phase-to-phase: Plus or minus 2 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-c.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "100 percent load imbalance, phase-to-phase Plus or minus 3 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 26,
+     "quote": "100 percent load imbalance, phase-to-phase Plus or minus 3 percent.",
+     "continues_to_page": 27
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-c.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Voltage drift: Plus or minus 1 percent over any 30 day interval (or length of test) at stated ambient conditions found in paragraph ENVIRONMENTAL CONDITIONS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Voltage drift: Plus or minus 1 percent over any 30 day interval (or length of test) at stated ambient conditions found in paragraph ENVIRONMENTAL CONDITIONS."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-d-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Voltage adjustment: Plus or minus 5 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Voltage adjustment: Plus or minus 5 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-e-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Frequency: [60][50] Hz.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Frequency: [60][50] Hz."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-f-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Frequency regulation: Plus or minus 0.1 percent, when on internal oscillator.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Frequency regulation: Plus or minus 0.1 percent, when on internal oscillator."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-f-s2",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Internal oscillator is to be temperature compensated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Internal oscillator is to be temperature compensated."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-g-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Frequency drift: Plus or minus 0.1 percent over any 24 hour interval (or length of test) at stated ambient conditions when on internal oscillator.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Frequency drift: Plus or minus 0.1 percent over any 24 hour interval (or length of test) at stated ambient conditions when on internal oscillator."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-h-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Harmonic content (RMS voltage): Provide a system that meets the following voltage THD levels: maximum of 4 percent RMS total,2 percent total with 100 percent on any single harmonic (linear load) and 5 percent RMS total for up to 100 percent nonlinear load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Harmonic content (RMS voltage): Provide a system that meets the following voltage THD levels: maximum of 4 percent RMS total,2 percent total with 100 percent on any single harmonic (linear load) and 5 percent RMS total for up to 100 percent nonlinear load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-i-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Load power factor operating range (without derating): [0.9 leading to 0.9 lagging][0.95 leading to 0.9 lagging][______].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Load power factor operating range (without derating): [0.9 leading to 0.9 lagging][0.95 leading to 0.9 lagging][______]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-j.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Balanced load: 120 degrees plus or minus [0.5][1] degree of bypass input.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Balanced load: 120 degrees plus or minus [0.5][1] degree of bypass input."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-j.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "50 percent load imbalance phase-to-phase: 120 degrees plus or minus 3 degrees of input.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "50 percent load imbalance phase-to-phase: 120 degrees plus or minus 3 degrees of input."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-k-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Inverter overload capability (at full voltage with plus or minus 2 percent regulation) (excluding battery):",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "Inverter overload capability (at full voltage with plus or minus 2 percent regulation) (excluding battery):"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-k.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "125 percent load for [10 minutes][30 seconds][60 seconds][______].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "125 percent load for [10 minutes][30 seconds][60 seconds][______]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-k.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "150 percent load for [60 seconds][40 ms].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 27,
+     "quote": "150 percent load for [60 seconds][40 ms]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-k.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Provide a UPS that is able to maintain output current during a fault condition for 20 cycles if bypass is unavailable or 1 cycle with bypass available.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Provide a UPS that is able to maintain output current during a fault condition for 20 cycles if bypass is unavailable or 1 cycle with bypass available."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-k.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "If the fault is not cleared and a bypass is available, the UPS is to transfer to bypass without interruption to clear the fault.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "If the fault is not cleared and a bypass is available, the UPS is to transfer to bypass without interruption to clear the fault."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-l-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Load sharing of parallel modules: Plus or minus 5 percent at full rated system load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Load sharing of parallel modules: Plus or minus 5 percent at full rated system load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-m.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "0 percent load for 15 seconds.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "0 percent load for 15 seconds."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.7-m.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.7",
+   "text": "Expandable units. 125 percent continuous at rated output voltage (phase-to-phase). 1000 percent for 1000 milliseconds.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Expandable units. 125 percent continuous at rated output voltage (phase-to-phase). 1000 percent for 1000 milliseconds."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.8.1-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.8.1",
+   "text": "100 percent load step: Plus or minus 5 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "100 percent load step: Plus or minus 5 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.8.1-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.8.1",
+   "text": "Loss or return of ac input: Plus or minus [1][5] percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Loss or return of ac input: Plus or minus [1][5] percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.8.1-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.8.1",
+   "text": "Automatic transfer of load from UPS to bypass: Plus or minus 1 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Automatic transfer of load from UPS to bypass: Plus or minus 1 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.8.1-d-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.8.1",
+   "text": "Manual retransfer of load from bypass to UPS: Plus or minus 5 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Manual retransfer of load from bypass to UPS: Plus or minus 5 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.8.1-e-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.8.1",
+   "text": "Response time: Recovery to 1 percent of nominal within [20][50][16] milliseconds where there was a maximum deviation from nominal system output of volts plus or minus 5 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Response time: Recovery to 1 percent of nominal within [20][50][16] milliseconds where there was a maximum deviation from nominal system output of volts plus or minus 5 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.8.2-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.8.2",
+   "text": "Transients: Plus or minus 0.6 Hz maximum.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Transients: Plus or minus 0.6 Hz maximum."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.8.2-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.8.2",
+   "text": "Slew Rate: under all conditions of operation, [provide 0.4 to 1.0 Hz per second][0.25 to 0.8 Hz per second].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 28,
+     "quote": "Slew Rate: under all conditions of operation, [provide 0.4 to 1.0 Hz per second][0.25 to 0.8 Hz per second].",
+     "continues_to_page": 29
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.9-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.9",
+   "text": "Minimum Single-Module Efficiency: [94][_____] percent at full load kW and [92][_____] percent at 50 percent load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 29,
+     "quote": "Minimum Single-Module Efficiency: [94][_____] percent at full load kW and [92][_____] percent at 50 percent load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.9-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.9",
+   "text": "Minimum System Efficiency: 93 percent at full system load kW. ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 29,
+     "quote": "Minimum System Efficiency: 93 percent at full system load kW. ]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.9-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.9",
+   "text": "Provide Energy Star labeled battery charging systems and AC-DC/AC-AC power supplies.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 29,
+     "quote": "Provide Energy Star labeled battery charging systems and AC-DC/AC-AC power supplies."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.9-c-s2",
+   "section": "26 33 53",
+   "paragraph": "2.4.9",
+   "text": "Provide proof of Energy Star label for battery charging systems and AC-DC/AC-AC power supply products. ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 29,
+     "quote": "Provide proof of Energy Star label for battery charging systems and AC-DC/AC-AC power supply products. ]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.10-s1",
+   "section": "26 33 53",
+   "paragraph": "2.4.10",
+   "text": "Provide the UPS with an energy saving mode that operates by having the inverter charged and batteries on at all times, while the main power to the output is through the static bypass switch.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 30,
+     "quote": "Provide the UPS with an energy saving mode that operates by having the inverter charged and batteries on at all times, while the main power to the output is through the static bypass switch."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.4.10-s2",
+   "section": "26 33 53",
+   "paragraph": "2.4.10",
+   "text": "Maximum transition time is [2][13] milliseconds.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 30,
+     "quote": "Maximum transition time is [2][13] milliseconds."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.1",
+   "text": "Provide the rectifier/charger unit with an input protective device.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 30,
+     "quote": "Provide the rectifier/charger unit with an input protective device."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.1",
+   "text": "Provide a protective device that is capable of shunt tripping and has an amperes symmetrical interrupting rating of [_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 30,
+     "quote": "Provide a protective device that is capable of shunt tripping and has an amperes symmetrical interrupting rating of [_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.1-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.1",
+   "text": "Provide the protective device with an under-voltage release to open automatically when the control voltage is lost.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 30,
+     "quote": "Provide the protective device with an under-voltage release to open automatically when the control voltage is lost."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.2",
+   "text": "The transformer's hottest spot winding temperature must not exceed the temperature limit of the transformer insulation material when operating at full load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 31,
+     "quote": "The transformer's hottest spot winding temperature must not exceed the temperature limit of the transformer insulation material when operating at full load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.2",
+   "text": "Provide a transformer with Class 220, 150 degrees C rise insulation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 31,
+     "quote": "Provide a transformer with Class 220, 150 degrees C rise insulation."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.2-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.2",
+   "text": "[Transformer connections are to be accessible from the front.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 31,
+     "quote": "[Transformer connections are to be accessible from the front.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.2-s4",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.2",
+   "text": "If there is a separate transformer cabinet, it is to match the UPS cabinet and attach to it.[ Provide a Department of Energy CSL-3 transformer.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 31,
+     "quote": "If there is a separate transformer cabinet, it is to match the UPS cabinet and attach to it.[ Provide a Department of Energy CSL-3 transformer.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.3",
+   "text": "Input converters must have an adjustable soft-start (either by manufacturer or owner), capable of limiting the input current form 0 percent to 100 percent of the input over a default 10 second period when returning to ac input bus from battery operation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 31,
+     "quote": "Input converters must have an adjustable soft-start (either by manufacturer or owner), capable of limiting the input current form 0 percent to 100 percent of the input over a default 10 second period when returning to ac input bus from battery operation."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.4-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.4",
+   "text": "Supplying the full rated load current to the inverter.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 31,
+     "quote": "Supplying the full rated load current to the inverter."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.4-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.4",
+   "text": "Recharging a fully-discharged battery to 90 percent of rated ampere-hour capacity within ten times the discharge time after normal ac power is restored.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 31,
+     "quote": "Recharging a fully-discharged battery to 90 percent of rated ampere-hour capacity within ten times the discharge time after normal ac power is restored."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.5",
+   "text": "Provide a circuit to the input converter that controls and limits the current draw from the utility to 130 percent of the rated UPS output.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 31,
+     "quote": "Provide a circuit to the input converter that controls and limits the current draw from the utility to 130 percent of the rated UPS output."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.5-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.5",
+   "text": "During conditions where input current limit is active, the UPS system is to be able to support 100 percent of the load, charge the batteries at 10 percent of the UPS output rating, and provide voltage regulation with mains deviation of +15/-5 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "During conditions where input current limit is active, the UPS system is to be able to support 100 percent of the load, charge the batteries at 10 percent of the UPS output rating, and provide voltage regulation with mains deviation of +15/-5 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.5-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.5",
+   "text": "[ Second step current limiting: Provide the rectifier/charger unit with a second-step input current limit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "[ Second step current limiting: Provide the rectifier/charger unit with a second-step input current limit."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.5-s4",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.5",
+   "text": "Provide a separately adjustable second-step current limit that is adjustable from 85 percent to 125 percent of the maximum discharge current with initial setting at 100 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "Provide a separately adjustable second-step current limit that is adjustable from 85 percent to 125 percent of the maximum discharge current with initial setting at 100 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.6-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.6",
+   "text": "Primary current limiting: Battery-charging current is to be voltage regulated and current limited.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "Primary current limiting: Battery-charging current is to be voltage regulated and current limited."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.6-a-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.6",
+   "text": "Provide a separately adjustable battery-charging current limit that is adjustable from 1 percent to 20 percent of the maximum discharge current.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "Provide a separately adjustable battery-charging current limit that is adjustable from 1 percent to 20 percent of the maximum discharge current."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.6-a-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.6",
+   "text": "Set the limit at the factory to 10 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "Set the limit at the factory to 10 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.6-a-s4",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.6",
+   "text": "After the battery is recharged, the rectifier/charger unit maintains the battery at full float charge until the next operation under input power failure.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "After the battery is recharged, the rectifier/charger unit maintains the battery at full float charge until the next operation under input power failure."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.6-a-s5",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.6",
+   "text": "The battery charger must be capable of providing equalizing charge to the battery.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "The battery charger must be capable of providing equalizing charge to the battery."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.6-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.6",
+   "text": "Second step current limiting: The rectifier/charger unit is also to have a second-step battery current limit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "Second step current limiting: The rectifier/charger unit is also to have a second-step battery current limit."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.6-b-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.6",
+   "text": "Provide a separately adjustable second-step current limit that is adjustable from 0 percent to 20 percent of the maximum discharge current with initial setting at [1][10][__] percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "Provide a separately adjustable second-step current limit that is adjustable from 0 percent to 20 percent of the maximum discharge current with initial setting at [1][10][__] percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.6-b-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.6",
+   "text": "The second-step current-limit circuit is activated by a dry contact signal from the generator set controls and it will prevent normal rate battery recharging until utility power is restored.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "The second-step current-limit circuit is activated by a dry contact signal from the generator set controls and it will prevent normal rate battery recharging until utility power is restored."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.7-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.7",
+   "text": "Rectifier/charger unit is to minimize ripple current and voltage supplied to the battery; the ripple voltage into the battery is not to exceed 1 percent RMS of the float voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "Rectifier/charger unit is to minimize ripple current and voltage supplied to the battery; the ripple voltage into the battery is not to exceed 1 percent RMS of the float voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.7-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.7",
+   "text": "Ensure the AC ripple voltage of the rectifier DC output does not exceed 0.5 percent of the float voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 32,
+     "quote": "Ensure the AC ripple voltage of the rectifier DC output does not exceed 0.5 percent of the float voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.8-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.8",
+   "text": "Provide a manual means at the rectifier/charger unit that allows for adjusting the dc voltage for battery equalization in order to provide voltage within plus 10 percent of nominal float voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 33,
+     "quote": "Provide a manual means at the rectifier/charger unit that allows for adjusting the dc voltage for battery equalization in order to provide voltage within plus 10 percent of nominal float voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.9-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.9",
+   "text": "Provide the module or external battery system with a dc protective device to isolate the module from the battery system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 33,
+     "quote": "Provide the module or external battery system with a dc protective device to isolate the module from the battery system."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.9-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.9",
+   "text": "Provide the protective device with a provision for locking in the \"off\" position.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 33,
+     "quote": "Provide the protective device with a provision for locking in the \"off\" position."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.10-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.10",
+   "text": "Equalize charge timer must provide an equalizing charge automatically to the battery after a 30 second or longer utility outage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 33,
+     "quote": "Equalize charge timer must provide an equalizing charge automatically to the battery after a 30 second or longer utility outage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.10-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.10",
+   "text": "The equalize charging time must be adjustable form 0-72 hours.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 33,
+     "quote": "The equalize charging time must be adjustable form 0-72 hours."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.1.2.10-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.1.2.10",
+   "text": "Provide a manual override for the automatic equalize circuit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 33,
+     "quote": "Provide a manual override for the automatic equalize circuit."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2",
+   "text": "UPS module consists of a rectifier/charger unit and a 3-phase inverter unit with their associated transformers, synchronizing equipment, protective devices, surge suppression, [input isolation transformer,] and accessories as required for operation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 33,
+     "quote": "UPS module consists of a rectifier/charger unit and a 3-phase inverter unit with their associated transformers, synchronizing equipment, protective devices, surge suppression, [input isolation transformer,] and accessories as required for operation."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2",
+   "text": "Provide a solid state rectifier/charger unit that converts alternating current to direct current, and provides regulated direct current to the dc bus, supplying power to the inverter and charging the battery plant.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 33,
+     "quote": "Provide a solid state rectifier/charger unit that converts alternating current to direct current, and provides regulated direct current to the dc bus, supplying power to the inverter and charging the battery plant."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.1",
+   "text": "Provide the rectifier/charger unit with an input protective device.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "Provide the rectifier/charger unit with an input protective device."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.1",
+   "text": "Provide a protective device that is capable of shunt tripping and has an amperes symmetrical interrupting rating of [_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "Provide a protective device that is capable of shunt tripping and has an amperes symmetrical interrupting rating of [_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.1-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.1",
+   "text": "Provide the protective device with an under-voltage release to open automatically when the control voltage is lost.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "Provide the protective device with an under-voltage release to open automatically when the control voltage is lost."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.2",
+   "text": "The rectifier unit must use a dry-type, isolated-winding power transformer that is K-rated as required by the load(s).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "The rectifier unit must use a dry-type, isolated-winding power transformer that is K-rated as required by the load(s)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.2",
+   "text": "The transformer's hottest spot winding temperature must not exceed the temperature limit of the transformer insulation material when operating at full load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "The transformer's hottest spot winding temperature must not exceed the temperature limit of the transformer insulation material when operating at full load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.2-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.2",
+   "text": "Provide a transformer with Class 220, 150 degrees C rise insulation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "Provide a transformer with Class 220, 150 degrees C rise insulation."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.2-s4",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.2",
+   "text": "[Transformer connections are to be accessible from the front.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "[Transformer connections are to be accessible from the front.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.2-s5",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.2",
+   "text": "If there is a separate transformer cabinet, it is is to match the UPS cabinet and attach to it.[ Provide a Department of Energy CSL-3 transformer.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "If there is a separate transformer cabinet, it is is to match the UPS cabinet and attach to it.[ Provide a Department of Energy CSL-3 transformer.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.3",
+   "text": "Protect the rectifier/charger unit with a power walk-in feature such that when ac power is returned to the ac input bus, the total initial power requirement will not exceed 20 percent of the rated full load current.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "Protect the rectifier/charger unit with a power walk-in feature such that when ac power is returned to the ac input bus, the total initial power requirement will not exceed 20 percent of the rated full load current."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.3",
+   "text": "This demand is to gradually increase to 100 percent of the rated full load current plus the battery charging current over the specified time interval.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 34,
+     "quote": "This demand is to gradually increase to 100 percent of the rated full load current plus the battery charging current over the specified time interval."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.4-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.4",
+   "text": "Supplying the full rated load current to the inverter.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Supplying the full rated load current to the inverter."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.4-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.4",
+   "text": "Recharging a fully-discharged battery to 90 percent of rated ampere-hour capacity within ten times the discharge time after normal ac power is restored.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Recharging a fully-discharged battery to 90 percent of rated ampere-hour capacity within ten times the discharge time after normal ac power is restored."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.5",
+   "text": "Provide a circuit on the rectifier/charger to limit AC input current to an adjustable level of 100 percent to 125 percent with a factory setting at [100][115] percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Provide a circuit on the rectifier/charger to limit AC input current to an adjustable level of 100 percent to 125 percent with a factory setting at [100][115] percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.5-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.5",
+   "text": "[ Second step current limiting: Provide the rectifier/charger unit with a second-step input current limit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "[ Second step current limiting: Provide the rectifier/charger unit with a second-step input current limit."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.5-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.5",
+   "text": "Provide a separately adjustable second-step current limit that is adjustable from 85 percent to 125 percent of the maximum discharge current with initial setting at 100 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Provide a separately adjustable second-step current limit that is adjustable from 85 percent to 125 percent of the maximum discharge current with initial setting at 100 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.6-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.6",
+   "text": "Primary current limiting: Battery-charging current is to be voltage regulated and current limited.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Primary current limiting: Battery-charging current is to be voltage regulated and current limited."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.6-a-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.6",
+   "text": "Provide a separately adjustable battery-charging current limit that is adjustable from 1 percent to 20 percent of the maximum discharge current.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Provide a separately adjustable battery-charging current limit that is adjustable from 1 percent to 20 percent of the maximum discharge current."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.6-a-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.6",
+   "text": "Set the limit at the factory to 10 percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Set the limit at the factory to 10 percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.6-a-s4",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.6",
+   "text": "After the battery is recharged, the rectifier/charger unit maintains the battery at full float charge until the next operation under input power failure.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "After the battery is recharged, the rectifier/charger unit maintains the battery at full float charge until the next operation under input power failure."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.6-a-s5",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.6",
+   "text": "Battery charger is capable of providing equalizing charge to the battery.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Battery charger is capable of providing equalizing charge to the battery."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.6-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.6",
+   "text": "Second step current limiting: The rectifier/charger unit is also to have a second-step battery current limit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Second step current limiting: The rectifier/charger unit is also to have a second-step battery current limit."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.6-b-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.6",
+   "text": "Provide a separately adjustable second-step current limit that is adjustable from 0 percent to 20 percent of the maximum discharge current with initial setting at [1][10][_____] percent.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "Provide a separately adjustable second-step current limit that is adjustable from 0 percent to 20 percent of the maximum discharge current with initial setting at [1][10][_____] percent."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.6-b-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.6",
+   "text": "The second-step current-limit circuit is activated by a dry contact signal from the generator set controls and it will prevent normal rate battery recharging until utility power is restored.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 35,
+     "quote": "The second-step current-limit circuit is activated by a dry contact signal from the generator set controls and it will prevent normal rate battery recharging until utility power is restored.",
+     "continues_to_page": 36
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.7-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.7",
+   "text": "Rectifier/charger unit must minimize ripple current and voltage supplied to the battery; the ripple voltage into the battery is not to exceed 1 percent RMS of the float voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Rectifier/charger unit must minimize ripple current and voltage supplied to the battery; the ripple voltage into the battery is not to exceed 1 percent RMS of the float voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.7-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.7",
+   "text": "Ensure the AC ripple voltage of the rectifier DC output does not exceed 0.5 percent of the float voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Ensure the AC ripple voltage of the rectifier DC output does not exceed 0.5 percent of the float voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.8-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.8",
+   "text": "Provide a manual means at the rectifier/charger unit that allows for adjusting the dc voltage for battery equalization in order to provide voltage within plus 10 percent of nominal float voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Provide a manual means at the rectifier/charger unit that allows for adjusting the dc voltage for battery equalization in order to provide voltage within plus 10 percent of nominal float voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.9-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.9",
+   "text": "Provide the module or external battery system with a dc protective device to isolate the module from the battery system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Provide the module or external battery system with a dc protective device to isolate the module from the battery system."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.9-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.9",
+   "text": "Provide the protective device with a provision for locking in the \"off\" position.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Provide the protective device with a provision for locking in the \"off\" position."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.10-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.10",
+   "text": "Equalize charge timer is to provide an equalizing charge automatically to the battery after a 30 second or longer utility outage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Equalize charge timer is to provide an equalizing charge automatically to the battery after a 30 second or longer utility outage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.10-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.10",
+   "text": "The equalize charging time is to be adjustable form 0-72 hours.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "The equalize charging time is to be adjustable form 0-72 hours."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.2.2.10-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.2.2.10",
+   "text": "Provide a manual override for the automatic equalize circuit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Provide a manual override for the automatic equalize circuit."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.3",
+   "text": "Provide a solid-state inverter with sinusoidal output deriving its power from the dc bus (rectifier or battery source) and providing ac power within specified limits to the critical load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Provide a solid-state inverter with sinusoidal output deriving its power from the dc bus (rectifier or battery source) and providing ac power within specified limits to the critical load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.3",
+   "text": "Provide an output converter that constantly develops the UPS output voltage waveform by converting the dc voltage to ac voltage through a set of semiconductor power converters.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 36,
+     "quote": "Provide an output converter that constantly develops the UPS output voltage waveform by converting the dc voltage to ac voltage through a set of semiconductor power converters.",
+     "continues_to_page": 37
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.3",
+   "text": "[ Include a bypass phase synchronization window adjustment to optimize compatibility with local engine-generator-set power source.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 37,
+     "quote": "[ Include a bypass phase synchronization window adjustment to optimize compatibility with local engine-generator-set power source."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.3.1",
+   "text": "Provide an inverter that is able to sustain an overload as specified across its output terminals.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 37,
+     "quote": "Provide an inverter that is able to sustain an overload as specified across its output terminals."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.3.1",
+   "text": "If the bypass source is not available and the overload/fault condition continues, the inverter must current limit for a designated amount of time that is determined by the manufacturer and then shut down to protect the internal components.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 37,
+     "quote": "If the bypass source is not available and the overload/fault condition continues, the inverter must current limit for a designated amount of time that is determined by the manufacturer and then shut down to protect the internal components."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3.1-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.3.1",
+   "text": "Provide the output inverter with overload capabilities that allows steady state overload conditions of up to 150 percent of system capacity to be sustained by for 30 seconds in normal and battery operation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 37,
+     "quote": "Provide the output inverter with overload capabilities that allows steady state overload conditions of up to 150 percent of system capacity to be sustained by for 30 seconds in normal and battery operation."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.3.2",
+   "text": "Provide an output protective device that is capable of opening on an applied control signal and has the proper frame size and trip rating to supply overload current as specified.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 37,
+     "quote": "Provide an output protective device that is capable of opening on an applied control signal and has the proper frame size and trip rating to supply overload current as specified."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.3.2",
+   "text": "Provide the external output protective device with provision for locking in the \"off\" position.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 37,
+     "quote": "Provide the external output protective device with provision for locking in the \"off\" position."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.3.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.3.3",
+   "text": "The inverter output transformer is[ harmonic mitigating transformer type][ or][ capable of handling up to [K-13][_____] nonlinear loads in accordance with IEEE C57.110].[ Provide a transformer that meets the requirements for Department of Energy CSL-3.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 38,
+     "quote": "The inverter output transformer is[ harmonic mitigating transformer type][ or][ capable of handling up to [K-13][_____] nonlinear loads in accordance with IEEE C57.110].[ Provide a transformer that meets the requirements for Department of Energy CSL-3.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.4",
+   "text": "Provide the UPS module with built-in self-protection against undervoltage, overvoltage, overcurrent and surges introduced on the ac input source and/or the bypass source.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 38,
+     "quote": "Provide the UPS module with built-in self-protection against undervoltage, overvoltage, overcurrent and surges introduced on the ac input source and/or the bypass source."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.4-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.4",
+   "text": "Provide the UPS with built-in self-protection against overvoltage and voltage surges introduced at the output terminals by paralleled sources, load switching, or circuit breaker operation in the critical load distribution system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 38,
+     "quote": "Provide the UPS with built-in self-protection against overvoltage and voltage surges introduced at the output terminals by paralleled sources, load switching, or circuit breaker operation in the critical load distribution system."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.5",
+   "text": "Provide the UPS module with the ability to be self-protected against overcurrent, sudden changes in output load and short circuits at the output terminals.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 38,
+     "quote": "Provide the UPS module with the ability to be self-protected against overcurrent, sudden changes in output load and short circuits at the output terminals."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.5-s2",
+   "section": "26 33 53",
+   "paragraph": "2.5.5",
+   "text": "Provide the UPS module with output reverse power detection which causes the module to be disconnected from the critical load bus when output reverse power is present.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 38,
+     "quote": "Provide the UPS module with output reverse power detection which causes the module to be disconnected from the critical load bus when output reverse power is present."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.5-s3",
+   "section": "26 33 53",
+   "paragraph": "2.5.5",
+   "text": "Provide the UPS module with built-in protection against permanent damage to itself and the connected load for predictable types of failure within itself and the connected load.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 38,
+     "quote": "Provide the UPS module with built-in protection against permanent damage to itself and the connected load for predictable types of failure within itself and the connected load."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.6-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.6",
+   "text": "Provide the inverter with monitoring and controls circuits to protect the battery system from damage due to excessive discharge.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 38,
+     "quote": "Provide the inverter with monitoring and controls circuits to protect the battery system from damage due to excessive discharge."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.5.7-s1",
+   "section": "26 33 53",
+   "paragraph": "2.5.7",
+   "text": "Provide each inverter in the UPS system with fault sensing and static isolation as well as an output protective device, to remove a faulted module from the system without affecting the critical load bus beyond the stated limits.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 38,
+     "quote": "Provide each inverter in the UPS system with fault sensing and static isolation as well as an output protective device, to remove a faulted module from the system without affecting the critical load bus beyond the stated limits.",
+     "continues_to_page": 39
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6",
+   "text": "Provide the control logic with an automatic transfer circuit that senses the status of the inverter logic signals and alarm conditions and provides an uninterrupted transfer of the load to the static bypass ac power source, without exceeding the transient limits specified herein, during times when maintenance is required, when a malfunction occurs in the UPS or when an external overload condition occurs.[ The power section of the static bypass transfer circuit consists of a plug-in type assembly to facilitate maintenance.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 39,
+     "quote": "Provide the control logic with an automatic transfer circuit that senses the status of the inverter logic signals and alarm conditions and provides an uninterrupted transfer of the load to the static bypass ac power source, without exceeding the transient limits specified herein, during times when maintenance is required, when a malfunction occurs in the UPS or when an external overload condition occurs.[ The power section of the static bypass transfer circuit consists of a plug-in type assembly to facilitate maintenance.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6-s2",
+   "section": "26 33 53",
+   "paragraph": "2.6",
+   "text": "Provide the static bypass transfer circuit with the following features:",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 39,
+     "quote": "Provide the static bypass transfer circuit with the following features:"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.1",
+   "text": "Provide a static bypass switch with a continuous duty rating of at least 100 percent of the UPS output rating.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 39,
+     "quote": "Provide a static bypass switch with a continuous duty rating of at least 100 percent of the UPS output rating."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.6.1",
+   "text": "Provide a static bypass transfer circuit as an integral part of the UPS that consists of a static switch, made up of two reverse-paralleled SCRs (silicon-controlled rectifiers) per phase conductor, and a bypass protective device, made up of a [circuit breaker][circuit breaker and fuses].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 39,
+     "quote": "Provide a static bypass transfer circuit as an integral part of the UPS that consists of a static switch, made up of two reverse-paralleled SCRs (silicon-controlled rectifiers) per phase conductor, and a bypass protective device, made up of a [circuit breaker][circuit breaker and fuses]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.1-s3",
+   "section": "26 33 53",
+   "paragraph": "2.6.1",
+   "text": "Provide a static switch that is of a modular design.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 39,
+     "quote": "Provide a static switch that is of a modular design."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.2-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.2",
+   "text": "Inverter load exceeds unit's rating.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Inverter load exceeds unit's rating."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.2-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.2",
+   "text": "Battery protection period is expired and bypass is available.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Battery protection period is expired and bypass is available."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.2-d-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.2",
+   "text": "Inverter output undervoltage or overvoltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Inverter output undervoltage or overvoltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.3",
+   "text": "If an overload occurs and the UPS inverter output is not synchronized to the bypass ac power source, the UPS inverter output current-limits for 200 milliseconds minimum.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "If an overload occurs and the UPS inverter output is not synchronized to the bypass ac power source, the UPS inverter output current-limits for 200 milliseconds minimum."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.3-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.3",
+   "text": "Bypass voltage greater than plus or minus 10 percent from the UPS rated output voltage.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Bypass voltage greater than plus or minus 10 percent from the UPS rated output voltage."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.3-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.3",
+   "text": "Bypass frequency greater than plus or minus 0.5 Hz from the UPS rated output frequency.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Bypass frequency greater than plus or minus 0.5 Hz from the UPS rated output frequency."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.3-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.3",
+   "text": "Phase differential of ac bypass voltage to UPS output voltage greater than plus or minus 3 degrees.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Phase differential of ac bypass voltage to UPS output voltage greater than plus or minus 3 degrees."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.4",
+   "text": "It must be possible to make a manually-initiated static transfer from the system status and control panel by turning the UPS inverter off or by initiating it through the UPS display interface.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "It must be possible to make a manually-initiated static transfer from the system status and control panel by turning the UPS inverter off or by initiating it through the UPS display interface."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.5",
+   "text": "Provide the ability to allow 1 to 3 transfers within any one-hour period to prevent cyclical transfers caused by overloads.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Provide the ability to allow 1 to 3 transfers within any one-hour period to prevent cyclical transfers caused by overloads."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.6-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.6",
+   "text": "Provide control logic circuitry with the means of making a forced or reverse transfer of the static bypass transfer circuit on an interrupted basis.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Provide control logic circuitry with the means of making a forced or reverse transfer of the static bypass transfer circuit on an interrupted basis."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.6-s2",
+   "section": "26 33 53",
+   "paragraph": "2.6.6",
+   "text": "Minimum interruption is 200 milliseconds when the UPS inverter is not synchronized to the bypass ac power source.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 40,
+     "quote": "Minimum interruption is 200 milliseconds when the UPS inverter is not synchronized to the bypass ac power source."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.7-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.7",
+   "text": "1000 percent of UPS output rating for one cycle.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 41,
+     "quote": "1000 percent of UPS output rating for one cycle."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.7-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.7",
+   "text": "125 percent of UPS output rating for 1 minute.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 41,
+     "quote": "125 percent of UPS output rating for 1 minute."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.7-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.7",
+   "text": "110 percent of UPS output continuously.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 41,
+     "quote": "110 percent of UPS output continuously."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.8-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.8",
+   "text": "Incorporate into the static bypass circuit back-feed protection per UL 1778.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 41,
+     "quote": "Incorporate into the static bypass circuit back-feed protection per UL 1778."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.6.9-s1",
+   "section": "26 33 53",
+   "paragraph": "2.6.9",
+   "text": "[Equip the device with auxiliary contacts and provisions for padlocking in either the \"on\" or \"off\" position.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 41,
+     "quote": "[Equip the device with auxiliary contacts and provisions for padlocking in either the \"on\" or \"off\" position.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.7.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.7.1",
+   "text": "Provide a maintenance bypass switch or arrangement of switch devices [in a matching NEMA 250, type 1 cabinet adjacent to the UPS cabinet][in a wall-mounted NEMA 250, type 1 enclosure][in a free-standing floor-mounted NEMA 250, type 1 enclosure].[ Provide a maintenance bypass enclosure configured as indicated.][ Provide a [two][three][four]switch maintenance bypass enclosure.][ Provide a two switch maintenance bypass with an input switch for each module.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 42,
+     "quote": "Provide a maintenance bypass switch or arrangement of switch devices [in a matching NEMA 250, type 1 cabinet adjacent to the UPS cabinet][in a wall-mounted NEMA 250, type 1 enclosure][in a free-standing floor-mounted NEMA 250, type 1 enclosure].[ Provide a maintenance bypass enclosure configured as indicated.][ Provide a [two][three][four]switch maintenance bypass enclosure.][ Provide a two switch maintenance bypass with an input switch for each module.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.7.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.7.2",
+   "text": "Provide auxiliary contacts for the purpose of relaying status information of each circuit breaker/switch actuator to the UPS and static bypass.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 42,
+     "quote": "Provide auxiliary contacts for the purpose of relaying status information of each circuit breaker/switch actuator to the UPS and static bypass."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.7.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.7.4",
+   "text": "Provide a load bank protective device that allows the UPS system to be tested using a portable load bank.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 42,
+     "quote": "Provide a load bank protective device that allows the UPS system to be tested using a portable load bank."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.7.4-s2",
+   "section": "26 33 53",
+   "paragraph": "2.7.4",
+   "text": "Provide a [full system load bank][partial system load bank] sized at[_____].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 42,
+     "quote": "Provide a [full system load bank][partial system load bank] sized at[_____]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.7.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.7.5",
+   "text": "The maintenance bypass cabinet contains [a voltage matching transformer][an isolation transformer] as required to match the output voltage requirements.Ensure the transformer and UPS are phase matched.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 43,
+     "quote": "The maintenance bypass cabinet contains [a voltage matching transformer][an isolation transformer] as required to match the output voltage requirements.Ensure the transformer and UPS are phase matched."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8",
+   "text": "[ Provide the UPS module with a microprocessor-controlled display unit located on the hinged door on the front of the system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 43,
+     "quote": "[ Provide the UPS module with a microprocessor-controlled display unit located on the hinged door on the front of the system."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8-s2",
+   "section": "26 33 53",
+   "paragraph": "2.8",
+   "text": "Provide a LCD color alphanumeric display that uses a touchscreen to access the various system information.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 43,
+     "quote": "Provide a LCD color alphanumeric display that uses a touchscreen to access the various system information."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8-s3",
+   "section": "26 33 53",
+   "paragraph": "2.8",
+   "text": "Provide a menu driven graphical user interface for browsing the screens.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 43,
+     "quote": "Provide a menu driven graphical user interface for browsing the screens."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8-s4",
+   "section": "26 33 53",
+   "paragraph": "2.8",
+   "text": "Provide redundant power supplies, each having a separate AC and DC input and output for the logic power for the control modules.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 43,
+     "quote": "Provide redundant power supplies, each having a separate AC and DC input and output for the logic power for the control modules."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8-s5",
+   "section": "26 33 53",
+   "paragraph": "2.8",
+   "text": "Provide a microprocessor-controlled display unit with alphanumeric display with back or side lighting.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 43,
+     "quote": "Provide a microprocessor-controlled display unit with alphanumeric display with back or side lighting."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8-s6",
+   "section": "26 33 53",
+   "paragraph": "2.8",
+   "text": "Provide a menu driven graphical user interface for browsing the screens.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 43,
+     "quote": "Provide a menu driven graphical user interface for browsing the screens."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.1-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.1",
+   "text": "Input voltage, phase-to-phase (all three phases).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Input voltage, phase-to-phase (all three phases)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.1-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.1",
+   "text": "Input current, all three phases.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Input current, all three phases."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.1-d-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.1",
+   "text": "Bypass voltage, phase-to-phase and phase-to-neutral (all three phases).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Bypass voltage, phase-to-phase and phase-to-neutral (all three phases)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.1-h-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.1",
+   "text": "Output voltage, phase-to-phase and phase-to-neutral (all three phases).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Output voltage, phase-to-phase and phase-to-neutral (all three phases)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.1-i-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.1",
+   "text": "Output current, all three phases.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Output current, all three phases."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.1-l-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.1",
+   "text": "Maintenance bypass voltage, phase-to-phase and phase-to-ground (all three phases) [",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Maintenance bypass voltage, phase-to-phase and phase-to-ground (all three phases) ["
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.1-m-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.1",
+   "text": "Output kilowatts or kilovoltamps. ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Output kilowatts or kilovoltamps. ]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.1-n-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.1",
+   "text": "Bypass voltage, phase-to-phase and phase-to-ground (all three phases).]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Bypass voltage, phase-to-phase and phase-to-ground (all three phases).]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.1.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.1.2",
+   "text": "Display alphanumeric parameters based on true RMS metering with 2 percent accuracy at full scale(minimum 4 significant digits) at the display panel.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Display alphanumeric parameters based on true RMS metering with 2 percent accuracy at full scale(minimum 4 significant digits) at the display panel."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Provide a module or equivalent features via touchscreen with the following controls:",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Provide a module or equivalent features via touchscreen with the following controls:"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Display or set the date and time.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Display or set the date and time."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Adjust setpoints on various alarms.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Adjust setpoints on various alarms."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-e-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Battery protective device trip pushbutton[, with guard].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Battery protective device trip pushbutton[, with guard]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-f-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Emergency off pushbutton, with guard.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Emergency off pushbutton, with guard."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-f-s2",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Provide a hard-wired pushbutton even if touchscreen system is provided.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Provide a hard-wired pushbutton even if touchscreen system is provided."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-g-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "DC voltage adjustment potentiometer, with locking guard or AC output voltage adjustment potentiometer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "DC voltage adjustment potentiometer, with locking guard or AC output voltage adjustment potentiometer."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-g-s2",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Provide potentiometer that is accessible only by authorized personnel.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 44,
+     "quote": "Provide potentiometer that is accessible only by authorized personnel.",
+     "continues_to_page": 45
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-i-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Transfer load to and from static bypass circuit.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Transfer load to and from static bypass circuit."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-j-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Display control pushbuttons: up, down, select.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Display control pushbuttons: up, down, select."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-l-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Module input protective device trip pushbutton.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Module input protective device trip pushbutton."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.2-m-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.2",
+   "text": "Module output protective device trip pushbutton.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Module output protective device trip pushbutton.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Provide the module with indicators for the following alarm items.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Provide the module with indicators for the following alarm items."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Provide a processor that time-date stamps each event.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Provide a processor that time-date stamps each event."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Input ac power source failure.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Input ac power source failure."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Input power out of tolerance.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Input power out of tolerance."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-k-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Blower fan failure or overtemperature.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 45,
+     "quote": "Blower fan failure or overtemperature."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-t-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "External shutdown (Remote Emergency Power Off) activated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 46,
+     "quote": "External shutdown (Remote Emergency Power Off) activated."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-x-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Critical load on static bypass.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 46,
+     "quote": "Critical load on static bypass."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-y-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Static bypass transfer switch disabled/failure.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 46,
+     "quote": "Static bypass transfer switch disabled/failure."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-z-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Bypass source to inverter out of synchronization.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 46,
+     "quote": "Bypass source to inverter out of synchronization."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-z-s2",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Load no longer above alarm threshold.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 46,
+     "quote": "Load no longer above alarm threshold."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-z-s3",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Intelligent module inserted or removed.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 46,
+     "quote": "Intelligent module inserted or removed."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.3-z-s4",
+   "section": "26 33 53",
+   "paragraph": "2.8.3",
+   "text": "Redundant intelligent module installed and failed.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Redundant intelligent module installed and failed."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.4",
+   "text": "Provide an emergency off pushbutton with a protective cover.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Provide an emergency off pushbutton with a protective cover."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.5",
+   "text": "Provide a mimic panel in the format of a single-line diagram that graphically depicts whether the load is supplied from the inverter, bypass, or battery.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Provide a mimic panel in the format of a single-line diagram that graphically depicts whether the load is supplied from the inverter, bypass, or battery."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.5-s2",
+   "section": "26 33 53",
+   "paragraph": "2.8.5",
+   "text": "Provide on status on the following:",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Provide on status on the following:"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.5-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.8.5",
+   "text": "Module one-line, one per UPS module.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Module one-line, one per UPS module."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.5-a-s2",
+   "section": "26 33 53",
+   "paragraph": "2.8.5",
+   "text": "UPS output protective device status, one for closed (red), one for open (green), and one for withdrawn (amber).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "UPS output protective device status, one for closed (red), one for open (green), and one for withdrawn (amber)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.5-a-s3",
+   "section": "26 33 53",
+   "paragraph": "2.8.5",
+   "text": "Static bypass protective device status, one for closed (red), one for open (green), and one for withdrawn (amber).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Static bypass protective device status, one for closed (red), one for open (green), and one for withdrawn (amber)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.5-a-s4",
+   "section": "26 33 53",
+   "paragraph": "2.8.5",
+   "text": "Static switch status, one for connected (red), and one for disconnected (green).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Static switch status, one for connected (red), and one for disconnected (green)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.5-a-s5",
+   "section": "26 33 53",
+   "paragraph": "2.8.5",
+   "text": "Status on the AC input circuit breaker, battery circuit breaker, and inverter circuit breaker.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Status on the AC input circuit breaker, battery circuit breaker, and inverter circuit breaker."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.8.5-a-s6",
+   "section": "26 33 53",
+   "paragraph": "2.8.5",
+   "text": "Connected (red) and disconnected (green).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Connected (red) and disconnected (green)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.9.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.9.1",
+   "text": "Provide the multi-module UPS system with a separate control cabinet for system output that contains; bus bar connections to collect the output from each module, the static switch and its bypass breaker, the UPS system output protective device, and the UPS output switchgear.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 47,
+     "quote": "Provide the multi-module UPS system with a separate control cabinet for system output that contains; bus bar connections to collect the output from each module, the static switch and its bypass breaker, the UPS system output protective device, and the UPS output switchgear."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.9.2.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.9.2.1",
+   "text": "[The main protective device and the load bank protective device are interlocked to prevent both being closed at the same time. ]The maintenance bypass protective device is interlocked with the UPS system output protective device and the static bypass switch.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 48,
+     "quote": "[The main protective device and the load bank protective device are interlocked to prevent both being closed at the same time. ]The maintenance bypass protective device is interlocked with the UPS system output protective device and the static bypass switch."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.9.2.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.9.2.1",
+   "text": "Once the maintenance bypass protective device is closed, the UPS output switchgear main protective device is capable of opening to isolate the critical loads from the UPS output.[ The load bank protective device as well as the UPS system output protective device are then capable of closing to permit load bank testing.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 48,
+     "quote": "Once the maintenance bypass protective device is closed, the UPS output switchgear main protective device is capable of opening to isolate the critical loads from the UPS output.[ The load bank protective device as well as the UPS system output protective device are then capable of closing to permit load bank testing.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.9.2.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.9.2.2",
+   "text": "Provide the UPS output switchgear in accordance with Section[26 23 00 LOW-VOLTAGE SWITCHGEAR][26 13 13 METAL-CLAD SWITCHGEAR]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 48,
+     "quote": "Provide the UPS output switchgear in accordance with Section[26 23 00 LOW-VOLTAGE SWITCHGEAR][26 13 13 METAL-CLAD SWITCHGEAR]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.10-s1",
+   "section": "26 33 53",
+   "paragraph": "2.10",
+   "text": "Provide control logic with status indicators for trouble-shooting the control circuits.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 48,
+     "quote": "Provide control logic with status indicators for trouble-shooting the control circuits."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.11-s1",
+   "section": "26 33 53",
+   "paragraph": "2.11",
+   "text": "Provide a remote monitoring panel to monitor system status.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 49,
+     "quote": "Provide a remote monitoring panel to monitor system status."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.11.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.11.1",
+   "text": "Provide indicators for the following (minimum):",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 49,
+     "quote": "Provide indicators for the following (minimum):"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.11.1-g-s1",
+   "section": "26 33 53",
+   "paragraph": "2.11.1",
+   "text": "New alarm (to alert the operator that a second summary alarm condition has occurred).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 49,
+     "quote": "New alarm (to alert the operator that a second summary alarm condition has occurred)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12-s1",
+   "section": "26 33 53",
+   "paragraph": "2.12",
+   "text": "Provide an [RS 232][Internet Protocol (IP)][RS 485] communications and data acquisition port.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 49,
+     "quote": "Provide an [RS 232][Internet Protocol (IP)][RS 485] communications and data acquisition port."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.12",
+   "text": "Provide the following Form C contacts for remote indication:",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 49,
+     "quote": "Provide the following Form C contacts for remote indication:"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12-a.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.12",
+   "text": "UPS off (maintenance bypass closed).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "UPS off (maintenance bypass closed)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.12",
+   "text": "Provide four spare Form C contacts rated at 120V, 0.5A.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "Provide four spare Form C contacts rated at 120V, 0.5A."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.12",
+   "text": "Provide a SNMP (Simple Network Management Protocol) adapter to communicate UPS monitoring via a network or direct connection to [a personal computer (PC)][MODBUS][BACnet].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "Provide a SNMP (Simple Network Management Protocol) adapter to communicate UPS monitoring via a network or direct connection to [a personal computer (PC)][MODBUS][BACnet]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12-c-s2",
+   "section": "26 33 53",
+   "paragraph": "2.12",
+   "text": "See Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS, for additional requirements.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "See Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS, for additional requirements."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12-d-s1",
+   "section": "26 33 53",
+   "paragraph": "2.12",
+   "text": "Provide a standard Web Browser adapter to remotely view and monitor UPS functions over the Internet.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "Provide a standard Web Browser adapter to remotely view and monitor UPS functions over the Internet."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12-d-s2",
+   "section": "26 33 53",
+   "paragraph": "2.12",
+   "text": "See Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS, for additional requirements. ] Provide communication ports and contacts that are capable of simultaneous communication.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "See Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS, for additional requirements. ] Provide communication ports and contacts that are capable of simultaneous communication."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.12.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.12.1",
+   "text": "Provide normally open contacts to signal when power is supplied to the UPS from engine generators or alternate source.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "Provide normally open contacts to signal when power is supplied to the UPS from engine generators or alternate source."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.13.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.13.1",
+   "text": "Provide redundancy that ensures failure of one fan or associated circuit breaker does not cause an overheat condition.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "Provide redundancy that ensures failure of one fan or associated circuit breaker does not cause an overheat condition."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.13.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.13.1",
+   "text": "Cooling air is to enter the lower front of the cabinets and exhaust at the [top][rear].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "Cooling air is to enter the lower front of the cabinets and exhaust at the [top][rear]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.13.1-s3",
+   "section": "26 33 53",
+   "paragraph": "2.13.1",
+   "text": "Provide visual and audible alarms on the control panel that indicate blower power failure.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "Provide visual and audible alarms on the control panel that indicate blower power failure."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.13.1-s4",
+   "section": "26 33 53",
+   "paragraph": "2.13.1",
+   "text": "Provide replaceable filters on air inlets, which may be located on the inside of the cabinet doors and are easily accessible for replacement.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 50,
+     "quote": "Provide replaceable filters on air inlets, which may be located on the inside of the cabinet doors and are easily accessible for replacement."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.13.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.13.2",
+   "text": "Provide a blower power source that is internally derived from the [output side] [input and output sides] of UPS module, with automatic transfer arrangement.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 51,
+     "quote": "Provide a blower power source that is internally derived from the [output side] [input and output sides] of UPS module, with automatic transfer arrangement."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.13.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.13.3",
+   "text": "Provide temperature sensors to monitor the air temperature.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 51,
+     "quote": "Provide temperature sensors to monitor the air temperature."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.13.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.13.3",
+   "text": "Provide a sensor or sensors to monitor the temperature of rectifier and inverter heat sinks.[ Provide separate sensors to monitor the transformer temperature.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 51,
+     "quote": "Provide a sensor or sensors to monitor the temperature of rectifier and inverter heat sinks.[ Provide separate sensors to monitor the transformer temperature.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.13.3-s3",
+   "section": "26 33 53",
+   "paragraph": "2.13.3",
+   "text": "Provide critical equipment over-temperature indication that starts a timer that shuts down the UPS system if the temperature does not return below the setpoint level recommended by the UPS manufacturer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 51,
+     "quote": "Provide critical equipment over-temperature indication that starts a timer that shuts down the UPS system if the temperature does not return below the setpoint level recommended by the UPS manufacturer."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Battery system contains the battery cells, [cabinets,][racks,] battery disconnect, [and battery monitor].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 52,
+     "quote": "Battery system contains the battery cells, [cabinets,][racks,] battery disconnect, [and battery monitor]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide a storage battery with sufficient ampere-hour rating to maintain UPS output at full capacity for the specified duration for each UPS module.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 52,
+     "quote": "Provide a storage battery with sufficient ampere-hour rating to maintain UPS output at full capacity for the specified duration for each UPS module."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-s3",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide a battery that is heavy-duty, industrial design suitable for UPS service.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 52,
+     "quote": "Provide a battery that is heavy-duty, industrial design suitable for UPS service."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-s4",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide the cells with flame arrestor vents, intercell connectors and cables, cell-lifting straps, cell-numbering sets, and terminal grease.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 52,
+     "quote": "Provide the cells with flame arrestor vents, intercell connectors and cables, cell-lifting straps, cell-numbering sets, and terminal grease."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-s5",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide cell and connector hardware that is the type of stainless steel capable of resisting corrosion from the electrolyte used.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 52,
+     "quote": "Provide cell and connector hardware that is the type of stainless steel capable of resisting corrosion from the electrolyte used.",
+     "continues_to_page": 53
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-a-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide a [lead calcium][pure lead] battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for [10][20] years.[ Battery is factory assembled in an isolated compartment of the UPS cabinet complete with battery disconnect switch.][ Battery is factory assembled in a separate matching cabinet, complete with battery disconnect switch.]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide a [lead calcium][pure lead] battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for [10][20] years.[ Battery is factory assembled in an isolated compartment of the UPS cabinet complete with battery disconnect switch.][ Battery is factory assembled in a separate matching cabinet, complete with battery disconnect switch.]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-b-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide a [lead calcium][_____] battery that is of the wet cell (flooded) type.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide a [lead calcium][_____] battery that is of the wet cell (flooded) type."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-b-s2",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide heavy-duty industrial units in styrene acrylonitrile containers suitable for rack mounting.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide heavy-duty industrial units in styrene acrylonitrile containers suitable for rack mounting."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-b-s3",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Assembly includes battery disconnect switch, hydrometer syringe, and thermometer with specific gravity-correction scales.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Assembly includes battery disconnect switch, hydrometer syringe, and thermometer with specific gravity-correction scales."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.1-c-s2",
+   "section": "26 33 53",
+   "paragraph": "2.14.1",
+   "text": "Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules. ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules. ]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.2",
+   "text": "Furnish the battery pack assembly in a battery cabinet matching the UPS cabinet.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Furnish the battery pack assembly in a battery cabinet matching the UPS cabinet."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.2-s2",
+   "section": "26 33 53",
+   "paragraph": "2.14.2",
+   "text": "Provide an external wiring interface through the bottom or top of the assembly.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide an external wiring interface through the bottom or top of the assembly."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.2-s3",
+   "section": "26 33 53",
+   "paragraph": "2.14.2",
+   "text": "Provide a high temperature alarm that annunciates detection of high temperature within the battery cabinet.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide a high temperature alarm that annunciates detection of high temperature within the battery cabinet."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.3-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.3",
+   "text": "Provide a suitable number of [two-tier][three-tier] racks to fit the room layout shown for the number of batteries provided.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide a suitable number of [two-tier][three-tier] racks to fit the room layout shown for the number of batteries provided."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.3-s2",
+   "section": "26 33 53",
+   "paragraph": "2.14.3",
+   "text": "Provide a steel battery rack that is protected with electrolyte-resistant paint.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide a steel battery rack that is protected with electrolyte-resistant paint."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.3-s3",
+   "section": "26 33 53",
+   "paragraph": "2.14.3",
+   "text": "Provide each rack with a complete set with bus bars to accommodate cables from UPS module.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide each rack with a complete set with bus bars to accommodate cables from UPS module."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.3-s4",
+   "section": "26 33 53",
+   "paragraph": "2.14.3",
+   "text": "Provide bus bar connectors for battery-to-battery connections and high-flex multi-stranded copper cable (ASTM B173 stranding class H) with proper cable supports for connecting top row of batteries to bottom row of batteries at rack ends.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 53,
+     "quote": "Provide bus bar connectors for battery-to-battery connections and high-flex multi-stranded copper cable (ASTM B173 stranding class H) with proper cable supports for connecting top row of batteries to bottom row of batteries at rack ends."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.4-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.4",
+   "text": "Provide acid-resistant transparent cell-terminal covers not exceeding 1.83 meters 6 feet in length and with vent holes drilled on top where needed.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 54,
+     "quote": "Provide acid-resistant transparent cell-terminal covers not exceeding 1.83 meters 6 feet in length and with vent holes drilled on top where needed."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.5-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.5",
+   "text": "Provide each battery string with a [circuit breaker][ or ][fused disconnect switch] provided in a NEMA 250, type 1 enclosure, finished with acid-resistant paint and located in line with the assembly.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 54,
+     "quote": "Provide each battery string with a [circuit breaker][ or ][fused disconnect switch] provided in a NEMA 250, type 1 enclosure, finished with acid-resistant paint and located in line with the assembly."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.5-s2",
+   "section": "26 33 53",
+   "paragraph": "2.14.5",
+   "text": "Provide each switch with line side and load side bus bars for connection to battery cells.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 54,
+     "quote": "Provide each switch with line side and load side bus bars for connection to battery cells."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.5-s3",
+   "section": "26 33 53",
+   "paragraph": "2.14.5",
+   "text": "Rate each switch [500][_____] V dc, [ampere rating per manufacturer][_____ amperes], 3-pole with interrupting rating as required by system capacity, and provide an external operator that is lockable in the \"off\" position.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 54,
+     "quote": "Rate each switch [500][_____] V dc, [ampere rating per manufacturer][_____ amperes], 3-pole with interrupting rating as required by system capacity, and provide an external operator that is lockable in the \"off\" position."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.5-s4",
+   "section": "26 33 53",
+   "paragraph": "2.14.5",
+   "text": "[Provide either a wall mounted disconnect or a cabinet mounted disconnecting means for cabinet mounted batteries.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 54,
+     "quote": "[Provide either a wall mounted disconnect or a cabinet mounted disconnecting means for cabinet mounted batteries."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.6-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.6",
+   "text": "Provide battery enclosures that house draw-out battery cartridges.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 54,
+     "quote": "Provide battery enclosures that house draw-out battery cartridges."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.7-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.7",
+   "text": "Provide a seismic-restraint design for the battery [racks][cabinets], assemblies, subassemblies, and components to include fasteners, supports, mounting and anchorage devises [that conforms to UFC 3-301-01, Section 13 48 73, SEISMIC CONTROL FOR MISCELLANEOUS EQUIPMENT and to Section 26 05 48, SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT][ as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 54,
+     "quote": "Provide a seismic-restraint design for the battery [racks][cabinets], assemblies, subassemblies, and components to include fasteners, supports, mounting and anchorage devises [that conforms to UFC 3-301-01, Section 13 48 73, SEISMIC CONTROL FOR MISCELLANEOUS EQUIPMENT and to Section 26 05 48, SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT][ as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.8-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.8",
+   "text": "Provide a battery monitor for each battery [string in the system][battery module].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 55,
+     "quote": "Provide a battery monitor for each battery [string in the system][battery module]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.8-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.8",
+   "text": "Minimum of 120 days activity history.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 55,
+     "quote": "Minimum of 120 days activity history."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.8-f-s1",
+   "section": "26 33 53",
+   "paragraph": "2.14.8",
+   "text": "Provide a battery temperature sensing unit to automatically reduce the float charge in response to increases in battery temperature.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 55,
+     "quote": "Provide a battery temperature sensing unit to automatically reduce the float charge in response to increases in battery temperature."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.8-f-s2",
+   "section": "26 33 53",
+   "paragraph": "2.14.8",
+   "text": "Set the response per the manufacturer's requirements.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 55,
+     "quote": "Set the response per the manufacturer's requirements."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.8-f-s3",
+   "section": "26 33 53",
+   "paragraph": "2.14.8",
+   "text": "Monitor is to only indicate when the temperature compensation circuit is active.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 55,
+     "quote": "Monitor is to only indicate when the temperature compensation circuit is active."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.14.8-f-s4",
+   "section": "26 33 53",
+   "paragraph": "2.14.8",
+   "text": "Provide a remote monitoring panel. ] The monitor is to record the total accumulated discharge minutes and accumulated battery system discharge kW hours.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 55,
+     "quote": "Provide a remote monitoring panel. ] The monitor is to record the total accumulated discharge minutes and accumulated battery system discharge kW hours."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.15-s1",
+   "section": "26 33 53",
+   "paragraph": "2.15",
+   "text": "The system is to collect and retain (minimum of 50 events) the following information for each discharge cycle:",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 55,
+     "quote": "The system is to collect and retain (minimum of 50 events) the following information for each discharge cycle:"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.15-c-s1",
+   "section": "26 33 53",
+   "paragraph": "2.15",
+   "text": "[ d. kW carried by batteries at the start of the event. ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 55,
+     "quote": "[ d. kW carried by batteries at the start of the event. ]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.16-s1",
+   "section": "26 33 53",
+   "paragraph": "2.16",
+   "text": "Provide a hydrogen gas monitoring system to monitor the hydrogen levels in the room.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 56,
+     "quote": "Provide a hydrogen gas monitoring system to monitor the hydrogen levels in the room."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.16-s2",
+   "section": "26 33 53",
+   "paragraph": "2.16",
+   "text": "The system is to consist of a [remote monitoring panel, ]hydrogen sensor and monitor/control panel.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 56,
+     "quote": "The system is to consist of a [remote monitoring panel, ]hydrogen sensor and monitor/control panel."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.16-s3",
+   "section": "26 33 53",
+   "paragraph": "2.16",
+   "text": "Provide a single gas detector/sensor located to be located [near the UPS batteries][as shown].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 56,
+     "quote": "Provide a single gas detector/sensor located to be located [near the UPS batteries][as shown]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.16-s4",
+   "section": "26 33 53",
+   "paragraph": "2.16",
+   "text": "When a sensor detects hydrogen gas at a level of 1 percent, the system is to initiate an exhaust fan operation and provide a warning on the control panel[ and remote monitoring panel].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 56,
+     "quote": "When a sensor detects hydrogen gas at a level of 1 percent, the system is to initiate an exhaust fan operation and provide a warning on the control panel[ and remote monitoring panel]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.16-s5",
+   "section": "26 33 53",
+   "paragraph": "2.16",
+   "text": "When a sensor detects hydrogen gas at a level of 2 percent, the system is to initiate an audible alarm and provide an alarm on the control panel[ and remote monitoring panel].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 56,
+     "quote": "When a sensor detects hydrogen gas at a level of 2 percent, the system is to initiate an audible alarm and provide an alarm on the control panel[ and remote monitoring panel]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17-s1",
+   "section": "26 33 53",
+   "paragraph": "2.17",
+   "text": "Factory load test the UPS module as an independent assembly with 3-phase ac input power and with battery power for a minimum of 8 hours, with meter readings taken every 30 minutes.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 56,
+     "quote": "Factory load test the UPS module as an independent assembly with 3-phase ac input power and with battery power for a minimum of 8 hours, with meter readings taken every 30 minutes."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17-s2",
+   "section": "26 33 53",
+   "paragraph": "2.17",
+   "text": "Submit a detailed description of proposed factory test and field test procedures, including proposed dates and steps outlining each test, how it is to be performed, what it accomplishes, and its duration, not later than [1][_____] months prior to the date of each test.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 56,
+     "quote": "Submit a detailed description of proposed factory test and field test procedures, including proposed dates and steps outlining each test, how it is to be performed, what it accomplishes, and its duration, not later than [1][_____] months prior to the date of each test."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17-s3",
+   "section": "26 33 53",
+   "paragraph": "2.17",
+   "text": "Notify the Government in writing at least 2 weeks before testing.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Notify the Government in writing at least 2 weeks before testing."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17-s4",
+   "section": "26 33 53",
+   "paragraph": "2.17",
+   "text": "Perform such work prior to notifying the Government that the system is ready for testing.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Perform such work prior to notifying the Government that the system is ready for testing."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17-s5",
+   "section": "26 33 53",
+   "paragraph": "2.17",
+   "text": "Perform factory tests during normal business hours.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Perform factory tests during normal business hours."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17-s6",
+   "section": "26 33 53",
+   "paragraph": "2.17",
+   "text": "Interconnect and test the system for an additional 8 hours to ensure proper wiring and performance.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Interconnect and test the system for an additional 8 hours to ensure proper wiring and performance."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17-s7",
+   "section": "26 33 53",
+   "paragraph": "2.17",
+   "text": "Submit factory and field test reports in booklet form tabulating factory and field tests and measurements performed, upon completion and testing of the installed system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Submit factory and field test reports in booklet form tabulating factory and field tests and measurements performed, upon completion and testing of the installed system."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17.1-s1",
+   "section": "26 33 53",
+   "paragraph": "2.17.1",
+   "text": "These tests consist of 50 percent to 100 percent load changes, manual transfer, manual retransfer, low dc bus initiated transfer and low ac output bus transfer.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "These tests consist of 50 percent to 100 percent load changes, manual transfer, manual retransfer, low dc bus initiated transfer and low ac output bus transfer."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17.1-s2",
+   "section": "26 33 53",
+   "paragraph": "2.17.1",
+   "text": "Use a recording instrument equipped with an event marker.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Use a recording instrument equipped with an event marker."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.17.2-s1",
+   "section": "26 33 53",
+   "paragraph": "2.17.2",
+   "text": "Perform testing for efficiency at zero output up to 100 percent of stated kW output in 25 percent steps with battery fully charged and floating on the dc bus, with nominal input voltage, and with module connected to represent actual operating conditions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Perform testing for efficiency at zero output up to 100 percent of stated kW output in 25 percent steps with battery fully charged and floating on the dc bus, with nominal input voltage, and with module connected to represent actual operating conditions."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1-s1",
+   "section": "26 33 53",
+   "paragraph": "3.1",
+   "text": "Conform electrical installations to NFPA 70, and to requirements specified herein.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Conform electrical installations to NFPA 70, and to requirements specified herein."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1-s2",
+   "section": "26 33 53",
+   "paragraph": "3.1",
+   "text": "Provide new equipment and materials unless indicated or specified otherwise.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Provide new equipment and materials unless indicated or specified otherwise."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1.1-s1",
+   "section": "26 33 53",
+   "paragraph": "3.1.1",
+   "text": "Install UPS control wiring in individual separate rigid steel conduits, unless connections are made between side by side matching cabinets of the UPS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 57,
+     "quote": "Install UPS control wiring in individual separate rigid steel conduits, unless connections are made between side by side matching cabinets of the UPS."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1.2.1-s1",
+   "section": "26 33 53",
+   "paragraph": "3.1.2.1",
+   "text": "Provide a grounding conductor that is separate from the electrical system neutral conductor in feeder and branch circuits.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 58,
+     "quote": "Provide a grounding conductor that is separate from the electrical system neutral conductor in feeder and branch circuits."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1.2.1-s2",
+   "section": "26 33 53",
+   "paragraph": "3.1.2.1",
+   "text": "Ground battery racks and battery breaker cabinets with a separate equipment grounding conductor to the UPS cabinet.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 58,
+     "quote": "Ground battery racks and battery breaker cabinets with a separate equipment grounding conductor to the UPS cabinet."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1.5-s1",
+   "section": "26 33 53",
+   "paragraph": "3.1.5",
+   "text": "Provide seismic details[ in accordance with[ Section 13 48 73, SEISMIC CONTROL FOR MISCELLANEOUS EQUIPMENT][ and to][ Section 26 05 48, SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT]][ as indicated].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 58,
+     "quote": "Provide seismic details[ in accordance with[ Section 13 48 73, SEISMIC CONTROL FOR MISCELLANEOUS EQUIPMENT][ and to][ Section 26 05 48, SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT]][ as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1.7-s1",
+   "section": "26 33 53",
+   "paragraph": "3.1.7",
+   "text": "Conform battery rack installation to the manufacturer's instructions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 59,
+     "quote": "Conform battery rack installation to the manufacturer's instructions."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1.8-s1",
+   "section": "26 33 53",
+   "paragraph": "3.1.8",
+   "text": "Conform battery cabinet installation to the manufacturer's instructions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 59,
+     "quote": "Conform battery cabinet installation to the manufacturer's instructions."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.1.9-s1",
+   "section": "26 33 53",
+   "paragraph": "3.1.9",
+   "text": "Conform battery installation to the manufacturer's instructions.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 59,
+     "quote": "Conform battery installation to the manufacturer's instructions."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2",
+   "text": "Provide instruction for activity personnel by the UPS technical representative as specified in paragraph DEMONSTRATION.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 59,
+     "quote": "Provide instruction for activity personnel by the UPS technical representative as specified in paragraph DEMONSTRATION."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.1-q-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.1",
+   "text": "Provide IEEE 450 battery installation certification. ]",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 61,
+     "quote": "Provide IEEE 450 battery installation certification. ]"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.2-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.2",
+   "text": "Perform acceptance checks in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections, performed in accordance with NETA ATS.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 61,
+     "quote": "Perform acceptance checks in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections, performed in accordance with NETA ATS."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.2-a.6-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.2",
+   "text": "Test all electrical and mechanical interlock systems for correct operation and sequencing.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 61,
+     "quote": "Test all electrical and mechanical interlock systems for correct operation and sequencing."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.2-a-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.2",
+   "text": "Use a low-resistance ohmmeter.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 61,
+     "quote": "Use a low-resistance ohmmeter."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.2-c-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.2",
+   "text": "Perform thermographic survey.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 61,
+     "quote": "Perform thermographic survey."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.2-a-s2",
+   "section": "26 33 53",
+   "paragraph": "3.2.2",
+   "text": "Use a low-resistance ohmmeter.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Use a low-resistance ohmmeter."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.2-c-s2",
+   "section": "26 33 53",
+   "paragraph": "3.2.2",
+   "text": "Perform thermographic survey.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Perform thermographic survey."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3",
+   "text": "Provide equipment, test instruments, power, load bank, materials and labor required for tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Provide equipment, test instruments, power, load bank, materials and labor required for tests."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3-s2",
+   "section": "26 33 53",
+   "paragraph": "3.2.3",
+   "text": "Perform tests in accordance with the manufacturer's recommendations and include the following electrical tests.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Perform tests in accordance with the manufacturer's recommendations and include the following electrical tests."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-a.1-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Test static transfer from inverter to bypass and back.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Test static transfer from inverter to bypass and back."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-a.1-s2",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Use normal load, if possible.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Use normal load, if possible."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-a.2-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Test dc undervoltage trip level on inverter input breaker/relay.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Test dc undervoltage trip level on inverter input breaker/relay."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-a.3-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Test alarm circuits.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Test alarm circuits."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-a.5-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Perform electrical tests for UPS system breakers.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Perform electrical tests for UPS system breakers."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-a.6-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Test valuves",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 62,
+     "quote": "Test valuves"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-a-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Provide variable load banks sized to the full kW load of system to facilitate startup under load conditions, and to conduct load tests described above.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 63,
+     "quote": "Provide variable load banks sized to the full kW load of system to facilitate startup under load conditions, and to conduct load tests described above."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-b-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Provide an additional full load burn-in period of 24 continuous hours for the installed system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 63,
+     "quote": "Provide an additional full load burn-in period of 24 continuous hours for the installed system."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-b-s2",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Perform the following tests during the burn-in period:",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 63,
+     "quote": "Perform the following tests during the burn-in period:"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-b.1-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Switching must take place [in even intervals throughout the burn in period][in __ hour intervals].",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 64,
+     "quote": "Switching must take place [in even intervals throughout the burn in period][in __ hour intervals]."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.1-b.4-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.1",
+   "text": "Furnish a high-speed dual trace oscillograph to monitor ten or more cycles of the above tests at the ON and OFF transitions and two typical steady-state periods, one shortly after the load is energized (at 30 to 60 seconds) and one after operation has stabilized (at 8 to 10 minutes).",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 64,
+     "quote": "Furnish a high-speed dual trace oscillograph to monitor ten or more cycles of the above tests at the ON and OFF transitions and two typical steady-state periods, one shortly after the load is energized (at 30 to 60 seconds) and one after operation has stabilized (at 8 to 10 minutes)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.2-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.2",
+   "text": "Test UPS to observe operation with generator service.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 64,
+     "quote": "Test UPS to observe operation with generator service."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.3-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.3",
+   "text": "Furnish all labor, material and test equipment necessary to conduct performance test under the direction of UPS technical representative.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 65,
+     "quote": "Furnish all labor, material and test equipment necessary to conduct performance test under the direction of UPS technical representative."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.2.3.3-a-s1",
+   "section": "26 33 53",
+   "paragraph": "3.2.3.3",
+   "text": "Install a calibrated voltmeter across the battery terminals to measure voltage, and provide current transformers to measure the current from each string.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 65,
+     "quote": "Install a calibrated voltmeter across the battery terminals to measure voltage, and provide current transformers to measure the current from each string."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.3.1-s1",
+   "section": "26 33 53",
+   "paragraph": "3.3.1",
+   "text": "Furnish the services of competent instructors to give full instruction to designated Government personnel in the adjustment, operation, and maintenance of the specified systems and equipment, including pertinent safety requirements as required.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 65,
+     "quote": "Furnish the services of competent instructors to give full instruction to designated Government personnel in the adjustment, operation, and maintenance of the specified systems and equipment, including pertinent safety requirements as required."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.3.1-s2",
+   "section": "26 33 53",
+   "paragraph": "3.3.1",
+   "text": "Provide instruction during the first regular work week after the equipment or system has been accepted and turned over to the Government for regular operation.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 65,
+     "quote": "Provide instruction during the first regular work week after the equipment or system has been accepted and turned over to the Government for regular operation."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.3.1-s3",
+   "section": "26 33 53",
+   "paragraph": "3.3.1",
+   "text": "Provide [8][_____] hours of instruction for [_____] personnel.[ When more than 4 man-days of instruction are specified, use approximately half of the time for classroom instruction.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 65,
+     "quote": "Provide [8][_____] hours of instruction for [_____] personnel.[ When more than 4 man-days of instruction are specified, use approximately half of the time for classroom instruction."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.3.1-s4",
+   "section": "26 33 53",
+   "paragraph": "3.3.1",
+   "text": "Use other time for instruction with equipment or system.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 65,
+     "quote": "Use other time for instruction with equipment or system."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-3.5-s1",
+   "section": "26 33 53",
+   "paragraph": "3.5",
+   "text": "Provide number, location, and letter designation of nameplates as indicated.",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 66,
+     "quote": "Provide number, location, and letter designation of nameplates as indicated."
+    }
+   ]
+  }
+ ]
+}

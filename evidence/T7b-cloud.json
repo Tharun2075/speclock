@@ -1,0 +1,230 @@
+{
+ "set": "heldout2",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9491,
+  "extraction_precision": 0.8932,
+  "compliance_accuracy": 0.8722,
+  "deviation_recall": 1.0,
+  "deviation_precision": 0.7692,
+  "deviation_flagged": 13,
+  "deviation_flagged_true": 10,
+  "deviation_flagged_on_gold_rows": 10,
+  "deviation_gold": 10,
+  "compliance_rows": 38,
+  "accuracy_by_status": {
+   "complies": {
+    "gold": 19,
+    "right": 19,
+    "accuracy": 1.0
+   },
+   "deviates": {
+    "gold": 10,
+    "right": 10,
+    "accuracy": 1.0
+   },
+   "unsure": {
+    "gold": 4,
+    "right": 0,
+    "accuracy": 0.0
+   },
+   "missing": {
+    "gold": 5,
+    "right": 4,
+    "accuracy": 0.8
+   }
+  },
+  "wrong_but_confident": 0,
+  "unsure": 4,
+  "not_returned": 1,
+  "bid_trap_recall": 1.0,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 360,
+   "sources_valid": 328,
+   "rate": 0.9111
+  }
+ },
+ "cost": {
+  "tokens": 93752,
+  "usd": 0.48707199999999995,
+  "seconds": 129.1
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 60,
+    "pred": 58,
+    "pred_on_labelled_pages": 58,
+    "recall": 0.9333,
+    "precision": 0.9655
+   },
+   {
+    "gold": 57,
+    "pred": 67,
+    "pred_on_labelled_pages": 67,
+    "recall": 0.9649,
+    "precision": 0.8209
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 10,
+    "accuracy": 0.9,
+    "right": 9,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 5
+     },
+     "deviates": {
+      "gold": 3,
+      "right": 3
+     },
+     "unsure": {
+      "gold": 1,
+      "right": 0
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 9,
+    "accuracy": 0.8889,
+    "right": 8,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 2,
+    "deviation_caught": 2,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 5
+     },
+     "deviates": {
+      "gold": 2,
+      "right": 2
+     },
+     "unsure": {
+      "gold": 1,
+      "right": 0
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 9,
+    "accuracy": 1.0,
+    "right": 9,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 5,
+      "right": 5
+     },
+     "deviates": {
+      "gold": 3,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 10,
+    "accuracy": 0.7,
+    "right": 7,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 1,
+    "deviation_gold": 2,
+    "deviation_caught": 2,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 4,
+      "right": 4
+     },
+     "unsure": {
+      "gold": 2,
+      "right": 0
+     },
+     "deviates": {
+      "gold": 2,
+      "right": 2
+     },
+     "missing": {
+      "gold": 2,
+      "right": 1
+     }
+    },
+    "misses": [
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "Certification by the manufacturer that the panelboards conform to the requirements of the "
+     }
+    ]
+   }
+  ],
+  "bids": [
+   {
+    "traps": 8,
+    "caught": 8,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   }
+  ]
+ }
+}

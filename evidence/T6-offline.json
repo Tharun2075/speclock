@@ -1,0 +1,329 @@
+{
+ "set": "seeded",
+ "mode": "offline",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.8755,
+  "extraction_precision": 0.7197,
+  "compliance_accuracy": 0.7591,
+  "deviation_recall": 0.7391,
+  "wrong_but_confident": 6,
+  "unsure": 5,
+  "not_returned": 2,
+  "bid_trap_recall": 1.0,
+  "bid_controls": {
+   "n": 1,
+   "true_negative": 1,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 4665,
+   "sources_valid": 4573,
+   "rate": 0.9803
+  }
+ },
+ "cost": {
+  "tokens": 1357342,
+  "usd": 0.0,
+  "seconds": 11614.6
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 376,
+    "pred": 729,
+    "pred_on_labelled_pages": 532,
+    "recall": 0.8218,
+    "precision": 0.6767
+   },
+   {
+    "gold": 362,
+    "pred": 512,
+    "pred_on_labelled_pages": 334,
+    "recall": 0.9254,
+    "precision": 0.8683
+   },
+   {
+    "gold": 406,
+    "pred": 779,
+    "pred_on_labelled_pages": 583,
+    "recall": 0.8793,
+    "precision": 0.6141
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 10,
+    "accuracy": 0.7,
+    "right": 7,
+    "wrong": 2,
+    "wrong_but_confident": 1,
+    "unsure": 0,
+    "not_returned": 1,
+    "deviation_gold": 4,
+    "deviation_caught": 3,
+    "deviation_recall": 0.75,
+    "deviation_predicted": 10,
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 23 00-2.2.2.3-r9",
+      "reason": "model judgement without field breakdown (The submittal does not mention switchgear certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.)",
+      "gold_text": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\"",
+      "gold_quote": "Type 1B",
+      "pred_quote": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure."
+     },
+     {
+      "want": "missing",
+      "got": "deviates",
+      "id": "26 23 00-2.2.2.4-r6",
+      "reason": "ground bus size: requires minimum 6.35 mm by 50.8 mm one-quarter by 2 inch, submittal states Insulating barriers are NEMA LI 1 Type GPO-3, 6.35 mm 0.25 inch thi",
+      "gold_text": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertica",
+      "gold_quote": "",
+      "pred_quote": "d. Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vert"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "IEEE C37.13."
+     }
+    ]
+   },
+   {
+    "gold": 11,
+    "accuracy": 0.8182,
+    "right": 9,
+    "wrong": 2,
+    "wrong_but_confident": 1,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 8,
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 23 00-2.2.2.1-r7",
+      "reason": "the submittal does not address this requirement (The submittal does not state the material as required.)",
+      "gold_text": "Enclosure: [ outdoor] NEMA ICS 6 Type [3R][1][_____][as indicated][fabricated entirely of ",
+      "gold_quote": "Enclosure is NEMA ICS 6 Type 3R, outdoor.",
+      "pred_quote": "Enclosure: [ outdoor] NEMA ICS 6 Type [3R][1][_____][as indicated][fabricated entirely of "
+     },
+     {
+      "want": "missing",
+      "got": "complies",
+      "id": "26 23 00-2.2.1-r19",
+      "reason": "infrared viewing window Components are UL listed; the complete assembly is not UL listed as a unit. meets UL recognized component (The submittal states that com",
+      "gold_text": "The infrared viewing window must be a UL recognized component.",
+      "gold_quote": "",
+      "pred_quote": "The infrared viewing window must be a UL recognized component."
+     }
+    ]
+   },
+   {
+    "gold": 10,
+    "accuracy": 0.5,
+    "right": 5,
+    "wrong": 3,
+    "wrong_but_confident": 3,
+    "unsure": 1,
+    "not_returned": 1,
+    "deviation_gold": 3,
+    "deviation_caught": 1,
+    "deviation_recall": 0.3333,
+    "deviation_predicted": 6,
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 33 53-2.14.3-r6",
+      "reason": "cable type high-flex multi-stranded copper cable (ASTM B173 stranding class H) meets high-flex multi-stranded copper cable (ASTM B173 stranding class H); not st",
+      "gold_text": "Provide a UPS system that conforms to UL 1778 and consists of UPS module, battery system, ",
+      "gold_quote": "The UPS system conforms to UL 924 and consists of module, battery, and bypass.",
+      "pred_quote": "Provide bus bar connectors for battery-to-battery connections and high-flex multi-stranded"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "26 33 53-2.3.2-r2",
+      "reason": "FCC compliance: requires FCC Part 15, Subclass B, Class A, submittal states FCC Part 15, Class A (The submittal states 'FCC Part 15, Class A' instead of 'FCC Pa",
+      "gold_text": "Provide a UPS that complies with and is labeled compliant, with FCC Part 15, Subclass B, C",
+      "gold_quote": "FCC Part 15, Class A",
+      "pred_quote": "Provide a UPS that complies with and is labeled compliant, with FCC Part 15, Subclass B, C"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 33 53-2.3.3-r4",
+      "reason": "model said complies but no submittal quote could be found on the cited page",
+      "gold_text": "Provide control cabling that is at least No. 16 AWG extra-flexible stranded copper.",
+      "gold_quote": "Note 1: Control cabling is No. 18 AWG stranded copper.",
+      "pred_quote": "Provide control cabling that is at least No. 16 AWG extra-flexible stranded copper."
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "26 33 53-2.3.9-r2",
+      "reason": "instruction plates: requires warnings and cautions, submittal states Nameplates Melamine, 3 mm, white with black core (The submittal mentions nameplates but doe",
+      "gold_text": "Provide nameplates that are made of melamine plastic, 3 mm 0.125 inch thick, white with [b",
+      "gold_quote": "Melamine, 3 mm, white with black core",
+      "pred_quote": "Provide UPS with instruction plates including warnings and cautions, suitably located, and"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "Provide nameplates that are at least 25 by 65 mm 1.0 by 2.5 inches with a minimum letterin"
+     }
+    ]
+   },
+   {
+    "gold": 10,
+    "accuracy": 0.9,
+    "right": 9,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 3,
+    "deviation_recall": 0.75,
+    "deviation_predicted": 12,
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 33 53-2.4.6-r2",
+      "reason": "volts line-to-line 480 volts line-to-line meets 208, 240, 480, [_____] (The submittal states that the output is 480 volts line-to-line, which is one of the opti",
+      "gold_text": "Voltage [208][240][480][_____] volts line-to-line.",
+      "gold_quote": "208 volts line-to-line",
+      "pred_quote": "Voltage [208][240][480][_____] volts line-to-line."
+     }
+    ]
+   },
+   {
+    "gold": 11,
+    "accuracy": 1.0,
+    "right": 11,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 21,
+    "misses": []
+   },
+   {
+    "gold": 11,
+    "accuracy": 0.6364,
+    "right": 7,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 2,
+    "deviation_recall": 0.5,
+    "deviation_predicted": 13,
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 64 26-2.5.3-r7",
+      "reason": "model said complies but no submittal quote could be found on the cited page",
+      "gold_text": "Rigid grooved mechanical connections may only be used in serviceable aboveground locations",
+      "gold_quote": "Rigid grooved connections are used where the medium does not exceed 120 degrees C.",
+      "pred_quote": "Rigid grooved mechanical connections may only be used in serviceable aboveground locations"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 64 26-2.2.2.3-r2",
+      "reason": "model said complies but no submittal quote could be found on the cited page",
+      "gold_text": "Welded valves and pipe connections (both butt-welds and socket-welds types) must conform t",
+      "gold_quote": "Welded valves and pipe connections conform to ASME B31.9.",
+      "pred_quote": "Welded valves and pipe connections (both butt-welds and socket-welds types) must conform t"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 64 26-2.6.7-r2",
+      "reason": "submittal addresses the item but does not state pressure_rating",
+      "gold_text": "Copper tubing of sizes larger than 100 mm 4 inches must have brazed joints.",
+      "gold_quote": "Soldered joints",
+      "pred_quote": "Provide copper alloy or cast-iron body with copper alloy plugs, suitable for 125 psig wate"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 64 26-2.5.2-r4",
+      "reason": "model said complies but no submittal quote could be found on the cited page",
+      "gold_text": "Cast copper alloy solder-joint pressure fittings, including unions and flanges, must confo",
+      "gold_quote": "ASME B16.18",
+      "pred_quote": "Cast copper alloy solder-joint pressure fittings, including unions and flanges, must confo"
+     }
+    ]
+   }
+  ],
+  "bids": [
+   {
+    "traps": 2,
+    "caught": 2,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   },
+   {
+    "traps": 2,
+    "caught": 2,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   },
+   {
+    "traps": 2,
+    "caught": 2,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   },
+   {
+    "traps": 3,
+    "caught": 3,
+    "controls": 1,
+    "control_tn": 1,
+    "control_fp": 0,
+    "recall": 1.0
+   }
+  ]
+ },
+ "thresholds": {
+  "extraction_recall": {
+   "value": 0.8755,
+   "min": 0.9,
+   "pass": false
+  },
+  "compliance_accuracy": {
+   "value": 0.7591,
+   "min": 0.85,
+   "pass": false
+  },
+  "deviation_recall": {
+   "value": 0.7391,
+   "min": 0.9,
+   "pass": false
+  },
+  "bid_trap_recall": {
+   "value": 1.0,
+   "min": 0.9,
+   "pass": true
+  }
+ }
+}

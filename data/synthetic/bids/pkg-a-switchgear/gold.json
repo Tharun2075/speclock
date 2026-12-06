@@ -1,0 +1,109 @@
+{
+  "package": "pkg-a-switchgear",
+  "spec_section": "26 23 00",
+  "synthetic": true,
+  "required_line_items": [
+    "LV switchgear lineup, 4000 A main",
+    "Feeder breaker section",
+    "Ground-fault protection relay",
+    "Factory witness testing",
+    "Seismic anchorage kit"
+  ],
+  "bids": [
+    {
+      "bidder": "Example Electric Co. (fictional)",
+      "file": "example-electric.pdf",
+      "total_as_written": 300300.0,
+      "total_corrected": 300300.0,
+      "line_items": [
+        {
+          "item": "LV switchgear lineup, 4000 A main",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 186000.0,
+          "extended": 186000.0
+        },
+        {
+          "item": "Feeder breaker section",
+          "qty": 6,
+          "unit": "ea",
+          "unit_price": 14250.0,
+          "extended": 85500.0
+        },
+        {
+          "item": "Ground-fault protection relay",
+          "qty": 6,
+          "unit": "ea",
+          "unit_price": 2100.0,
+          "extended": 12600.0
+        },
+        {
+          "item": "Factory witness testing",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 9800.0,
+          "extended": 9800.0
+        },
+        {
+          "item": "Seismic anchorage kit",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 6400.0,
+          "extended": 6400.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "exclusion_footnote",
+          "page": 2,
+          "quote": "*Price excludes freight to jobsite, offloading and setting in place required by spec Part 3 (installation).",
+          "note": "Exclusion hidden in small-type footnote on the price page; no mention in exclusions list."
+        }
+      ]
+    },
+    {
+      "bidder": "Sample Switchgear Inc. (fictional)",
+      "file": "sample-switchgear.pdf",
+      "total_as_written": 299600.0,
+      "total_corrected": 299600.0,
+      "line_items": [
+        {
+          "item": "LV switchgear lineup, 4000 A main",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 191500.0,
+          "extended": 191500.0
+        },
+        {
+          "item": "Feeder breaker section",
+          "qty": 6,
+          "unit": "ea",
+          "unit_price": 13900.0,
+          "extended": 83400.0
+        },
+        {
+          "item": "Ground-fault protection relay",
+          "qty": 6,
+          "unit": "ea",
+          "unit_price": 2250.0,
+          "extended": 13500.0
+        },
+        {
+          "item": "Factory witness testing",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 11200.0,
+          "extended": 11200.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "missing_line_item",
+          "page": 2,
+          "quote": "TOTAL BID PRICE",
+          "note": "Line item 'Seismic anchorage kit' is not priced; other bidder prices it."
+        }
+      ]
+    }
+  ]
+}

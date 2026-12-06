@@ -1,0 +1,426 @@
+{
+ "run": "run1",
+ "arms": {
+  "v1": {
+   "tp": 81,
+   "flags": 124,
+   "dev_gold": 157,
+   "surfaced": 122,
+   "reported": 4128,
+   "unsure_handoff": 490,
+   "wbc_complies": 15,
+   "wbc_all": 20,
+   "citation_failures": 0,
+   "strict_recall": 0.5159,
+   "recall_wilson": [
+    0.4383100594091828,
+    0.5927764529538398
+   ],
+   "strict_precision": 0.6532,
+   "precision_wilson": [
+    0.5659906749151983,
+    0.7312524912104633
+   ],
+   "surfaced_recall": 0.7771,
+   "surfaced_wilson": [
+    0.7057905908216338,
+    0.8351147242949597
+   ],
+   "handoff_rate": 0.1187,
+   "per_trap": {
+    "set4:table-vs-text": {
+     "gold": 8,
+     "tp": 7,
+     "surfaced": 8
+    },
+    "set4:footnote": {
+     "gold": 8,
+     "tp": 2,
+     "surfaced": 8
+    },
+    "set4:unit": {
+     "gold": 8,
+     "tp": 1,
+     "surfaced": 4
+    },
+    "set4:min-max": {
+     "gold": 8,
+     "tp": 6,
+     "surfaced": 8
+    },
+    "set4:none": {
+     "gold": 8,
+     "tp": 5,
+     "surfaced": 7
+    },
+    "set5:min_max": {
+     "gold": 11,
+     "tp": 9,
+     "surfaced": 11
+    },
+    "set5:footnote": {
+     "gold": 9,
+     "tp": 4,
+     "surfaced": 9
+    },
+    "set5:table_vs_text": {
+     "gold": 10,
+     "tp": 5,
+     "surfaced": 8
+    },
+    "set5:plain": {
+     "gold": 7,
+     "tp": 5,
+     "surfaced": 6
+    },
+    "set5:unit": {
+     "gold": 10,
+     "tp": 9,
+     "surfaced": 10
+    },
+    "set6:min_max": {
+     "gold": 13,
+     "tp": 7,
+     "surfaced": 8
+    },
+    "set6:unit": {
+     "gold": 14,
+     "tp": 5,
+     "surfaced": 9
+    },
+    "set6:footnote": {
+     "gold": 13,
+     "tp": 6,
+     "surfaced": 9
+    },
+    "set6:table_vs_text": {
+     "gold": 14,
+     "tp": 6,
+     "surfaced": 11
+    },
+    "set6:plain": {
+     "gold": 16,
+     "tp": 4,
+     "surfaced": 6
+    }
+   }
+  },
+  "A": {
+   "tp": 81,
+   "flags": 109,
+   "dev_gold": 157,
+   "surfaced": 122,
+   "reported": 4090,
+   "unsure_handoff": 498,
+   "wbc_complies": 14,
+   "wbc_all": 17,
+   "citation_failures": 0,
+   "strict_recall": 0.5159,
+   "recall_wilson": [
+    0.4383100594091828,
+    0.5927764529538398
+   ],
+   "strict_precision": 0.7431,
+   "precision_wilson": [
+    0.6538053226968862,
+    0.8158802035754525
+   ],
+   "surfaced_recall": 0.7771,
+   "surfaced_wilson": [
+    0.7057905908216338,
+    0.8351147242949597
+   ],
+   "handoff_rate": 0.1218,
+   "per_trap": {
+    "set4:table-vs-text": {
+     "gold": 8,
+     "tp": 7,
+     "surfaced": 8
+    },
+    "set4:footnote": {
+     "gold": 8,
+     "tp": 2,
+     "surfaced": 8
+    },
+    "set4:unit": {
+     "gold": 8,
+     "tp": 1,
+     "surfaced": 4
+    },
+    "set4:min-max": {
+     "gold": 8,
+     "tp": 6,
+     "surfaced": 8
+    },
+    "set4:none": {
+     "gold": 8,
+     "tp": 5,
+     "surfaced": 7
+    },
+    "set5:min_max": {
+     "gold": 11,
+     "tp": 9,
+     "surfaced": 11
+    },
+    "set5:footnote": {
+     "gold": 9,
+     "tp": 4,
+     "surfaced": 9
+    },
+    "set5:table_vs_text": {
+     "gold": 10,
+     "tp": 5,
+     "surfaced": 8
+    },
+    "set5:plain": {
+     "gold": 7,
+     "tp": 5,
+     "surfaced": 6
+    },
+    "set5:unit": {
+     "gold": 10,
+     "tp": 9,
+     "surfaced": 10
+    },
+    "set6:min_max": {
+     "gold": 13,
+     "tp": 7,
+     "surfaced": 8
+    },
+    "set6:unit": {
+     "gold": 14,
+     "tp": 5,
+     "surfaced": 9
+    },
+    "set6:footnote": {
+     "gold": 13,
+     "tp": 6,
+     "surfaced": 9
+    },
+    "set6:table_vs_text": {
+     "gold": 14,
+     "tp": 6,
+     "surfaced": 11
+    },
+    "set6:plain": {
+     "gold": 16,
+     "tp": 4,
+     "surfaced": 6
+    }
+   }
+  },
+  "B": {
+   "tp": 94,
+   "flags": 144,
+   "dev_gold": 157,
+   "surfaced": 123,
+   "reported": 4085,
+   "unsure_handoff": 443,
+   "wbc_complies": 14,
+   "wbc_all": 17,
+   "citation_failures": 0,
+   "strict_recall": 0.5987,
+   "recall_wilson": [
+    0.5205813236178631,
+    0.672155053032877
+   ],
+   "strict_precision": 0.6528,
+   "precision_wilson": [
+    0.5719628687044347,
+    0.7256532420465303
+   ],
+   "surfaced_recall": 0.7834,
+   "surfaced_wilson": [
+    0.7126547099654834,
+    0.8406852100963189
+   ],
+   "handoff_rate": 0.1084,
+   "per_trap": {
+    "set4:table-vs-text": {
+     "gold": 8,
+     "tp": 7,
+     "surfaced": 8
+    },
+    "set4:footnote": {
+     "gold": 8,
+     "tp": 3,
+     "surfaced": 8
+    },
+    "set4:unit": {
+     "gold": 8,
+     "tp": 2,
+     "surfaced": 4
+    },
+    "set4:min-max": {
+     "gold": 8,
+     "tp": 7,
+     "surfaced": 8
+    },
+    "set4:none": {
+     "gold": 8,
+     "tp": 7,
+     "surfaced": 7
+    },
+    "set5:min_max": {
+     "gold": 11,
+     "tp": 9,
+     "surfaced": 11
+    },
+    "set5:footnote": {
+     "gold": 9,
+     "tp": 5,
+     "surfaced": 9
+    },
+    "set5:table_vs_text": {
+     "gold": 10,
+     "tp": 5,
+     "surfaced": 8
+    },
+    "set5:plain": {
+     "gold": 7,
+     "tp": 5,
+     "surfaced": 6
+    },
+    "set5:unit": {
+     "gold": 10,
+     "tp": 9,
+     "surfaced": 10
+    },
+    "set6:min_max": {
+     "gold": 13,
+     "tp": 7,
+     "surfaced": 8
+    },
+    "set6:unit": {
+     "gold": 14,
+     "tp": 5,
+     "surfaced": 9
+    },
+    "set6:footnote": {
+     "gold": 13,
+     "tp": 9,
+     "surfaced": 9
+    },
+    "set6:table_vs_text": {
+     "gold": 14,
+     "tp": 8,
+     "surfaced": 11
+    },
+    "set6:plain": {
+     "gold": 16,
+     "tp": 6,
+     "surfaced": 7
+    }
+   }
+  }
+ },
+ "per_set": {
+  "v1-s4": {
+   "tp": 21,
+   "flags": 51,
+   "dev_gold": 40,
+   "surfaced": 35,
+   "reported": 3474,
+   "unsure_handoff": 392,
+   "wbc_complies": 1,
+   "wbc_all": 5,
+   "citation_failures": 0
+  },
+  "v1-s5": {
+   "tp": 32,
+   "flags": 35,
+   "dev_gold": 47,
+   "surfaced": 44,
+   "reported": 294,
+   "unsure_handoff": 41,
+   "wbc_complies": 2,
+   "wbc_all": 2,
+   "citation_failures": 0
+  },
+  "v1-s6": {
+   "tp": 28,
+   "flags": 38,
+   "dev_gold": 70,
+   "surfaced": 43,
+   "reported": 360,
+   "unsure_handoff": 57,
+   "wbc_complies": 12,
+   "wbc_all": 13,
+   "citation_failures": 0
+  },
+  "A-s4": {
+   "tp": 21,
+   "flags": 38,
+   "dev_gold": 40,
+   "surfaced": 35,
+   "reported": 3438,
+   "unsure_handoff": 398,
+   "wbc_complies": 1,
+   "wbc_all": 4,
+   "citation_failures": 0
+  },
+  "A-s5": {
+   "tp": 32,
+   "flags": 35,
+   "dev_gold": 47,
+   "surfaced": 44,
+   "reported": 294,
+   "unsure_handoff": 41,
+   "wbc_complies": 2,
+   "wbc_all": 2,
+   "citation_failures": 0
+  },
+  "A-s6": {
+   "tp": 28,
+   "flags": 36,
+   "dev_gold": 70,
+   "surfaced": 43,
+   "reported": 358,
+   "unsure_handoff": 59,
+   "wbc_complies": 11,
+   "wbc_all": 11,
+   "citation_failures": 0
+  },
+  "B-s4": {
+   "tp": 26,
+   "flags": 64,
+   "dev_gold": 40,
+   "surfaced": 35,
+   "reported": 3434,
+   "unsure_handoff": 359,
+   "wbc_complies": 1,
+   "wbc_all": 4,
+   "citation_failures": 0
+  },
+  "B-s5": {
+   "tp": 33,
+   "flags": 36,
+   "dev_gold": 47,
+   "surfaced": 44,
+   "reported": 293,
+   "unsure_handoff": 38,
+   "wbc_complies": 2,
+   "wbc_all": 2,
+   "citation_failures": 0
+  },
+  "B-s6": {
+   "tp": 35,
+   "flags": 44,
+   "dev_gold": 70,
+   "surfaced": 44,
+   "reported": 358,
+   "unsure_handoff": 46,
+   "wbc_complies": 11,
+   "wbc_all": 11,
+   "citation_failures": 0
+  }
+ },
+ "rule": {
+  "1_recall>=70_and_+10pts": false,
+  "2_precision>=85": false,
+  "3_surfaced>=95": false,
+  "4_zero_citation_failures": true,
+  "5_no_wbc_increase": true
+ },
+ "selected": "A"
+}

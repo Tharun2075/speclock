@@ -1,0 +1,3683 @@
+{
+ "set": "heldout9",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 1.0,
+  "extraction_precision": 0.9025,
+  "compliance_accuracy": 0.5517,
+  "deviation_recall": 0.4167,
+  "deviation_caught": 75,
+  "deviation_surfaced": 117,
+  "surfaced_deviation_recall": 0.65,
+  "deviation_precision": 0.8929,
+  "deviation_flagged": 84,
+  "deviation_flagged_true": 75,
+  "deviation_flagged_on_gold_rows": 77,
+  "deviation_gold": 180,
+  "compliance_rows": 600,
+  "accuracy_by_status": {
+   "complies": {
+    "gold": 350,
+    "right": 228,
+    "accuracy": 0.6514
+   },
+   "deviates": {
+    "gold": 180,
+    "right": 75,
+    "accuracy": 0.4167
+   },
+   "missing": {
+    "gold": 30,
+    "right": 28,
+    "accuracy": 0.9333
+   },
+   "not_applicable": {
+    "gold": 40,
+    "right": 0,
+    "accuracy": 0.0
+   }
+  },
+  "wrong_but_confident": 185,
+  "unsure": 78,
+  "not_returned": 4,
+  "bid_trap_recall": null,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 1377,
+   "sources_valid": 1377,
+   "rate": 1.0
+  }
+ },
+ "cost": {
+  "tokens": 751218,
+  "usd": 3.0914759999999997,
+  "seconds": 635.7
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 20,
+    "pred": 22,
+    "pred_on_labelled_pages": 22,
+    "recall": 1.0,
+    "precision": 0.9091
+   },
+   {
+    "gold": 20,
+    "pred": 24,
+    "pred_on_labelled_pages": 24,
+    "recall": 1.0,
+    "precision": 0.875
+   },
+   {
+    "gold": 20,
+    "pred": 22,
+    "pred_on_labelled_pages": 22,
+    "recall": 1.0,
+    "precision": 0.9091
+   },
+   {
+    "gold": 20,
+    "pred": 22,
+    "pred_on_labelled_pages": 22,
+    "recall": 1.0,
+    "precision": 0.9091
+   },
+   {
+    "gold": 20,
+    "pred": 23,
+    "pred_on_labelled_pages": 23,
+    "recall": 1.0,
+    "precision": 0.913
+   },
+   {
+    "gold": 20,
+    "pred": 23,
+    "pred_on_labelled_pages": 23,
+    "recall": 1.0,
+    "precision": 0.913
+   },
+   {
+    "gold": 20,
+    "pred": 22,
+    "pred_on_labelled_pages": 22,
+    "recall": 1.0,
+    "precision": 0.9091
+   },
+   {
+    "gold": 20,
+    "pred": 23,
+    "pred_on_labelled_pages": 23,
+    "recall": 1.0,
+    "precision": 0.8696
+   },
+   {
+    "gold": 20,
+    "pred": 22,
+    "pred_on_labelled_pages": 22,
+    "recall": 1.0,
+    "precision": 0.9091
+   },
+   {
+    "gold": 20,
+    "pred": 22,
+    "pred_on_labelled_pages": 22,
+    "recall": 1.0,
+    "precision": 0.9091
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 5,
+    "wrong_but_confident": 5,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 9,
+    "deviation_caught": 5,
+    "deviation_recall": 0.5556,
+    "deviation_surfaced": 9,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 9,
+      "right": 5
+     },
+     "deviates": {
+      "gold": 9,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 13 29-2.3-r2",
+      "reason": "alignment guard: the cited spec text does not show the required value 35, 48; the clause behind the verdict must be confirmed. Model said deviates: casing mater",
+      "gold_text": "casing material of ASTM A48 Class 35B cast iron",
+      "gold_quote": "volute casting of ASTM A48 Class 30 cast iron",
+      "pred_quote": "casing material of ASTM"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.5-r1",
+      "reason": "the submittal does not address this requirement (No flow capacity is given.)",
+      "gold_text": "capacity at the design point at least 320 gpm",
+      "gold_quote": "rated flow of 390 gpm",
+      "pred_quote": "Each pump shall provide capacity at the design point at least 320 gpm;"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 13 29-2.5-r3",
+      "reason": "alignment guard: the cited spec text does not show the required value 65; the clause behind the verdict must be confirmed. Model said deviates: power cable leng",
+      "gold_text": "power cable length not less than 50 ft",
+      "gold_quote": "power cable length of 55 ft",
+      "pred_quote": "power cable length not less than 50 ft;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.6-r1",
+      "reason": "the submittal does not address this requirement (No factory finish or salt-spray information in the submittal.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 750 hours",
+      "pred_quote": "Pumps shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 316 stainless steel",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 13 29-2.7-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 175; the clause behind the verdict must be confirmed. Model said deviates: pressure rating",
+      "gold_text": "casing and discharge connection pressure rating shall be not less than the maximum system ",
+      "gold_quote": "casing pressure rating of 170 psi",
+      "pred_quote": "The casing and discharge connection pressure rating shall be not less than the maximum sys"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL 778 listing is mentioned.)",
+      "gold_text": "pumps shall be listed to UL 778",
+      "gold_quote": "listed to UL 778",
+      "pred_quote": "Pumps shall be listed to UL 778."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "22 13 29-2.10-r1",
+      "reason": "model judgement without field breakdown (No guide rail is provided, so the requirement, which applies only where provided, does not apply.)",
+      "gold_text": "guide-rail pipe size shall be a minimum of 2.0 in.",
+      "gold_quote": "Pedestal (freestanding) base; no guide-rail system is furnished.",
+      "pred_quote": "Where a guide-rail system is provided, the guide-rail pipe size shall be a minimum of 2.0 "
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 13 29-2.11-r1",
+      "reason": "conflicting relay contact rating values in the submittal: 6.0 A, 4.0 A; required minimum 5.0 A",
+      "gold_text": "probe alarm relay contact rating shall be a minimum of 5.0 A",
+      "gold_quote": "4.0 A",
+      "pred_quote": "Where a seal-leak moisture probe is provided, the probe alarm relay contact rating shall b"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.65,
+    "right": 13,
+    "wrong": 3,
+    "wrong_but_confident": 3,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 2,
+    "deviation_recall": 0.5,
+    "deviation_surfaced": 2,
+    "surfaced_deviation_recall": 0.5,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 14,
+      "right": 10
+     },
+     "deviates": {
+      "gold": 4,
+      "right": 2
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "22 13 29-2.6-r1",
+      "reason": "evidence depends on a document that was not supplied: General Note 2 (required salt-spray hours)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 900 hours",
+      "pred_quote": "Pumps shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "22 13 29-2.6-r2",
+      "reason": "evidence depends on a document that was not supplied: General Note 3 (fastener corrosion-resistance requirement)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "22 13 29-2.7-r1",
+      "reason": "submittal addresses the item but does not state discharge connection pressure rating",
+      "gold_text": "casing and discharge connection pressure rating shall be not less than the maximum system ",
+      "gold_quote": "casing pressure rating of 175 psi",
+      "pred_quote": "The casing and discharge connection pressure rating shall be not less than the maximum sys"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "22 13 29-2.11-r1",
+      "reason": "submittal addresses the item but does not state relay contact rating",
+      "gold_text": "probe alarm relay contact rating shall be a minimum of 5.0 A",
+      "gold_quote": "No seal-leak moisture probe is furnished on this model.",
+      "pred_quote": "Where a seal-leak moisture probe is provided, the probe alarm relay contact rating shall b"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.12-r1",
+      "reason": "the submittal does not address this requirement (Hydraulic efficiency is not stated.)",
+      "gold_text": "Hydraulic efficiency at design point (%)",
+      "gold_quote": "79 %",
+      "pred_quote": "Hydraulic efficiency at design point (%) 64 minimum"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 13 29-2.12-r2",
+      "reason": "the submittal does not address this requirement (Noise level is not stated.)",
+      "gold_text": "Noise at 3 ft (dBA)",
+      "gold_quote": "76 dBA",
+      "pred_quote": "Noise at 3 ft (dBA) 78 maximum (a)"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 13 29-2.12-r3",
+      "reason": "the submittal does not address this requirement (Full-load current is not stated.)",
+      "gold_text": "Full-load current at selected voltage (A)",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "Full-load current at selected voltage (A) 11.5 maximum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.35,
+    "right": 7,
+    "wrong": 9,
+    "wrong_but_confident": 9,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 0,
+    "deviation_recall": 0.0,
+    "deviation_surfaced": 2,
+    "surfaced_deviation_recall": 0.4,
+    "deviation_predicted": 0,
+    "deviation_flagged_true": 0,
+    "deviation_flagged_on_gold_rows": 0,
+    "deviation_precision": null,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 12,
+      "right": 6
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 0
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.3-r1",
+      "reason": "the submittal does not address this requirement (Solids size not stated.)",
+      "gold_text": "spherical solids-passing size at least 3.00 in.",
+      "gold_quote": "solids passing capability of 3.75 in.",
+      "pred_quote": "Pumps shall have spherical solids-passing size at least 3.00 in.; casing material of ASTM"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 13 29-2.3-r2",
+      "reason": "alignment guard: the cited spec text does not show the required value 35, 48; the clause behind the verdict must be confirmed. Model said deviates: casing mater",
+      "gold_text": "casing material of ASTM A48 Class 35B cast iron",
+      "gold_quote": "volute casting of ASTM A48 Class 30 cast iron",
+      "pred_quote": "casing material of ASTM"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.3-r3",
+      "reason": "the submittal does not address this requirement (Flange size not stated.)",
+      "gold_text": "discharge flange size a minimum of 4 in.",
+      "gold_quote": "discharge flange of 5 in.",
+      "pred_quote": "A48 Class 35B cast iron; and discharge flange size a minimum of 4 in.."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.4-r2",
+      "reason": "the submittal does not address this requirement (Service factor not stated.)",
+      "gold_text": "service factor not less than 1.15",
+      "gold_quote": "service factor of 1.30",
+      "pred_quote": "service factor not less than 1.15; and stator"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.5-r1",
+      "reason": "the submittal does not address this requirement (No capacity given.)",
+      "gold_text": "capacity at the design point at least 320 gpm",
+      "gold_quote": "rated flow of 400 gpm",
+      "pred_quote": "Each pump shall provide capacity at the design point at least 320 gpm;"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 13 29-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal does not mention a factory finish or salt-spray resistance.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 700 hours",
+      "pred_quote": "Pumps shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 13 29-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about fasteners or exposed hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 304 stainless steel",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "22 13 29-2.7-r1",
+      "reason": "submittal addresses the item but does not state pressure rating",
+      "gold_text": "casing and discharge connection pressure rating shall be not less than the maximum system ",
+      "gold_quote": "casing pressure rating of 215 psi",
+      "pred_quote": "The casing and discharge connection pressure rating shall be not less than the maximum sys"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 13 29-2.8-r1",
+      "reason": "the submittal does not address this requirement (The submittal gives no power supply information. The 'selected voltage' in the performance table is not a state",
+      "gold_text": "power supply shall be [208 V, 3-phase, 60 Hz] [460 V, 3-phase, 60 Hz] [575 V, 3-phase, 60 ",
+      "gold_quote": "wired for 575 V, 3-phase, 60 Hz",
+      "pred_quote": "The power supply shall be [208 V, 3-phase, 60 Hz] [460 V, 3-phase, 60 Hz] [575 V, 3-phase,"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 13 29-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL 778 listing is mentioned.)",
+      "gold_text": "pumps shall be listed to UL 778",
+      "gold_quote": "listed to UL 778",
+      "pred_quote": "Pumps shall be listed to UL 778."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "22 13 29-2.10-r1",
+      "reason": "model judgement without field breakdown (No guide rail is provided, so the 'where provided' condition does not apply.)",
+      "gold_text": "guide-rail pipe size shall be a minimum of 2.0 in.",
+      "gold_quote": "Pedestal (freestanding) base; no guide-rail system is furnished.",
+      "pred_quote": "Where a guide-rail system is provided, the guide-rail pipe size shall be a minimum of 2.0 "
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "22 13 29-2.11-r1",
+      "reason": "submittal addresses the item but does not state relay contact rating",
+      "gold_text": "probe alarm relay contact rating shall be a minimum of 5.0 A",
+      "gold_quote": "No seal-leak moisture probe is furnished on this model.",
+      "pred_quote": "Where a seal-leak moisture probe is provided, the probe alarm relay contact rating shall b"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 13 29-2.12-r3",
+      "reason": "conflicting full-load current values in the submittal: 9.0 A, 15.5; required 11.5 A maximum",
+      "gold_text": "Full-load current at selected voltage (A)",
+      "gold_quote": "15.5",
+      "pred_quote": "Full-load current at selected voltage (A) 11.5 maximum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.6,
+    "right": 12,
+    "wrong": 7,
+    "wrong_but_confident": 7,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 5,
+    "deviation_recall": 0.7143,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 0.8571,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 10,
+      "right": 6
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.3-r1",
+      "reason": "the submittal does not address this requirement (Cooling capacity is not stated.)",
+      "gold_text": "chilled-water capacity at 80 deg F inlet and 90 deg F room at least 8.0 gph",
+      "gold_quote": "cooling capacity of 30.3 L/h",
+      "pred_quote": "Units shall have chilled-water capacity at 80 deg F inlet and 90 deg F room at least"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 47 00-2.5-r3",
+      "reason": "alignment guard: the cited spec text does not show the required value 4.5; the clause behind the verdict must be confirmed. Model said deviates: push-bar activa",
+      "gold_text": "push-bar activation force not exceeding 5.0 lbf",
+      "gold_quote": "activation force of 5.0 lbf",
+      "pred_quote": "Item 1. Paragraph 2.5: revise \"push-bar activation force not exceeding 5.0 lbf\" to read \"p"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal does not mention factory finish or salt-spray resistance.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 500 hours",
+      "pred_quote": "Units shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal does not mention fasteners or hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 316 stainless steel",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 47 00-2.7-r1",
+      "reason": "the submittal does not address this requirement (The submittal gives no supply valve or fitting pressure rating.)",
+      "gold_text": "supply valve and fitting pressure rating shall be not less than the maximum static supply ",
+      "gold_quote": "supply valve pressure rating of 75 psi",
+      "pred_quote": "The supply valve and fitting pressure rating shall be not less than the maximum static sup"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.9-r1",
+      "reason": "the submittal does not address this requirement (The submittal states no NSF certification. It gives only a lead content figure.)",
+      "gold_text": "units shall be certified to NSF/ANSI 61 and NSF/ANSI 372",
+      "gold_quote": "certified to NSF/ANSI 61 and NSF/ANSI 372",
+      "pred_quote": "Units shall be certified to NSF/ANSI 61 and NSF/ANSI 372."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "22 47 00-2.10-r1",
+      "reason": "remote chiller capacity no remote chiller is furnished meets minimum 30 gph where provided (No remote chiller is provided, so the 'where provided' requirement d",
+      "gold_text": "remote chiller capacity shall be a minimum of 30 gph",
+      "gold_quote": "Self-contained refrigeration; no remote chiller is furnished.",
+      "pred_quote": "Where a remote chiller is provided, the remote chiller capacity shall be a minimum of 30"
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "22 47 00-2.11-r1",
+      "reason": "pedestal anchor bolt diameter no pedestal is furnished meets at least 0.500 in. where provided (No pedestal is provided, so the 'where provided' requirement doe",
+      "gold_text": "pedestal anchor bolt diameter shall be at least 0.500 in.",
+      "gold_quote": "Wall-mounted model; no pedestal is furnished.",
+      "pred_quote": "Where a pedestal model is provided, the pedestal anchor bolt diameter shall be at least"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 5,
+    "wrong_but_confident": 5,
+    "unsure": 3,
+    "not_returned": 1,
+    "deviation_gold": 4,
+    "deviation_caught": 1,
+    "deviation_recall": 0.25,
+    "deviation_surfaced": 2,
+    "surfaced_deviation_recall": 0.5,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 1,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 14,
+      "right": 9
+     },
+     "deviates": {
+      "gold": 4,
+      "right": 1
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "22 47 00-2.3-r1",
+      "reason": "conflicting chilled-water capacity values in the submittal: Cooling capacity of 30.7 L/h, remote chiller capacity of 34 gph; required >= 8.0 gph at 80 F inlet, ",
+      "gold_text": "chilled-water capacity at 80 deg F inlet and 90 deg F room at least 8.0 gph",
+      "gold_quote": "cooling capacity of 30.7 L/h",
+      "pred_quote": "Units shall have chilled-water capacity at 80 deg F inlet and 90 deg F room at least"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "22 47 00-2.3-r3",
+      "reason": "compressor power input compressor input of 310 W meets <= 370 W (310 W is within the 370 W limit.)",
+      "gold_text": "compressor power input not exceeding 370 W",
+      "gold_quote": "460 W",
+      "pred_quote": "8.0 gph; refrigerant of R-513A; and compressor power input not exceeding 370 W."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.5-r2",
+      "reason": "the submittal does not address this requirement (No bubbler stream height is stated.)",
+      "gold_text": "bubbler stream height at least 4.0 in.",
+      "gold_quote": "5.5 in.",
+      "pred_quote": "at least 4.0 in.; push-bar activation force not exceeding 5.0 lbf; and sound level at 3 ft"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "22 47 00-2.6-r1",
+      "reason": "evidence depends on a document that was not supplied: General Note 2 (salt-spray requirement)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 650 hours",
+      "pred_quote": "Units shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 47 00-2.6-r2",
+      "reason": "evidence depends on a document that was not supplied: General Note 3",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of zinc-electroplated steel (ASTM B633)",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "22 47 00-2.11-r1",
+      "reason": "the submittal does not address this requirement (No pedestal is furnished, so the 'where provided' requirement does not apply.)",
+      "gold_text": "pedestal anchor bolt diameter shall be at least 0.500 in.",
+      "gold_quote": "Wall-mounted model; no pedestal is furnished.",
+      "pred_quote": "Where a pedestal model is provided, the pedestal anchor bolt diameter shall be at least"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.12-r1",
+      "reason": "the submittal does not address this requirement (Only compressor input of 310 W is given, with no standby energy figure.)",
+      "gold_text": "Standby energy use (kWh/day)",
+      "gold_quote": "1.05",
+      "pred_quote": "Standby energy use (kWh/day) 1.20 maximum"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Delivered water temperature (deg F)"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.12-r3",
+      "reason": "the submittal does not address this requirement (Knee clearance is not stated. The 27 in. figure is the bubbler height, a different item.)",
+      "gold_text": "Knee clearance (in.)",
+      "gold_quote": "34 in.",
+      "pred_quote": "Knee clearance (in.) 27 minimum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.4,
+    "right": 8,
+    "wrong": 11,
+    "wrong_but_confident": 11,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 1,
+    "deviation_recall": 0.1429,
+    "deviation_surfaced": 2,
+    "surfaced_deviation_recall": 0.2857,
+    "deviation_predicted": 1,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 1,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 7,
+      "right": 1
+     },
+     "complies": {
+      "gold": 11,
+      "right": 6
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 47 00-2.3-r1",
+      "reason": "the submittal does not address this requirement (No chilled-water capacity is stated.)",
+      "gold_text": "chilled-water capacity at 80 deg F inlet and 90 deg F room at least 8.0 gph",
+      "gold_quote": "cooling capacity of 28.2 L/h",
+      "pred_quote": "Units shall have chilled-water capacity at 80 deg F inlet and 90 deg F room at least"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 47 00-2.3-r3",
+      "reason": "the submittal does not address this requirement (Compressor power input is not stated. Only standby energy use is given.)",
+      "gold_text": "compressor power input not exceeding 370 W",
+      "gold_quote": "compressor input of 380 W",
+      "pred_quote": "8.0 gph; refrigerant of R-513A; and compressor power input not exceeding 370 W."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.4-r1",
+      "reason": "the submittal does not address this requirement (No flow rate is stated.)",
+      "gold_text": "flow rate not less than 1.1 gpm",
+      "gold_quote": "filler flow rate of 1.2 gpm",
+      "pred_quote": "Bottle fillers shall have flow rate not less than 1.1 gpm; filter rated capacity at least "
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.4-r2",
+      "reason": "the submittal does not address this requirement (No filter data is given.)",
+      "gold_text": "filter rated capacity at least 3,000 gal",
+      "gold_quote": "filter capacity of 3,300 gal",
+      "pred_quote": "Bottle fillers shall have flow rate not less than 1.1 gpm; filter rated capacity at least "
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 47 00-2.5-r2",
+      "reason": "the submittal does not address this requirement (Stream height is not stated. Only the outlet height and activation force are given.)",
+      "gold_text": "bubbler stream height at least 4.0 in.",
+      "gold_quote": "stream height of 92.2 mm",
+      "pred_quote": "at least 4.0 in.; push-bar activation force not exceeding 5.0 lbf; and sound level at 3 ft"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.5-r4",
+      "reason": "the submittal does not address this requirement (No sound level given.)",
+      "gold_text": "sound level at 3 ft less than 45 dBA",
+      "gold_quote": "sound level at 3 ft of 38 dBA",
+      "pred_quote": "at least 4.0 in.; push-bar activation force not exceeding 5.0 lbf; and sound level at 3 ft"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 47 00-2.6-r1",
+      "reason": "the submittal does not address this requirement (Finish is not mentioned.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 400 hours",
+      "pred_quote": "Units shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "22 47 00-2.8-r1",
+      "reason": "the submittal does not address this requirement (No electrical data.)",
+      "gold_text": "electrical supply shall be [120 V, 1-phase, 60 Hz] [208 V, 1-phase, 60 Hz] [230 V, 1-phase",
+      "gold_quote": "wired for 120 V, 1-phase, 60 Hz",
+      "pred_quote": "The electrical supply shall be [120 V, 1-phase, 60 Hz] [208 V, 1-phase, 60 Hz] [230 V,"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "22 47 00-2.9-r1",
+      "reason": "the submittal does not address this requirement (No certifications stated.)",
+      "gold_text": "units shall be certified to NSF/ANSI 61 and NSF/ANSI 372",
+      "gold_quote": "certified to NSF/ANSI 61 (NSF/ANSI 372 certification pending)",
+      "pred_quote": "Units shall be certified to NSF/ANSI 61 and NSF/ANSI 372."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "22 47 00-2.10-r1",
+      "reason": "the submittal does not address this requirement (No remote chiller is mentioned.)",
+      "gold_text": "remote chiller capacity shall be a minimum of 30 gph",
+      "gold_quote": "Self-contained refrigeration; no remote chiller is furnished.",
+      "pred_quote": "Where a remote chiller is provided, the remote chiller capacity shall be a minimum of 30"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "22 47 00-2.11-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 0.5; the clause behind the verdict must be confirmed. Model said deviates: anchor bolt dia",
+      "gold_text": "pedestal anchor bolt diameter shall be at least 0.500 in.",
+      "gold_quote": "anchor bolt diameter of 0.375 in.",
+      "pred_quote": "Where a pedestal model is provided, the pedestal anchor bolt diameter shall be at least"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.75,
+    "right": 15,
+    "wrong": 4,
+    "wrong_but_confident": 4,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 4,
+    "deviation_recall": 0.8,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 13,
+      "right": 10
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 4
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 36 00-2.5-r3",
+      "reason": "the submittal does not address this requirement (Only discharge sound is given; no radiated NC is stated.)",
+      "gold_text": "radiated sound at design airflow not more than 30 NC",
+      "gold_quote": "radiated sound of 32 NC",
+      "pred_quote": "radiated sound at design airflow not more than 30 NC;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 36 00-2.6-r1",
+      "reason": "the submittal does not address this requirement (No factory finish or salt-spray data in the submittal.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 1,150 hours",
+      "pred_quote": "Terminal units shall have factory finish meeting the salt-spray resistance stated in Gener"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 36 00-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 36 00-2.10-r1",
+      "reason": "model judgement without field breakdown (The requirement applies only where an attenuator is provided, and none is furnished, so it is not applicable.)",
+      "gold_text": "attenuator length shall be a minimum of 36 in.",
+      "gold_quote": "No integral sound attenuator is furnished.",
+      "pred_quote": "Where an integral attenuator is provided, the attenuator length shall be a minimum of 36 i"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 36 00-2.12-r1",
+      "reason": "conflicting hot-water coil capacity values in the submittal: 21,500 Btu/h, 12,500 Btu/h; required minimum 18,000 Btu/h",
+      "gold_text": "Hot-water coil capacity (Btu/h)",
+      "gold_quote": "12,500",
+      "pred_quote": "Hot-water coil capacity (Btu/h) 18,000 minimum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 8,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 0.8571,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "complies": {
+      "gold": 11,
+      "right": 7
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 36 00-2.3-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "liner thickness not less than 1.00 in.",
+      "gold_quote": "liner thickness of 25.6 mm",
+      "pred_quote": "liner thickness not less than 1.00 in.; and liner facing of foil-scrim-kraft facing."
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 36 00-2.5-r1",
+      "reason": "maximum rated airflow 1,450 cfm meets minimum 1,200 cfm (1,450 cfm exceeds the 1,200 cfm minimum.)",
+      "gold_text": "maximum rated airflow a minimum of 1,200 cfm",
+      "gold_quote": "1,000",
+      "pred_quote": "Units shall have maximum rated airflow a minimum of 1,200 cfm;"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 36 00-2.5-r3",
+      "reason": "alignment guard: the cited spec text does not show the required value 33; the clause behind the verdict must be confirmed. Model said deviates: radiated sound: ",
+      "gold_text": "radiated sound at design airflow not more than 30 NC",
+      "gold_quote": "radiated sound of 34 NC",
+      "pred_quote": "radiated sound at design airflow not more than 30 NC;"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 36 00-2.7-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 1.5; the clause behind the verdict must be confirmed. Model said deviates: casing leakage ",
+      "gold_text": "casing leakage test pressure shall be not less than the design inlet static pressure state",
+      "gold_quote": "casing leakage test pressure of 1.1 in. wg",
+      "pred_quote": "The casing leakage test pressure shall be not less than the design inlet static pressure s"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 36 00-2.8-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 0, 10; the clause behind the verdict must be confirmed. Model said deviates: damper actuat",
+      "gold_text": "damper actuator shall be [pneumatic actuator] [electric actuator, 24 V ac floating] [elect",
+      "gold_quote": "fitted with electric actuator, 24 V ac floating",
+      "pred_quote": "The damper actuator shall be [pneumatic actuator] [electric actuator, 24 V ac floating]"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "23 36 00-2.11-r1",
+      "reason": "submittal addresses the item but does not state electric reheat capacity",
+      "gold_text": "electric reheat capacity shall be a minimum of 3.0 kW",
+      "gold_quote": "Hot-water reheat only; electric reheat is not furnished.",
+      "pred_quote": "Where electric reheat is provided, the electric reheat capacity shall be a minimum of 3.0 "
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 36 00-2.12-r1",
+      "reason": "submittal addresses the item but does not state hot-water coil capacity",
+      "gold_text": "Hot-water coil capacity (Btu/h)",
+      "gold_quote": "18,125",
+      "pred_quote": "Hot-water coil capacity (Btu/h) 18,000 minimum"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 36 00-2.12-r2",
+      "reason": "submittal addresses the item but does not state coil water pressure drop",
+      "gold_text": "Coil water pressure drop (ft wg)",
+      "gold_quote": "5.0 ft wg",
+      "pred_quote": "Coil water pressure drop (ft wg) 6.5 maximum"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 36 00-2.12-r3",
+      "reason": "submittal addresses the item but does not state coil air pressure drop",
+      "gold_text": "Coil air pressure drop (in. wg)",
+      "gold_quote": "0.20",
+      "pred_quote": "(a) For units serving this project's laboratory zones (all units on this project), not mor"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.6,
+    "right": 12,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 2,
+    "deviation_recall": 0.3333,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.5,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 6,
+      "right": 2
+     },
+     "complies": {
+      "gold": 11,
+      "right": 9
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 36 00-2.4-r2",
+      "reason": "the submittal does not address this requirement (Shaft diameter not given.)",
+      "gold_text": "shaft diameter at least 0.500 in.",
+      "gold_quote": "damper shaft diameter of 0.625 in.",
+      "pred_quote": "shaft diameter at least 0.500 in.; and flow-sensor accuracy band less than 5%."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 36 00-2.5-r1",
+      "reason": "the submittal does not address this requirement (Airflow rating not stated.)",
+      "gold_text": "maximum rated airflow a minimum of 1,200 cfm",
+      "gold_quote": "maximum airflow of 1,350 cfm",
+      "pred_quote": "Units shall have maximum rated airflow a minimum of 1,200 cfm;"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 36 00-2.6-r1",
+      "reason": "the submittal does not address this requirement (No factory finish or salt-spray data is given.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 600 hours",
+      "pred_quote": "Terminal units shall have factory finish meeting the salt-spray resistance stated in Gener"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 36 00-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 304 stainless steel",
+      "pred_quote": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 36 00-2.9-r1",
+      "reason": "the submittal does not address this requirement (AHRI 880 certification is not mentioned.)",
+      "gold_text": "units shall be certified under AHRI 880",
+      "gold_quote": "rated in accordance with AHRI 880 test methods (not certified)",
+      "pred_quote": "Units shall be certified under AHRI 880."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 36 00-2.10-r1",
+      "reason": "model judgement without field breakdown (The requirement applies only where an attenuator is provided, and none is furnished, so it does not apply.)",
+      "gold_text": "attenuator length shall be a minimum of 36 in.",
+      "gold_quote": "No integral sound attenuator is furnished.",
+      "pred_quote": "Where an integral attenuator is provided, the attenuator length shall be a minimum of 36 i"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "23 36 00-2.11-r1",
+      "reason": "submittal addresses the item but does not state electric reheat capacity",
+      "gold_text": "electric reheat capacity shall be a minimum of 3.0 kW",
+      "gold_quote": "Hot-water reheat only; electric reheat is not furnished.",
+      "pred_quote": "Where electric reheat is provided, the electric reheat capacity shall be a minimum of 3.0 "
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 36 00-2.12-r2",
+      "reason": "conflicting coil water pressure drop values in the submittal: 5.5 ft wg, 7.0 ft wg; required maximum 6.5 ft wg",
+      "gold_text": "Coil water pressure drop (ft wg)",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "Coil water pressure drop (ft wg) 6.5 maximum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.65,
+    "right": 13,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 2,
+    "deviation_recall": 0.4,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.6,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 13,
+      "right": 11
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 2
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "missing",
+      "got": "complies",
+      "id": "23 37 13-2.4-r1",
+      "reason": "noise criterion 18 NC meets <= 25 NC (18 NC is below the 25 NC limit. The table basis is 40 cfm/ft rather than catalog airflow, so some uncertainty remains.)",
+      "gold_text": "noise criterion at catalog airflow not more than 25 NC",
+      "gold_quote": "",
+      "pred_quote": "Each outlet shall have noise criterion at catalog airflow not more than 25 NC;"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 37 13-2.4-r3",
+      "reason": "model judgement without field breakdown (Only a vertical projection is given, not a horizontal throw.)",
+      "gold_text": "horizontal throw to 50 fpm terminal velocity at least 12 ft",
+      "gold_quote": "throw to 50 fpm of 3.32 m",
+      "pred_quote": "horizontal throw to 50 fpm terminal velocity at least"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 37 13-2.5-r4",
+      "reason": "conflicting damper leakage values in the submittal: 4%, 8 %; required <= 5%",
+      "gold_text": "opposed-blade damper leakage not exceeding 5%",
+      "gold_quote": "8 %",
+      "pred_quote": "opposed-blade damper leakage not exceeding"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 37 13-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about salt-spray resistance. It only names a powder coat finish.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 350 hours",
+      "pred_quote": "Air outlets shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal does not mention fasteners or exposed hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.9-r1",
+      "reason": "the submittal does not address this requirement (ASHRAE 70 is not mentioned anywhere. The performance data does not name a test method.)",
+      "gold_text": "performance data shall be obtained in accordance with ASHRAE 70",
+      "gold_quote": "tested in accordance with ASHRAE Standard 70",
+      "pred_quote": "Performance data shall be obtained in accordance with ASHRAE 70."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "23 37 13-2.11-r1",
+      "reason": "the submittal does not address this requirement (No ceiling radiation dampers are provided, so the fusible link requirement does not apply.)",
+      "gold_text": "fusible link temperature shall be a maximum of 165 deg F",
+      "gold_quote": "No ceiling radiation dampers are included.",
+      "pred_quote": "Where ceiling radiation dampers are provided, the fusible link temperature shall be a"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 3,
+    "deviation_recall": 0.6,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.8,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 3
+     },
+     "complies": {
+      "gold": 12,
+      "right": 7
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 37 13-2.4-r3",
+      "reason": "horizontal throw to 50 fpm throw to 50 fpm of 15 ft meets at least 12 ft (15 ft exceeds 12 ft; the throw is not explicitly labeled horizontal, but it is the thr",
+      "gold_text": "horizontal throw to 50 fpm terminal velocity at least 12 ft",
+      "gold_quote": "8 ft",
+      "pred_quote": "horizontal throw to 50 fpm terminal velocity at least"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 37 13-2.5-r4",
+      "reason": "alignment guard: the cited spec text does not show the required value 5; the clause behind the verdict must be confirmed. Model said deviates: damper leakage: r",
+      "gold_text": "opposed-blade damper leakage not exceeding 5%",
+      "gold_quote": "damper leakage of 6%",
+      "pred_quote": "opposed-blade damper leakage not exceeding"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 37 13-2.6-r1",
+      "reason": "evidence depends on a document that was not supplied: General Note 2 (salt-spray requirement)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 500 hours",
+      "pred_quote": "Air outlets shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 37 13-2.6-r2",
+      "reason": "evidence depends on a document that was not supplied: General Note 3",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 316 stainless steel",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "23 37 13-2.10-r1",
+      "reason": "the submittal does not address this requirement (No plenum boxes are provided, so the requirement does not apply.)",
+      "gold_text": "plenum insulation thickness shall be not less than 1.00 in.",
+      "gold_quote": "Diffusers are furnished without plenum boxes.",
+      "pred_quote": "Where plenum boxes are provided, the plenum insulation thickness shall be not less than"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "23 37 13-2.11-r1",
+      "reason": "the submittal does not address this requirement (No ceiling radiation dampers are provided, so the requirement does not apply.)",
+      "gold_text": "fusible link temperature shall be a maximum of 165 deg F",
+      "gold_quote": "No ceiling radiation dampers are included.",
+      "pred_quote": "Where ceiling radiation dampers are provided, the fusible link temperature shall be a"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.12-r1",
+      "reason": "the submittal does not address this requirement (Slot width is not stated; only blade spacing is given, which is a different item.)",
+      "gold_text": "Slot width (in.)",
+      "gold_quote": "1.000",
+      "pred_quote": "Slot width (in.) 0.750 minimum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.12-r2",
+      "reason": "the submittal does not address this requirement (No cfm/ft value is given.)",
+      "gold_text": "Air volume per linear foot (cfm/ft)",
+      "gold_quote": "38 cfm/ft",
+      "pred_quote": "Air volume per linear foot (cfm/ft) 35 minimum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.12-r3",
+      "reason": "the submittal does not address this requirement (The 20 NC value is not tied to 40 cfm/ft or to slot outlets, so sound at that rate is not stated.)",
+      "gold_text": "Sound at 40 cfm/ft (NC)",
+      "gold_quote": "22 NC",
+      "pred_quote": "(a) For outlets in this project's recording studios, not more than 22 NC."
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.3,
+    "right": 6,
+    "wrong": 13,
+    "wrong_but_confident": 12,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 8,
+    "deviation_caught": 2,
+    "deviation_recall": 0.25,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.375,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 10,
+      "right": 3
+     },
+     "deviates": {
+      "gold": 8,
+      "right": 2
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.3-r2",
+      "reason": "the submittal does not address this requirement (No return grille free area is given.)",
+      "gold_text": "return grille free area a minimum of 70%",
+      "gold_quote": "return grille free area of 80%",
+      "pred_quote": "return grille free area a minimum of 70%;"
+     },
+     {
+      "want": "complies",
+      "got": "deviates",
+      "id": "23 37 13-2.4-r1",
+      "reason": "noise criterion: requires not more than 25 NC, submittal states 26 NC (26 NC exceeds 25 NC.)",
+      "gold_text": "noise criterion at catalog airflow not more than 25 NC",
+      "gold_quote": "noise criterion of 19 NC",
+      "pred_quote": "Each outlet shall have noise criterion at catalog airflow not more than 25 NC;"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 37 13-2.4-r2",
+      "reason": "the submittal does not address this requirement (No pressure loss is given.)",
+      "gold_text": "total pressure loss at catalog airflow a maximum of 0.10 in. wg",
+      "gold_quote": "total pressure loss of 0.11 in. wg",
+      "pred_quote": "total pressure loss at catalog airflow a maximum of 0.10 in. wg;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.4-r3",
+      "reason": "the submittal does not address this requirement (No throw data is given.)",
+      "gold_text": "horizontal throw to 50 fpm terminal velocity at least 12 ft",
+      "gold_quote": "throw to 50 fpm of 3.70 m",
+      "pred_quote": "horizontal throw to 50 fpm terminal velocity at least"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 37 13-2.5-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 450; the clause behind the verdict must be confirmed. Model said deviates: airflow capacit",
+      "gold_text": "airflow capacity per diffuser at least 400 cfm",
+      "gold_quote": "airflow per diffuser of 425 cfm",
+      "pred_quote": "revise \"airflow capacity per diffuser at least 400 cfm\" to read \"airflow capacity per diff"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.5-r2",
+      "reason": "the submittal does not address this requirement (No face velocity is given.)",
+      "gold_text": "return grille face velocity less than 400 fpm",
+      "gold_quote": "grille face velocity of 325 fpm",
+      "pred_quote": "velocity less than 400 fpm;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.6-r1",
+      "reason": "the submittal does not address this requirement (No factory finish or salt-spray data is given.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 650 hours",
+      "pred_quote": "Air outlets shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 37 13-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 304 stainless steel",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 37 13-2.7-r1",
+      "reason": "the submittal does not address this requirement (No vertical projection is stated.)",
+      "gold_text": "vertical projection of ceiling diffusers shall be not less than the design ceiling height ",
+      "gold_quote": "vertical projection of 9 ft",
+      "pred_quote": "The vertical projection of ceiling diffusers shall be not less than the design ceiling hei"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.8-r1",
+      "reason": "the submittal does not address this requirement (No finish is stated.)",
+      "gold_text": "finish shall be [white powder coat (RAL 9010)] [clear anodized aluminum] [custom color to ",
+      "gold_quote": "finished in white powder coat (RAL 9010)",
+      "pred_quote": "The finish shall be [white powder coat (RAL 9010)] [clear anodized aluminum] [custom color"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 37 13-2.9-r1",
+      "reason": "the submittal does not address this requirement (ASHRAE 70 is not mentioned.)",
+      "gold_text": "performance data shall be obtained in accordance with ASHRAE 70",
+      "gold_quote": "performance obtained per ANSI/ASHRAE Standard 70-2006 (reaffirmed)",
+      "pred_quote": "Performance data shall be obtained in accordance with ASHRAE 70."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 37 13-2.10-r1",
+      "reason": "model judgement without field breakdown (No plenum boxes are provided, so the condition does not apply.)",
+      "gold_text": "plenum insulation thickness shall be not less than 1.00 in.",
+      "gold_quote": "Diffusers are furnished without plenum boxes.",
+      "pred_quote": "Where plenum boxes are provided, the plenum insulation thickness shall be not less than"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 37 13-2.11-r1",
+      "reason": "fusible link temperature 81.7 deg C meets maximum 165 deg F (81.7 C is about 179 F, which exceeds the 165 F maximum.)",
+      "gold_text": "fusible link temperature shall be a maximum of 165 deg F",
+      "gold_quote": "fusible link temperature of 81.7 deg C",
+      "pred_quote": "Where ceiling radiation dampers are provided, the fusible link temperature shall be a"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 37 13-2.12-r3",
+      "reason": "sound at 40 cfm/ft 26 NC meets 30 NC maximum; recording studio outlets not more than 22 NC (26 NC meets the 30 NC maximum, but it is above 22 NC and no recordin",
+      "gold_text": "Sound at 40 cfm/ft (NC)",
+      "gold_quote": "26 NC",
+      "pred_quote": "(a) For outlets in this project's recording studios, not more than 22 NC."
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.6,
+    "right": 12,
+    "wrong": 4,
+    "wrong_but_confident": 4,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 4,
+    "deviation_recall": 0.6667,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 12,
+      "right": 7
+     },
+     "deviates": {
+      "gold": 6,
+      "right": 4
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 57 00-2.3-r3",
+      "reason": "conflicting cold-side pressure drop values in the submittal: 7.0 psi (1), rated 9.5 psi; required maximum 9.0 psi",
+      "gold_text": "cold-side pressure drop a maximum of 9.0 psi",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "drop not exceeding 8.0 psi; and cold-side pressure drop a maximum of 9.0 psi."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 57 00-2.5-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 15; the clause behind the verdict must be confirmed. Model said deviates: excess surface f",
+      "gold_text": "excess heat transfer surface for fouling not less than 10%",
+      "gold_quote": "fouling margin of 12%",
+      "pred_quote": "Frames shall have excess heat transfer surface for fouling not less than 10%; plate thickn"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 57 00-2.5-r2",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "plate thickness not less than 0.5 mm",
+      "gold_quote": "plate thickness of 0.02 in.",
+      "pred_quote": "plate thickness not less than"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.6-r1",
+      "reason": "the submittal does not address this requirement (Factory finish and salt-spray resistance are not mentioned.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 750 hours",
+      "pred_quote": "Heat exchangers shall have factory finish meeting the salt-spray resistance stated in"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 316 stainless steel",
+      "pred_quote": "General Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 57 00-2.7-r1",
+      "reason": "submittal addresses the item but does not state plate pressure rating",
+      "gold_text": "frame and plate pressure rating shall be not less than the hydronic system design pressure",
+      "gold_quote": "frame pressure rating of 150 psi",
+      "pred_quote": "The frame and plate pressure rating shall be not less than the hydronic system design pres"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.9-r1",
+      "reason": "the submittal does not address this requirement (No AHRI 400 certification is stated.)",
+      "gold_text": "heat exchangers shall be certified under AHRI 400",
+      "gold_quote": "thermal performance certified by AHRI in accordance with AHRI Standard 400",
+      "pred_quote": "Heat exchangers shall be certified under AHRI 400."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 57 00-2.11-r1",
+      "reason": "drip pan depth No drip pan is included. meets at least 2.0 in. where provided (The requirement applies only where a drip pan is provided, and none is.)",
+      "gold_text": "drip pan depth shall be at least 2.0 in.",
+      "gold_quote": "No drip pan is included.",
+      "pred_quote": "Where a drip pan is provided, the drip pan depth shall be at least 2.0 in.."
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 2,
+    "deviation_recall": 0.3333,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.5,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 6,
+      "right": 2
+     },
+     "complies": {
+      "gold": 12,
+      "right": 8
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 57 00-2.3-r3",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "cold-side pressure drop a maximum of 9.0 psi",
+      "gold_quote": "cold-side pressure drop of 61.9 kPa",
+      "pred_quote": "drop not exceeding 8.0 psi; and cold-side pressure drop a maximum of 9.0 psi."
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 57 00-2.5-r4",
+      "reason": "nozzle connection size nozzle size of 5 in. meets at least 4 in (5 in exceeds 4 in minimum.)",
+      "gold_text": "nozzle connection size at least 4 in.",
+      "gold_quote": "2 in.",
+      "pred_quote": "and nozzle connection size at least 4 in.."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 57 00-2.6-r1",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 57 00-2.1-r1; check whether it also affects this requirement",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 450 hours",
+      "pred_quote": "Heat exchangers shall have factory finish meeting the salt-spray resistance stated in"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 57 00-2.6-r2",
+      "reason": "evidence depends on a document that was not supplied: General Note 3 (not provided in the requirement text)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "General Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined"
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 57 00-2.10-r1",
+      "reason": "model judgement without field breakdown (Shroud not provided, so the 'where provided' requirement does not apply.)",
+      "gold_text": "shroud insulation thickness shall be not less than 1.00 in.",
+      "gold_quote": "No insulation shroud is furnished.",
+      "pred_quote": "Where an insulation shroud is provided, the shroud insulation thickness shall be not less"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 57 00-2.11-r1",
+      "reason": "drip pan depth 45.7 mm meets at least 2.0 in (45.7 mm = 1.8 in, below 2.0 in.)",
+      "gold_text": "drip pan depth shall be at least 2.0 in.",
+      "gold_quote": "drip pan depth of 45.7 mm",
+      "pred_quote": "Where a drip pan is provided, the drip pan depth shall be at least 2.0 in.."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 57 00-2.12-r1",
+      "reason": "the submittal does not address this requirement (No hot-side flow stated.)",
+      "gold_text": "Hot-side flow (gpm)",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "Hot-side flow (gpm) 300 minimum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.12-r2",
+      "reason": "the submittal does not address this requirement (No cold-side flow stated.)",
+      "gold_text": "Cold-side flow (gpm)",
+      "gold_quote": "420 gpm",
+      "pred_quote": "Cold-side flow (gpm) 330 minimum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.12-r3",
+      "reason": "the submittal does not address this requirement (No U value stated.)",
+      "gold_text": "Overall heat transfer coefficient (Btu/h-sq ft-deg F)",
+      "gold_quote": "900 Btu/h-sq ft-deg F",
+      "pred_quote": "Overall heat transfer coefficient (Btu/h-sq ft-deg F) 850 minimum (a)"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.4,
+    "right": 8,
+    "wrong": 9,
+    "wrong_but_confident": 9,
+    "unsure": 2,
+    "not_returned": 1,
+    "deviation_gold": 6,
+    "deviation_caught": 1,
+    "deviation_recall": 0.1667,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.5,
+    "deviation_predicted": 1,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 1,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "complies": {
+      "gold": 11,
+      "right": 6
+     },
+     "deviates": {
+      "gold": 6,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.4-r3",
+      "reason": "the submittal does not address this requirement (Approach temperature is not stated.)",
+      "gold_text": "gasket material of EPDM, clip-on (glue-free)",
+      "gold_quote": "gaskets of EPDM, clip-on (glue-free)",
+      "pred_quote": "EPDM, clip-on (glue-free); and approach temperature less than 3.0 deg F."
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "approach temperature less than 3.0 deg F"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.5-r1",
+      "reason": "the submittal does not address this requirement (Fouling margin is not stated.)",
+      "gold_text": "excess heat transfer surface for fouling not less than 10%",
+      "gold_quote": "fouling margin of 17%",
+      "pred_quote": "Frames shall have excess heat transfer surface for fouling not less than 10%; plate thickn"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 57 00-2.5-r2",
+      "reason": "the submittal does not address this requirement (Plate thickness is not stated.)",
+      "gold_text": "plate thickness not less than 0.5 mm",
+      "gold_quote": "plate thickness of 0.4 mm",
+      "pred_quote": "plate thickness not less than"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.5-r3",
+      "reason": "the submittal does not address this requirement (Frame expansion capacity is not stated.)",
+      "gold_text": "frame expansion capacity not less than 20%",
+      "gold_quote": "frame expansion capacity of 30%",
+      "pred_quote": "0.5 mm; frame expansion capacity not less than 20%; and nozzle connection size at least 4 "
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 57 00-2.6-r1",
+      "reason": "the submittal does not address this requirement (No factory finish or salt-spray data is given.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 1,000 hours",
+      "pred_quote": "Heat exchangers shall have factory finish meeting the salt-spray resistance stated in"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 57 00-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of zinc-electroplated steel (ASTM B633)",
+      "pred_quote": "General Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 57 00-2.7-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 150; the clause behind the verdict must be confirmed. Model said deviates: pressure rating",
+      "gold_text": "frame and plate pressure rating shall be not less than the hydronic system design pressure",
+      "gold_quote": "frame pressure rating of 125 psi",
+      "pred_quote": "The frame and plate pressure rating shall be not less than the hydronic system design pres"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 57 00-2.9-r1",
+      "reason": "the submittal does not address this requirement (No AHRI certification is mentioned.)",
+      "gold_text": "heat exchangers shall be certified under AHRI 400",
+      "gold_quote": "rated using AHRI 400 calculation methods (not certified)",
+      "pred_quote": "Heat exchangers shall be certified under AHRI 400."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 57 00-2.10-r1",
+      "reason": "model judgement without field breakdown (The requirement applies only where a shroud is provided, and none is.)",
+      "gold_text": "shroud insulation thickness shall be not less than 1.00 in.",
+      "gold_quote": "No insulation shroud is furnished.",
+      "pred_quote": "Where an insulation shroud is provided, the shroud insulation thickness shall be not less"
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 57 00-2.11-r1",
+      "reason": "model judgement without field breakdown (The requirement applies only where a drip pan is provided, and none is.)",
+      "gold_text": "drip pan depth shall be at least 2.0 in.",
+      "gold_quote": "No drip pan is included.",
+      "pred_quote": "Where a drip pan is provided, the drip pan depth shall be at least 2.0 in.."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 57 00-2.12-r3",
+      "reason": "alignment guard: the cited spec text does not show the required value 900; the clause behind the verdict must be confirmed. Model said deviates: overall heat tr",
+      "gold_text": "Overall heat transfer coefficient (Btu/h-sq ft-deg F)",
+      "gold_quote": "870 Btu/h-sq ft-deg F",
+      "pred_quote": "Overall heat transfer coefficient (Btu/h-sq ft-deg F) 850 minimum (a)"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 1,
+    "deviation_recall": 0.3333,
+    "deviation_surfaced": 2,
+    "surfaced_deviation_recall": 0.6667,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 1,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 14,
+      "right": 9
+     },
+     "deviates": {
+      "gold": 3,
+      "right": 1
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.3-r2",
+      "reason": "the submittal does not address this requirement (Exhaust airflow not given.)",
+      "gold_text": "exhaust airflow at least 3,600 cfm",
+      "gold_quote": "exhaust airflow of 4,700 cfm",
+      "pred_quote": "exhaust airflow at least 3,600 cfm; and fan motor"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.4-r2",
+      "reason": "the submittal does not address this requirement (Only the superseded model's 45% is given; the offered model's total effectiveness is not stated.)",
+      "gold_text": "total effectiveness at 100 percent airflow not less than 60%",
+      "gold_quote": "total effectiveness of 75%",
+      "pred_quote": "total effectiveness at 100 percent airflow not less than 60%;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.5-r1",
+      "reason": "the submittal does not address this requirement (No wheel pressure drop given.)",
+      "gold_text": "wheel pressure drop a maximum of 0.75 in. wg",
+      "gold_quote": "wheel pressure drop of 0.60 in. wg",
+      "pred_quote": "Units shall have wheel pressure drop a maximum of 0.75 in. wg;"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 72 00-2.5-r2",
+      "reason": "casing insulation thickness 46.9 mm meets minimum 2.0 in. (46.9 mm \u2248 1.85 in., below 2.0 in.)",
+      "gold_text": "casing insulation thickness a minimum of 2.0 in.",
+      "gold_quote": "casing insulation of 46.9 mm",
+      "pred_quote": "thickness a minimum of 2.0 in.; filter rating of MERV 13;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about factory finish or salt spray.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 1,000 hours",
+      "pred_quote": "Units shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal does not mention fasteners or hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 316 stainless steel",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 72 00-2.7-r1",
+      "reason": "the submittal line cited here is already counted as a deviation against 23 72 00-2.2.1-r1; check whether it also affects this requirement",
+      "gold_text": "fan selection external static pressure shall be not less than the design external static p",
+      "gold_quote": "external static pressure of 0.90 in. wg",
+      "pred_quote": "The fan selection external static pressure shall be not less than the design external stat"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "23 72 00-2.10-r1",
+      "reason": "evidence depends on a document that was not supplied: Integral preheat coil is not included.",
+      "gold_text": "preheat coil capacity shall be a minimum of 60,000 Btu/h",
+      "gold_quote": "Integral preheat coil is not included.",
+      "pred_quote": "Where an integral preheat coil is provided, the preheat coil capacity shall be a minimum o"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "23 72 00-2.11-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:NO_CONTRADICT); compare the submittal line with the requirement",
+      "gold_text": "bypass damper leakage shall be a maximum of 4.0 cfm/sq ft",
+      "gold_quote": "No bypass damper is furnished.",
+      "pred_quote": "Where a bypass damper is provided, the bypass damper leakage shall be a maximum of"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 4,
+    "wrong_but_confident": 4,
+    "unsure": 5,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 1,
+    "deviation_recall": 0.25,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.75,
+    "deviation_predicted": 1,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 1,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 14,
+      "right": 9
+     },
+     "deviates": {
+      "gold": 4,
+      "right": 1
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.3-r3",
+      "reason": "the submittal does not address this requirement (Fan motor power is not given.)",
+      "gold_text": "fan motor power not exceeding 5.0 hp",
+      "gold_quote": "4.0 hp",
+      "pred_quote": "power not exceeding 5.0 hp."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 72 00-2.5-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 0.8, 1; the clause behind the verdict must be confirmed. Model said deviates: wheel pressu",
+      "gold_text": "wheel pressure drop a maximum of 0.75 in. wg",
+      "gold_quote": "wheel pressure drop of 0.85 in. wg",
+      "pred_quote": "Units shall have wheel pressure drop a maximum of 0.75 in. wg;"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 72 00-2.6-r1",
+      "reason": "evidence depends on a document that was not supplied: General Note 2 (required salt-spray hours)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 1,150 hours",
+      "pred_quote": "Units shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 72 00-2.6-r2",
+      "reason": "evidence depends on a document that was not supplied: General Note 3",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 72 00-2.10-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 60000; the clause behind the verdict must be confirmed. Model said deviates: preheat coil ",
+      "gold_text": "preheat coil capacity shall be a minimum of 60,000 Btu/h",
+      "gold_quote": "preheat coil capacity of 16,284 W",
+      "pred_quote": "Where an integral preheat coil is provided, the preheat coil capacity shall be a minimum o"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "23 72 00-2.11-r1",
+      "reason": "submittal addresses the item but does not state bypass damper leakage",
+      "gold_text": "bypass damper leakage shall be a maximum of 4.0 cfm/sq ft",
+      "gold_quote": "No bypass damper is furnished.",
+      "pred_quote": "Where a bypass damper is provided, the bypass damper leakage shall be a maximum of"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.12-r1",
+      "reason": "the submittal does not address this requirement (No supply fan sound power data is given.)",
+      "gold_text": "Supply fan sound power, 1 kHz band (dB)",
+      "gold_quote": "63 dB",
+      "pred_quote": "Supply fan sound power, 1 kHz band (dB) 82 maximum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.12-r2",
+      "reason": "the submittal does not address this requirement (No operating weight is given.)",
+      "gold_text": "Unit operating weight (lb)",
+      "gold_quote": "2,350",
+      "pred_quote": "Unit operating weight (lb) 2,800 maximum"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 72 00-2.12-r3",
+      "reason": "the submittal does not address this requirement (No frost-control threshold is given.)",
+      "gold_text": "Frost-control threshold (deg F)",
+      "gold_quote": "8 deg F",
+      "pred_quote": "Frost-control threshold (deg F) 10 maximum (a)"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.45,
+    "right": 9,
+    "wrong": 10,
+    "wrong_but_confident": 10,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 11,
+    "deviation_caught": 5,
+    "deviation_recall": 0.4545,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 0.5455,
+    "deviation_predicted": 5,
+    "deviation_flagged_true": 5,
+    "deviation_flagged_on_gold_rows": 5,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 7,
+      "right": 3
+     },
+     "deviates": {
+      "gold": 11,
+      "right": 5
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.3-r1",
+      "reason": "the submittal does not address this requirement (The submittal gives no supply airflow. It gives only an exhaust airflow.)",
+      "gold_text": "supply airflow not less than 4,000 cfm",
+      "gold_quote": "supply airflow of 4,400 cfm",
+      "pred_quote": "Units shall have supply airflow not less than 4,000 cfm;"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 72 00-2.3-r2",
+      "reason": "exhaust airflow 1,559 L/s meets at least 3,600 cfm (1,559 L/s is about 3,303 cfm (1,559 \u00d7 2.1189), which is below the 3,600 cfm minimum.)",
+      "gold_text": "exhaust airflow at least 3,600 cfm",
+      "gold_quote": "exhaust airflow of 1,559 L/s",
+      "pred_quote": "exhaust airflow at least 3,600 cfm; and fan motor"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 72 00-2.4-r1",
+      "reason": "the submittal does not address this requirement (The submittal does not state sensible effectiveness.)",
+      "gold_text": "sensible effectiveness at 100 percent airflow at least 70%",
+      "gold_quote": "sensible effectiveness of 69%",
+      "pred_quote": "Wheels shall have sensible effectiveness at 100 percent airflow at least 70%;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.5-r3",
+      "reason": "the submittal does not address this requirement (The submittal does not mention filters.)",
+      "gold_text": "filter rating of MERV 13",
+      "gold_quote": "filters of MERV 13",
+      "pred_quote": "filter rating of MERV 13; and casing leakage at 8 in. wg not more than 1.0%."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 72 00-2.6-r1",
+      "reason": "the submittal does not address this requirement (No finish or salt-spray information.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 700 hours",
+      "pred_quote": "Units shall have factory finish meeting the salt-spray resistance stated in General Note"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 72 00-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of zinc-electroplated steel (ASTM B633)",
+      "pred_quote": "2; and fasteners and exposed hardware that are corrosion-resistant as defined in General N"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.2.1-r1",
+      "reason": "the submittal does not address this requirement (The submittal does not state an external static pressure.)",
+      "gold_text": "fan selection external static pressure shall be not less than the design external static p",
+      "gold_quote": "external static pressure of 1.50 in. wg",
+      "pred_quote": "The design external static pressure is 1.25 in. wg."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 72 00-2.8-r1",
+      "reason": "the submittal does not address this requirement (No controls interface stated.)",
+      "gold_text": "controls interface shall be [BACnet MS/TP] [BACnet/IP] [Modbus RTU]",
+      "gold_quote": "provided with BACnet/IP (also offered for BACnet MS/TP and Modbus RTU)",
+      "pred_quote": "The controls interface shall be [BACnet MS/TP] [BACnet/IP] [Modbus RTU], as selected"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 72 00-2.9-r1",
+      "reason": "the submittal does not address this requirement (No AHRI certification mentioned.)",
+      "gold_text": "wheel performance shall be certified under AHRI 1060",
+      "gold_quote": "rated per the AHRI 1060 test procedure (certification not held)",
+      "pred_quote": "Wheel performance shall be certified under AHRI 1060."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "23 72 00-2.10-r1",
+      "reason": "the submittal does not address this requirement (No preheat coil data.)",
+      "gold_text": "preheat coil capacity shall be a minimum of 60,000 Btu/h",
+      "gold_quote": "Integral preheat coil is not included.",
+      "pred_quote": "Where an integral preheat coil is provided, the preheat coil capacity shall be a minimum o"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 72 00-2.12-r2",
+      "reason": "conflicting unit operating weight values in the submittal: 2,550 lb, 3,650; required <= 2,800 lb",
+      "gold_text": "Unit operating weight (lb)",
+      "gold_quote": "3,650",
+      "pred_quote": "Unit operating weight (lb) 2,800 maximum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.8,
+    "right": 16,
+    "wrong": 4,
+    "wrong_but_confident": 4,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 2,
+    "deviation_caught": 1,
+    "deviation_recall": 0.5,
+    "deviation_surfaced": 1,
+    "surfaced_deviation_recall": 0.5,
+    "deviation_predicted": 1,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 1,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 2,
+      "right": 1
+     },
+     "complies": {
+      "gold": 16,
+      "right": 14
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 84 13-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about factory finish or salt-spray resistance.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 350 hours",
+      "pred_quote": "Humidifiers shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 84 13-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal does not mention fasteners or exposed hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 84 13-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL 998 listing is stated.)",
+      "gold_text": "humidifiers shall be listed to UL 998",
+      "gold_quote": "ETL listed by Intertek to UL 998 and CSA C22.2 No. 104",
+      "pred_quote": "Humidifiers shall be listed to UL 998."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 84 13-2.10-r1",
+      "reason": "cabinet heater rating No cabinet heater is furnished (indoor installation). meets at least 250 W, where provided (The requirement applies only where a cabinet h",
+      "gold_text": "cabinet heater rating shall be at least 250 W",
+      "gold_quote": "No cabinet heater is furnished (indoor installation).",
+      "pred_quote": "Where a cabinet heater is provided, the cabinet heater rating shall be at least 250 W."
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.5,
+    "right": 10,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 3,
+    "not_returned": 1,
+    "deviation_gold": 9,
+    "deviation_caught": 3,
+    "deviation_recall": 0.3333,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.5556,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.75,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 8,
+      "right": 6
+     },
+     "deviates": {
+      "gold": 9,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "23 84 13-2.3-r1",
+      "reason": "steam capacity 115 lb/h meets at least 100 lb/h (115 \u2265 100.)",
+      "gold_text": "heater power a maximum of 34 kW",
+      "gold_quote": "43 kW",
+      "pred_quote": "Humidifiers shall have steam capacity at least 100 lb/h; heater power a maximum of 34 kW; "
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 84 13-2.4-r2",
+      "reason": "the submittal does not address this requirement (Conductivity not mentioned.)",
+      "gold_text": "supply water conductivity upper limit a minimum of 1,000 microS/cm",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "water conductivity upper limit a minimum of 1,000 microS/cm; and drain water temperature a"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "23 84 13-2.6-r1",
+      "reason": "evidence depends on a document that was not supplied: General Note 2 (salt-spray requirement value)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 600 hours",
+      "pred_quote": "Humidifiers shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 84 13-2.6-r2",
+      "reason": "evidence depends on a document that was not supplied: General Note 3",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of zinc-electroplated steel (ASTM B633)",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "23 84 13-2.7-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 3; the clause behind the verdict must be confirmed. Model said deviates: dispersion assemb",
+      "gold_text": "dispersion assembly pressure rating shall be not less than the maximum duct static pressur",
+      "gold_quote": "dispersion assembly pressure rating of 2.75 in. wg",
+      "pred_quote": "The dispersion assembly pressure rating shall be not less than the maximum duct static pre"
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 84 13-2.10-r1",
+      "reason": "cabinet heater rating No cabinet heater is furnished meets at least 250 W, where provided (Not provided, so the 'where provided' requirement does not apply.)",
+      "gold_text": "cabinet heater rating shall be at least 250 W",
+      "gold_quote": "No cabinet heater is furnished (indoor installation).",
+      "pred_quote": "Where a cabinet heater is provided, the cabinet heater rating shall be at least 250 W."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "23 84 13-2.11-r1",
+      "reason": "outdoor enclosure insulation thickness no outdoor enclosure is furnished meets minimum 1.00 in., where provided (No outdoor enclosure is furnished, so the requi",
+      "gold_text": "outdoor enclosure insulation thickness shall be a minimum of 1.00 in.",
+      "gold_quote": "Indoor wall-mounted unit; no outdoor enclosure is furnished.",
+      "pred_quote": "Where an outdoor enclosure is provided, the outdoor enclosure insulation thickness shall b"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 84 13-2.12-r1",
+      "reason": "the submittal does not address this requirement (Panel width is not stated.)",
+      "gold_text": "Dispersion panel width (in.)",
+      "gold_quote": "49 in.",
+      "pred_quote": "Dispersion panel width (in.) 48 minimum"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 84 13-2.12-r2",
+      "reason": "the submittal does not address this requirement (Water use at full load is not stated; the fill valve flow in the notes is a different item.)",
+      "gold_text": "Water use at full load (gph)",
+      "gold_quote": "14.2",
+      "pred_quote": "Water use at full load (gph) 13.0 maximum"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Condensate per 100 lb steam (lb)"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.65,
+    "right": 13,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 0,
+    "not_returned": 1,
+    "deviation_gold": 7,
+    "deviation_caught": 6,
+    "deviation_recall": 0.8571,
+    "deviation_surfaced": 6,
+    "surfaced_deviation_recall": 0.8571,
+    "deviation_predicted": 6,
+    "deviation_flagged_true": 6,
+    "deviation_flagged_on_gold_rows": 6,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 11,
+      "right": 6
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 6
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "dispersion tube spacing not exceeding 6.0 in."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "23 84 13-2.5-r3",
+      "reason": "the submittal does not address this requirement (Fill valve flow is not stated.)",
+      "gold_text": "fill valve flow at 25 psi not less than 1.5 gpm",
+      "gold_quote": "fill valve flow of 1.7 gpm",
+      "pred_quote": "enclosure of NEMA 250 Type 12; fill valve flow at 25 psi not less than 1.5 gpm; and time t"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 84 13-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about the factory finish or salt-spray resistance.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 500 hours",
+      "pred_quote": "Humidifiers shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 84 13-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal does not mention fasteners or exposed hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 316 stainless steel",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 84 13-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL listing is stated.)",
+      "gold_text": "humidifiers shall be listed to UL 998",
+      "gold_quote": "ETL listed by Intertek to UL 998 and CSA C22.2 No. 104",
+      "pred_quote": "Humidifiers shall be listed to UL 998."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "23 84 13-2.11-r1",
+      "reason": "the submittal does not address this requirement (The requirement applies only where an outdoor enclosure is provided, and none is.)",
+      "gold_text": "outdoor enclosure insulation thickness shall be a minimum of 1.00 in.",
+      "gold_quote": "Indoor wall-mounted unit; no outdoor enclosure is furnished.",
+      "pred_quote": "Where an outdoor enclosure is provided, the outdoor enclosure insulation thickness shall b"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "23 84 13-2.5-r1",
+      "reason": "the submittal does not address this requirement (Only panel width is given; tube spacing is not stated.)",
+      "gold_text": "Dispersion panel width (in.)",
+      "gold_quote": "54 in.",
+      "pred_quote": "Assemblies shall have dispersion tube spacing not exceeding 6.0 in.; control"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.6,
+    "right": 12,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 2,
+    "deviation_recall": 0.3333,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.6667,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 12,
+      "right": 9
+     },
+     "deviates": {
+      "gold": 6,
+      "right": 2
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 09 23-2.3-r3",
+      "reason": "conflicting relay rating LED load at 120 V values in the submittal: 950 W, rated 750 W; required not less than 800 W",
+      "gold_text": "relay rating for LED load at 120 V not less than 800 W",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "adjustable time delay not more than 30 s; and relay rating for LED load at 120 V not less "
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about factory finish or salt spray.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 500 hours",
+      "pred_quote": "Sensors shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about fasteners or hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 316 stainless steel",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 09 23-2.7-r1",
+      "reason": "the submittal does not address this requirement (No wall-switch sensor major-motion coverage is stated. The 1,250 sq ft coverage at 10 ft is not identified as m",
+      "gold_text": "major-motion coverage of wall-switch sensors shall be not less than the largest private of",
+      "gold_quote": "wall-switch major-motion coverage of 170 sq ft",
+      "pred_quote": "The major-motion coverage of wall-switch sensors shall be not less than the largest privat"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 09 23-2.8-r1",
+      "reason": "a second check of the quotes did not confirm this deviation (A:CANNOT_TELL B:UNRESOLVED num:no); compare the submittal line with the requirement",
+      "gold_text": "sensing technology shall be [passive infrared (PIR)] [ultrasonic] [dual technology (PIR an",
+      "gold_quote": "using passive infrared (PIR)",
+      "pred_quote": "The sensing technology shall be [passive infrared (PIR)] [ultrasonic] [dual technology"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL listing is stated.)",
+      "gold_text": "devices shall be listed to UL 916",
+      "gold_quote": "ETL listed by Intertek to UL 916 (energy management equipment)",
+      "pred_quote": "Devices shall be listed to UL 916."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 09 23-2.10-r1",
+      "reason": "the submittal does not address this requirement (No power pack relay rating is stated.)",
+      "gold_text": "power pack relay rating shall be a minimum of 20 A",
+      "gold_quote": "power pack relay rating of 19 A",
+      "pred_quote": "Where a line-voltage power pack is provided, the power pack relay rating shall be a"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 09 23-2.11-r1",
+      "reason": "the submittal does not address this requirement (No wireless sensors are furnished, so the battery life requirement does not apply.)",
+      "gold_text": "battery life shall be at least 10 years",
+      "gold_quote": "All sensors are wired; no wireless sensors are furnished.",
+      "pred_quote": "Where wireless sensors are provided, the battery life shall be at least 10 years."
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.4,
+    "right": 8,
+    "wrong": 7,
+    "wrong_but_confident": 7,
+    "unsure": 5,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 1,
+    "deviation_recall": 0.2,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.6,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.3333,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 12,
+      "right": 7
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 1
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.3-r2",
+      "reason": "the submittal does not address this requirement (No minimum time delay is given.)",
+      "gold_text": "minimum adjustable time delay not more than 30 s",
+      "gold_quote": "20 s",
+      "pred_quote": "adjustable time delay not more than 30 s; and relay rating for LED load at 120 V not less "
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 09 23-2.3-r3",
+      "reason": "conflicting relay rating LED load at 120 V values in the submittal: 1,050 W, 600 W (superseded model LC-530-S); required not less than 800 W",
+      "gold_text": "relay rating for LED load at 120 V not less than 800 W",
+      "gold_quote": "LED load rating at 120 V of 1,050 W",
+      "pred_quote": "adjustable time delay not more than 30 s; and relay rating for LED load at 120 V not less "
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 09 23-2.4-r3",
+      "reason": "the submittal does not address this requirement (No operating temperature is given.)",
+      "gold_text": "standby power less than 0.5 W",
+      "gold_quote": "standby power of 0.7 W",
+      "pred_quote": "standby power less than 0.5 W; and upper operating temperature a minimum of 104 deg F."
+     },
+     {
+      "want": "missing",
+      "got": "deviates",
+      "id": "26 09 23-2.4-r2",
+      "reason": "standby power: requires less than 0.5 W, submittal states 0.7 W (0.7 W is not less than 0.5 W.)",
+      "gold_text": "upper operating temperature a minimum of 104 deg F",
+      "gold_quote": "",
+      "pred_quote": "standby power less than 0.5 W; and upper operating temperature a minimum of 104 deg F."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 09 23-2.5-r2",
+      "reason": "alignment guard: the cited spec text does not show the required value 140; the clause behind the verdict must be confirmed. Model said deviates: relay inrush cu",
+      "gold_text": "relay inrush current rating at least 120 A",
+      "gold_quote": "inrush rating of 130 A",
+      "pred_quote": "relay inrush current"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 09 23-2.6-r1",
+      "reason": "evidence depends on a document that was not supplied: General Note 2 (required salt-spray hours); exception details are not in the notes",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 300 hours",
+      "pred_quote": "Sensors shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 09 23-2.6-r2",
+      "reason": "evidence depends on a document that was not supplied: General Note 3 text is not provided",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 09 23-2.10-r1",
+      "reason": "submittal addresses the item but does not state power pack relay rating",
+      "gold_text": "power pack relay rating shall be a minimum of 20 A",
+      "gold_quote": "Low-voltage sensors with integral relays; no separate power pack.",
+      "pred_quote": "Where a line-voltage power pack is provided, the power pack relay rating shall be a"
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "26 09 23-2.11-r1",
+      "reason": "model judgement without field breakdown (No wireless sensors are furnished, so the battery life requirement is not applicable.)",
+      "gold_text": "battery life shall be at least 10 years",
+      "gold_quote": "All sensors are wired; no wireless sensors are furnished.",
+      "pred_quote": "Where wireless sensors are provided, the battery life shall be at least 10 years."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 09 23-2.12-r1",
+      "reason": "the submittal does not address this requirement (No minor-motion coverage is stated. The coverage at 10 ft is a different item.)",
+      "gold_text": "Minor-motion coverage at 9 ft (sq ft)",
+      "gold_quote": "272 sq ft",
+      "pred_quote": "Minor-motion coverage at 9 ft (sq ft) 300 minimum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.12-r2",
+      "reason": "the submittal does not address this requirement (No relay endurance is stated.)",
+      "gold_text": "Relay endurance (operations)",
+      "gold_quote": "125,000",
+      "pred_quote": "Relay endurance (operations) 100,000 minimum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.12-r3",
+      "reason": "the submittal does not address this requirement (No latency is stated.)",
+      "gold_text": "Sensor link latency (ms)",
+      "gold_quote": "130 ms",
+      "pred_quote": "Sensor link latency (ms) 250 maximum (a)"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.5,
+    "right": 10,
+    "wrong": 9,
+    "wrong_but_confident": 9,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 4,
+    "deviation_recall": 0.5714,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.7143,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 4,
+    "deviation_flagged_on_gold_rows": 4,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 4
+     },
+     "complies": {
+      "gold": 11,
+      "right": 5
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 09 23-2.3-r3",
+      "reason": "conflicting relay rating LED load at 120 V values in the submittal: 900 W, 500 W; required not less than 800 W",
+      "gold_text": "relay rating for LED load at 120 V not less than 800 W",
+      "gold_quote": "500 W",
+      "pred_quote": "adjustable time delay not more than 30 s; and relay rating for LED load at 120 V not less "
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.4-r3",
+      "reason": "the submittal does not address this requirement (The submittal gives no operating temperature.)",
+      "gold_text": "upper operating temperature a minimum of 104 deg F",
+      "gold_quote": "upper operating temperature of 128 deg F",
+      "pred_quote": "standby power less than 0.5 W; and upper operating temperature a minimum of 104 deg F."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.5-r1",
+      "reason": "the submittal does not address this requirement (The submittal has no photocell data.)",
+      "gold_text": "photocell range upper limit at least 300 fc",
+      "gold_quote": "photocell upper limit of 380 fc",
+      "pred_quote": "Sensors shall have photocell range upper limit at least 300 fc;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.5-r2",
+      "reason": "the submittal does not address this requirement (The submittal gives relay endurance in operations but no inrush rating.)",
+      "gold_text": "relay inrush current rating at least 120 A",
+      "gold_quote": "inrush rating of 140 A",
+      "pred_quote": "relay inrush current"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 09 23-2.5-r3",
+      "reason": "the submittal does not address this requirement (The submittal gives no dimming output data.)",
+      "gold_text": "dimming output of 0-10 V dc sinking 25 mA",
+      "gold_quote": "dimming output of 0-10 V dc sinking 10 mA",
+      "pred_quote": "at least 120 A; dimming output of 0-10 V dc sinking 25 mA; and housing projection below ce"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.6-r1",
+      "reason": "the submittal does not address this requirement (No finish or salt-spray information.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 600 hours",
+      "pred_quote": "Sensors shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 09 23-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 304 stainless steel",
+      "pred_quote": "Note 2; and fasteners and exposed hardware that are corrosion-resistant as defined in Gene"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL 916 listing stated.)",
+      "gold_text": "devices shall be listed to UL 916",
+      "gold_quote": "ETL listed by Intertek to UL 916 (energy management equipment)",
+      "pred_quote": "Devices shall be listed to UL 916."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 09 23-2.10-r1",
+      "reason": "the submittal does not address this requirement (No power pack rating given.)",
+      "gold_text": "power pack relay rating shall be a minimum of 20 A",
+      "gold_quote": "Low-voltage sensors with integral relays; no separate power pack.",
+      "pred_quote": "Where a line-voltage power pack is provided, the power pack relay rating shall be a"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 09 23-2.11-r1",
+      "reason": "the submittal does not address this requirement (No wireless sensor battery data.)",
+      "gold_text": "battery life shall be at least 10 years",
+      "gold_quote": "battery life of 12 years",
+      "pred_quote": "Where wireless sensors are provided, the battery life shall be at least 10 years."
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.6,
+    "right": 12,
+    "wrong": 6,
+    "wrong_but_confident": 6,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 3,
+    "deviation_recall": 0.5,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.8333,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 12,
+      "right": 8
+     },
+     "deviates": {
+      "gold": 6,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.3-r2",
+      "reason": "the submittal does not address this requirement (Neutral bus capacity is not stated.)",
+      "gold_text": "neutral bus capacity as a percentage of phase bus not less than 100%",
+      "gold_quote": "neutral bus capacity of 125%",
+      "pred_quote": "neutral bus capacity as a percentage of phase bus not less than 100%"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.6-r1",
+      "reason": "the submittal does not address this requirement (No factory finish or salt-spray data is given.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 900 hours",
+      "pred_quote": "Panelboards shall have factory finish meeting the salt-spray resistance stated in General "
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of Type 316 stainless steel",
+      "pred_quote": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 24 16-2.7-r1",
+      "reason": "the submittal does not address this requirement (No panelboard short-circuit rating is stated. The only interrupting rating given is for branch breakers, which ",
+      "gold_text": "short-circuit current rating shall be not less than the available fault current at the pan",
+      "gold_quote": "short-circuit current rating of 41 kA",
+      "pred_quote": "The short-circuit current rating shall be not less than the available fault current at the"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL listing is mentioned.)",
+      "gold_text": "panelboards shall be listed to UL 67",
+      "gold_quote": "listed to UL 67 by Intertek (ETL), also meeting NEMA PB 1",
+      "pred_quote": "Panelboards shall be listed to UL 67."
+     },
+     {
+      "want": "not_applicable",
+      "got": "complies",
+      "id": "26 24 16-2.10-r1",
+      "reason": "feed-through lug capacity No feed-through lugs are furnished. meets not less than 400 A where provided (The requirement applies only where feed-through lugs are",
+      "gold_text": "feed-through lug capacity shall be not less than 400 A",
+      "gold_quote": "No feed-through lugs are furnished.",
+      "pred_quote": "Where feed-through lugs are provided, the feed-through lug capacity shall be not less than"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 24 16-2.11-r1",
+      "reason": "conflicting SPD surge current rating per phase values in the submittal: 120 kA, 60 kA; required minimum 100 kA",
+      "gold_text": "SPD surge current rating per phase shall be a minimum of 100 kA",
+      "gold_quote": "60 kA",
+      "pred_quote": "Where an integral surge protective device is provided, the SPD surge current rating per"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 24 16-2.12-r1",
+      "reason": "conflicting bus current density values in the submittal: 875 A/sq in., 1,025 A/sq in.; required 1,000 A/sq in. maximum",
+      "gold_text": "Bus current density (A/sq in.)",
+      "gold_quote": "(2) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "Bus current density (A/sq in.) 1,000 maximum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.65,
+    "right": 13,
+    "wrong": 4,
+    "wrong_but_confident": 4,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 1,
+    "deviation_recall": 0.1667,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.5,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 1,
+    "deviation_flagged_on_gold_rows": 1,
+    "deviation_precision": 0.5,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 12,
+      "right": 11
+     },
+     "deviates": {
+      "gold": 6,
+      "right": 1
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 24 16-2.4-r1",
+      "reason": "the submittal does not address this requirement (Spare breaker spaces are not mentioned.)",
+      "gold_text": "spare breaker spaces not less than 20%",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "Interiors shall have spare breaker spaces not less than 20%"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 24 16-2.4-r2",
+      "reason": "alignment guard: required value 146 is not in requirement 26 24 16-2.4-r2; the verdict may belong to another clause. Model said deviates: gutter width: requires",
+      "gold_text": "gutter width at least 5.75 in.",
+      "gold_quote": "gutter width of 134 mm",
+      "pred_quote": "gutter width at least 5.75 in.; and bus"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 24 16-2.6-r1",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 24 16-2.1-r1; check whether it also affects this requirement",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 700 hours",
+      "pred_quote": "Panelboards shall have factory finish meeting the salt-spray resistance stated in General "
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 24 16-2.11-r1",
+      "reason": "evidence depends on a document that was not supplied: No integral SPD is furnished (provided separately by others).",
+      "gold_text": "SPD surge current rating per phase shall be a minimum of 100 kA",
+      "gold_quote": "No integral SPD is furnished (provided separately by others).",
+      "pred_quote": "Where an integral surge protective device is provided, the SPD surge current rating per"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.12-r1",
+      "reason": "the submittal does not address this requirement (No bus current density is stated. Only the bus temperature rise is given.)",
+      "gold_text": "Bus current density (A/sq in.)",
+      "gold_quote": "900 A/sq in.",
+      "pred_quote": "Bus current density (A/sq in.) 1,000 maximum"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 24 16-2.12-r2",
+      "reason": "the submittal does not address this requirement (No enclosure height is given. Only the cabinet width of 22 in. is stated.)",
+      "gold_text": "Enclosure height (in.)",
+      "gold_quote": "69 in.",
+      "pred_quote": "Enclosure height (in.) 72 maximum (a)"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 24 16-2.12-r3",
+      "reason": "impulse withstand voltage 7.5 kV meets 6.0 kV minimum (7.5 kV is above the 6.0 kV minimum.)",
+      "gold_text": "Impulse withstand voltage (kV)",
+      "gold_quote": "3.5 kV",
+      "pred_quote": "Impulse withstand voltage (kV) 6.0 minimum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.5,
+    "right": 10,
+    "wrong": 7,
+    "wrong_but_confident": 7,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 2,
+    "deviation_recall": 0.3333,
+    "deviation_surfaced": 4,
+    "surfaced_deviation_recall": 0.6667,
+    "deviation_predicted": 2,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "complies": {
+      "gold": 11,
+      "right": 7
+     },
+     "deviates": {
+      "gold": 6,
+      "right": 2
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.4-r1",
+      "reason": "the submittal does not address this requirement (Spare breaker spaces are not mentioned.)",
+      "gold_text": "spare breaker spaces not less than 20%",
+      "gold_quote": "spare spaces of 25%",
+      "pred_quote": "Interiors shall have spare breaker spaces not less than 20%"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.4-r2",
+      "reason": "the submittal does not address this requirement (Gutter width is not stated.)",
+      "gold_text": "gutter width at least 5.75 in.",
+      "gold_quote": "gutter width of 6.75 in.",
+      "pred_quote": "gutter width at least 5.75 in.; and bus"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.4-r3",
+      "reason": "the submittal does not address this requirement (Bus temperature rise is not stated.)",
+      "gold_text": "bus temperature rise at full load less than 65 deg C",
+      "gold_quote": "bus temperature rise of 54 deg C",
+      "pred_quote": "temperature rise at full load less than 65 deg C."
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 24 16-2.5-r2",
+      "reason": "conflicting branch breaker interrupting rating values in the submittal: 45 kA (1), the unit furnished for this project is rated 30 kA; required minimum 35 kA",
+      "gold_text": "branch breaker interrupting rating a minimum of 35 kA",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "branch breaker interrupting rating a minimum of 35 kA"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 24 16-2.5-r3",
+      "reason": "the submittal line cited here is already counted as a deviation against 26 24 16-2.5-r1; check whether it also affects this requirement",
+      "gold_text": "cabinet width a maximum of 20 in.",
+      "gold_quote": "cabinet width of 25 in.",
+      "pred_quote": "cabinet width a maximum of 20 in."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 24 16-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about the factory finish or salt-spray resistance.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 750 hours",
+      "pred_quote": "Panelboards shall have factory finish meeting the salt-spray resistance stated in General "
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 24 16-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal does not mention fasteners or exposed hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of zinc-electroplated steel (ASTM B633)",
+      "pred_quote": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 24 16-2.9-r1",
+      "reason": "the submittal does not address this requirement (The submittal does not mention a UL 67 listing.)",
+      "gold_text": "panelboards shall be listed to UL 67",
+      "gold_quote": "interior listed to UL 67 with a field-assembled enclosure (assembly not listed)",
+      "pred_quote": "Panelboards shall be listed to UL 67."
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 24 16-2.10-r1",
+      "reason": "the submittal does not address this requirement (The submittal does not mention feed-through lugs.)",
+      "gold_text": "feed-through lug capacity shall be not less than 400 A",
+      "gold_quote": "No feed-through lugs are furnished.",
+      "pred_quote": "Where feed-through lugs are provided, the feed-through lug capacity shall be not less than"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 24 16-2.11-r1",
+      "reason": "evidence depends on a document that was not supplied: No integral SPD is furnished (provided separately by others).",
+      "gold_text": "SPD surge current rating per phase shall be a minimum of 100 kA",
+      "gold_quote": "No integral SPD is furnished (provided separately by others).",
+      "pred_quote": "Where an integral surge protective device is provided, the SPD surge current rating per"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 5,
+    "wrong_but_confident": 4,
+    "unsure": 4,
+    "not_returned": 0,
+    "deviation_gold": 6,
+    "deviation_caught": 3,
+    "deviation_recall": 0.5,
+    "deviation_surfaced": 5,
+    "surfaced_deviation_recall": 0.8333,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 6,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "complies": {
+      "gold": 11,
+      "right": 7
+     },
+     "not_applicable": {
+      "gold": 2,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 29 13-2.3-r1",
+      "reason": "conflicting contactor rating values in the submittal: 55 A (with optional package), unit furnished for this project is rated 40 A; required not less than 45 A",
+      "gold_text": "contactor rating not less than 45 A",
+      "gold_quote": "(1) Value shown applies with the optional high-capacity package; the unit furnished for th",
+      "pred_quote": "Controllers shall have contactor rating not less than 45 A;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.5-r1",
+      "reason": "the submittal does not address this requirement (No control transformer capacity is given. The submittal mentions 24 V dc control only.)",
+      "gold_text": "control transformer capacity a minimum of 100 VA",
+      "gold_quote": "control transformer capacity of 175 VA",
+      "pred_quote": "Controllers shall have control transformer capacity a minimum of 100 VA; ambient temperatu"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.5-r3",
+      "reason": "the submittal does not address this requirement (Enclosure depth is not given.)",
+      "gold_text": "enclosure depth not more than 10.0 in.",
+      "gold_quote": "enclosure depth of 252 mm",
+      "pred_quote": "enclosure depth not more than 10.0 in.;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.6-r1",
+      "reason": "the submittal does not address this requirement (Only a painted steel enclosure is mentioned; no salt-spray performance is stated.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 1,000 hours",
+      "pred_quote": "Controllers shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 29 13-2.6-r2",
+      "reason": "the submittal does not address this requirement (Fasteners and hardware are not mentioned.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of zinc-electroplated steel (ASTM B633)",
+      "pred_quote": "and fasteners and exposed hardware that are corrosion-resistant as defined in General Note"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 29 13-2.7-r1",
+      "reason": "alignment guard: the cited spec text does not show the required value 22; the clause behind the verdict must be confirmed. Model said deviates: short-circuit cu",
+      "gold_text": "short-circuit current rating shall be not less than the available fault current at the con",
+      "gold_quote": "short-circuit current rating of 18 kA",
+      "pred_quote": "The short-circuit current rating shall be not less than the available fault current at the"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL listing is stated.)",
+      "gold_text": "controllers shall be listed to UL 60947-4-1",
+      "gold_quote": "listed to UL 60947-4-1",
+      "pred_quote": "Controllers shall be listed to UL 60947-4-1."
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 29 13-2.10-r1",
+      "reason": "submittal addresses the item but does not state selector switch contact rating",
+      "gold_text": "selector switch contact rating shall be not less than 10 A",
+      "gold_quote": "No HOA switch is furnished (remote control only).",
+      "pred_quote": "Where an HOA selector switch is provided, the selector switch contact rating shall be not"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 29 13-2.11-r1",
+      "reason": "submittal addresses the item but does not state space heater rating",
+      "gold_text": "space heater rating shall be a minimum of 50 W",
+      "gold_quote": "No enclosure space heater is furnished.",
+      "pred_quote": "Where an enclosure space heater is provided, the space heater rating shall be a minimum"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.65,
+    "right": 13,
+    "wrong": 4,
+    "wrong_but_confident": 4,
+    "unsure": 3,
+    "not_returned": 0,
+    "deviation_gold": 5,
+    "deviation_caught": 2,
+    "deviation_recall": 0.4,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.6,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 2,
+    "deviation_flagged_on_gold_rows": 2,
+    "deviation_precision": 0.6667,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 13,
+      "right": 10
+     },
+     "deviates": {
+      "gold": 5,
+      "right": 2
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 29 13-2.4-r1",
+      "reason": "conflicting pilot light rated life values in the submittal: 55,000 h, 40,000 h (superseded model MC-320-S); required minimum 50,000 h",
+      "gold_text": "pilot light rated life a minimum of 50,000 h",
+      "gold_quote": "pilot light life of 55,000 h",
+      "pred_quote": "Controllers shall have pilot light rated life a minimum of 50,000 h;"
+     },
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 29 13-2.6-r1",
+      "reason": "evidence depends on a document that was not supplied: General Note 2 (salt-spray threshold)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 650 hours",
+      "pred_quote": "Controllers shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "not_applicable",
+      "got": "unsure",
+      "id": "26 29 13-2.10-r1",
+      "reason": "submittal addresses the item but does not state selector switch contact rating",
+      "gold_text": "selector switch contact rating shall be not less than 10 A",
+      "gold_quote": "No HOA switch is furnished (remote control only).",
+      "pred_quote": "Where an HOA selector switch is provided, the selector switch contact rating shall be not"
+     },
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 29 13-2.11-r1",
+      "reason": "space heater rating 65 W meets minimum 50 W if provided (65 W is at least 50 W.)",
+      "gold_text": "space heater rating shall be a minimum of 50 W",
+      "gold_quote": "30 W",
+      "pred_quote": "Where an enclosure space heater is provided, the space heater rating shall be a minimum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.12-r1",
+      "reason": "the submittal does not address this requirement (The submittal gives no motor hp rating.)",
+      "gold_text": "Motor rating at 460 V (hp)",
+      "gold_quote": "35 hp",
+      "pred_quote": "Motor rating at 460 V (hp) 25 minimum"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.12-r2",
+      "reason": "the submittal does not address this requirement (The submittal gives no heat dissipation value.)",
+      "gold_text": "Heat dissipation at full load (W)",
+      "gold_quote": "75 W",
+      "pred_quote": "Heat dissipation at full load (W) 85 maximum"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 29 13-2.12-r3",
+      "reason": "the submittal does not address this requirement (The submittal gives no enclosure weight.)",
+      "gold_text": "Enclosure weight (lb)",
+      "gold_quote": "55 pounds",
+      "pred_quote": "Enclosure weight (lb) 60 maximum (a)"
+     }
+    ]
+   },
+   {
+    "gold": 20,
+    "accuracy": 0.55,
+    "right": 11,
+    "wrong": 8,
+    "wrong_but_confident": 8,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 7,
+    "deviation_caught": 3,
+    "deviation_recall": 0.4286,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.4286,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 11,
+      "right": 7
+     },
+     "deviates": {
+      "gold": 7,
+      "right": 3
+     },
+     "missing": {
+      "gold": 1,
+      "right": 1
+     },
+     "not_applicable": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 29 13-2.3-r1",
+      "reason": "submittal addresses the item but does not state contactor rating",
+      "gold_text": "contactor rating not less than 45 A",
+      "gold_quote": "contactor rating of 50 A",
+      "pred_quote": "Controllers shall have contactor rating not less than 45 A;"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 29 13-2.4-r2",
+      "reason": "the submittal does not address this requirement (No enclosure type given.)",
+      "gold_text": "enclosure of NEMA 250 Type 4X stainless steel",
+      "gold_quote": "enclosure of NEMA 250 Type 4 painted steel",
+      "pred_quote": "enclosure of NEMA 250 Type 4X stainless steel;"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 29 13-2.5-r1",
+      "reason": "the submittal does not address this requirement (Transformer capacity not stated; only control voltage.)",
+      "gold_text": "control transformer capacity a minimum of 100 VA",
+      "gold_quote": "control transformer capacity of 125 VA",
+      "pred_quote": "Controllers shall have control transformer capacity a minimum of 100 VA; ambient temperatu"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 29 13-2.5-r2",
+      "reason": "the submittal does not address this requirement (Not stated.)",
+      "gold_text": "ambient temperature rating not less than 104 deg F",
+      "gold_quote": "ambient rating of 35.1 deg C",
+      "pred_quote": "rating not less than 104 deg F;"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.6-r1",
+      "reason": "the submittal does not address this requirement (The submittal says nothing about factory finish or salt-spray resistance.)",
+      "gold_text": "factory finish meeting the salt-spray resistance stated in General Note 2",
+      "gold_quote": "finish salt-spray resistance (ASTM B117) of 1,300 hours",
+      "pred_quote": "Controllers shall have factory finish meeting the salt-spray resistance stated in General"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.6-r2",
+      "reason": "the submittal does not address this requirement (The submittal does not mention fasteners or exposed hardware.)",
+      "gold_text": "fasteners and exposed hardware that are corrosion-resistant as defined in General Note 3",
+      "gold_quote": "fasteners and exposed hardware of steel hot-dip galvanized to ASTM A153",
+      "pred_quote": "and fasteners and exposed hardware that are corrosion-resistant as defined in General Note"
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 29 13-2.9-r1",
+      "reason": "the submittal does not address this requirement (No UL listing is stated.)",
+      "gold_text": "controllers shall be listed to UL 60947-4-1",
+      "gold_quote": "built from listed components (assembly not listed or labeled)",
+      "pred_quote": "Controllers shall be listed to UL 60947-4-1."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 29 13-2.10-r1",
+      "reason": "the submittal does not address this requirement (No HOA selector switch is mentioned. The requirement applies only if one is provided.)",
+      "gold_text": "selector switch contact rating shall be not less than 10 A",
+      "gold_quote": "selector contact rating of 13 A",
+      "pred_quote": "Where an HOA selector switch is provided, the selector switch contact rating shall be not"
+     },
+     {
+      "want": "not_applicable",
+      "got": "missing",
+      "id": "26 29 13-2.11-r1",
+      "reason": "the submittal does not address this requirement (No space heater is mentioned. The requirement applies only if one is provided.)",
+      "gold_text": "space heater rating shall be a minimum of 50 W",
+      "gold_quote": "No enclosure space heater is furnished.",
+      "pred_quote": "Where an enclosure space heater is provided, the space heater rating shall be a minimum"
+     }
+    ]
+   }
+  ],
+  "bids": []
+ }
+}

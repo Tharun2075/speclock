@@ -1,0 +1,138 @@
+{
+  "package": "pkg-b-ups",
+  "spec_section": "26 33 53",
+  "synthetic": true,
+  "required_line_items": [
+    "Static UPS module, 500 kVA",
+    "Battery cabinet",
+    "Maintenance bypass cabinet",
+    "Delivery and rigging"
+  ],
+  "bids": [
+    {
+      "bidder": "Example Power Systems LLC (fictional)",
+      "file": "example-power.pdf",
+      "total_as_written": 245500.0,
+      "total_corrected": 245500.0,
+      "line_items": [
+        {
+          "item": "Static UPS module, 500 kVA",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 142000.0,
+          "extended": 142000.0
+        },
+        {
+          "item": "Battery cabinet",
+          "qty": 4,
+          "unit": "ea",
+          "unit_price": 18500.0,
+          "extended": 74000.0
+        },
+        {
+          "item": "Maintenance bypass cabinet",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 21000.0,
+          "extended": 21000.0
+        },
+        {
+          "item": "Delivery and rigging",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 8500.0,
+          "extended": 8500.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "exclusion_cover_letter",
+          "page": 1,
+          "quote": "Our price assumes start-up and commissioning by others.",
+          "note": "Exclusion appears only in cover letter prose; exclusions list is silent on it."
+        }
+      ]
+    },
+    {
+      "bidder": "Sample UPS Corp. (fictional)",
+      "file": "sample-ups.pdf",
+      "total_as_written": 240800.0,
+      "total_corrected": 246800.0,
+      "line_items": [
+        {
+          "item": "Static UPS module, 500 kVA",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 139500.0,
+          "extended": 139500.0
+        },
+        {
+          "item": "Battery cabinet",
+          "qty": 4,
+          "unit": "ea",
+          "unit_price": 19250.0,
+          "extended": 71000.0
+        },
+        {
+          "item": "Maintenance bypass cabinet",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 22400.0,
+          "extended": 22400.0
+        },
+        {
+          "item": "Delivery and rigging",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 7900.0,
+          "extended": 7900.0
+        }
+      ],
+      "traps": [
+        {
+          "type": "arithmetic_error",
+          "page": 2,
+          "quote": "Battery cabinet 4 ea 19,250.00 71,000.00",
+          "note": "4 x 19,250.00 = 77,000.00, but 71,000.00 is printed; total as written is understated by 6,000.00."
+        }
+      ]
+    },
+    {
+      "bidder": "Placeholder Energy Co. (fictional)",
+      "file": "placeholder-energy.pdf",
+      "total_as_written": 247000.0,
+      "total_corrected": 247000.0,
+      "line_items": [
+        {
+          "item": "Static UPS module, 500 kVA",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 145800.0,
+          "extended": 145800.0
+        },
+        {
+          "item": "Battery cabinet",
+          "qty": 4,
+          "unit": "ea",
+          "unit_price": 17900.0,
+          "extended": 71600.0
+        },
+        {
+          "item": "Maintenance bypass cabinet",
+          "qty": 1,
+          "unit": "ea",
+          "unit_price": 20500.0,
+          "extended": 20500.0
+        },
+        {
+          "item": "Delivery and rigging",
+          "qty": 1,
+          "unit": "ls",
+          "unit_price": 9100.0,
+          "extended": 9100.0
+        }
+      ],
+      "traps": []
+    }
+  ]
+}

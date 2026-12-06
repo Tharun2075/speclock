@@ -1,0 +1,5 @@
+ref,parameter,submitted,requirement,spec_page,sub_page,verdict
+8,support skirt network protocol,BACnet MS/TP,Option B Modbus RTU selected (1.4/2.2.Q),1,3,deviates
+11,lining enclosure rating,NEMA 12,all enclosures NEMA 4X (1.3.B),1,3,deviates
+13,inlet fitting seasonal efficiency,82.8 to 91.1 %,min 85.3 % (2.2.E) - range low end below,2,4,deviates
+17,inlet fitting coil face velocity,574 fpm,max 500 fpm (2.2.P),2,4,deviates

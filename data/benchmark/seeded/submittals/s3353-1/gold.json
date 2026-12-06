@@ -1,0 +1,90 @@
+{
+  "pair_id": "s3353-1",
+  "spec_section": "26 33 53",
+  "synthetic": true,
+  "submittal_file": "submittal.pdf",
+  "labels": [
+    {
+      "requirement_id": "26 33 53-2.1-s3",
+      "requirement_text": "Provide a UPS system that conforms to UL 1778 and consists of UPS module, battery system, battery protective device, [system cabinet, ]static bypass transfer switch, controls and monitoring, system protective devices, means of isolating the UPS system from the critical load, and remote monitoring interfaces.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "The UPS system conforms to UL 924 and consists of module, battery, and bypass.",
+      "why": "UL 924 stated; UL 1778 required."
+    },
+    {
+      "requirement_id": "26 33 53-2.2.11-s1",
+      "requirement_text": "Do not exceed 75 percent of the working voltage and current ratings as established by the manufacturer on solid-state power components and electronic devices.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "Solid-state parts are loaded to no more than 90 percent of the working ratings.",
+      "why": "90 percent stated; 75 percent required."
+    },
+    {
+      "requirement_id": "26 33 53-2.2.11-s3",
+      "requirement_text": "Use computer grade electrolytic capacitors and operate at no more than 95 percent of the voltage rating at the rectifier charging voltage.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Electrolytic capacitors are computer grade, run at no more than 95 percent of rated voltage.",
+      "why": "Matches 95 percent."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.2-s1",
+      "requirement_text": "Provide a UPS that complies with and is labeled compliant, with FCC Part 15, Subclass B, Class A.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "FCC Part 15, Class A",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.3-s2",
+      "requirement_text": "Provide control cabling that is at least No. 16 AWG extra-flexible stranded copper.",
+      "status": "deviates",
+      "submittal_page": 3,
+      "submittal_quote": "Note 1: Control cabling is No. 18 AWG stranded copper.",
+      "why": "Footnote states No. 18 AWG; at least No. 16 AWG required."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.3-s3",
+      "requirement_text": "Provide ribbon cables that are at least minimum No. 22 AWG.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "No. 22 AWG minimum",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.6-s1",
+      "requirement_text": "Install the UPS system in cabinets of heavy-duty structure meeting the NEMA PE 1 standards for floor mounting.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "NEMA PE 1 cabinet standard is never mentioned."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.8-s3",
+      "requirement_text": "Provide nameplates that are made of melamine plastic, 3 mm 0.125 inch thick, white with [black][_____] center core.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "Melamine, 3 mm, white with black core",
+      "why": "Matches the black option.",
+      "assumed_option": "black core"
+    },
+    {
+      "requirement_id": "26 33 53-2.3.8-s5",
+      "requirement_text": "Provide nameplates that are at least 25 by 65 mm 1.0 by 2.5 inches with a minimum lettering size of 6.35 mm 0.25 inch high normal block style.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Nameplate size and lettering are never mentioned."
+    },
+    {
+      "requirement_id": "26 33 53-2.4.3-s1",
+      "requirement_text": "Discharge time to end voltage: [10][15][30][_____] minutes, at 25 degrees C 77 degrees F.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "15 minutes at 25 degrees C",
+      "why": "Matches the 15 minute option.",
+      "assumed_option": "15 minutes"
+    }
+  ]
+}

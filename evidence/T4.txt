@@ -1,0 +1,13 @@
+PASS lists the 3 tools
+PASS level_bids: confidence in [0,1]
+PASS level_bids: sources non-empty
+PASS level_bids: usage present
+PASS level_bids: approval_required
+PASS extract_requirements: confidence in [0,1]
+PASS extract_requirements: sources non-empty
+PASS extract_requirements: usage present
+PASS extract_requirements: schema-valid items
+PASS check_submittal: confidence in [0,1]
+PASS check_submittal: sources non-empty
+PASS check_submittal: usage present
+T4 PASS

@@ -1,0 +1,155 @@
+{
+ "set": "heldout3",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 1.0,
+  "extraction_precision": 0.3333,
+  "compliance_accuracy": 0.9091,
+  "deviation_recall": 0.8571,
+  "deviation_caught": 6,
+  "deviation_surfaced": 6,
+  "surfaced_deviation_recall": 0.8571,
+  "deviation_precision": 0.8571,
+  "deviation_flagged": 7,
+  "deviation_flagged_true": 6,
+  "deviation_flagged_on_gold_rows": 6,
+  "deviation_gold": 7,
+  "compliance_rows": 20,
+  "accuracy_by_status": {
+   "complies": {
+    "gold": 10,
+    "right": 10,
+    "accuracy": 1.0
+   },
+   "deviates": {
+    "gold": 7,
+    "right": 6,
+    "accuracy": 0.8571
+   },
+   "missing": {
+    "gold": 3,
+    "right": 2,
+    "accuracy": 0.6667
+   }
+  },
+  "wrong_but_confident": 0,
+  "unsure": 1,
+  "not_returned": 0,
+  "bid_trap_recall": null,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 417,
+   "sources_valid": 417,
+   "rate": 1.0
+  }
+ },
+ "cost": {
+  "tokens": 146682,
+  "usd": 0.6866599999999999,
+  "seconds": 92.4
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 16,
+    "pred": 185,
+    "pred_on_labelled_pages": 51,
+    "recall": 1.0,
+    "precision": 0.3333
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 9,
+    "accuracy": 1.0,
+    "right": 9,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 1.0,
+    "accuracy_by_status": {
+     "complies": {
+      "gold": 4,
+      "right": 4
+     },
+     "deviates": {
+      "gold": 3,
+      "right": 3
+     },
+     "missing": {
+      "gold": 2,
+      "right": 2
+     }
+    },
+    "misses": []
+   },
+   {
+    "gold": 11,
+    "accuracy": 0.8182,
+    "right": 9,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 3,
+    "deviation_recall": 0.75,
+    "deviation_surfaced": 3,
+    "surfaced_deviation_recall": 0.75,
+    "deviation_predicted": 4,
+    "deviation_flagged_true": 3,
+    "deviation_flagged_on_gold_rows": 3,
+    "deviation_precision": 0.75,
+    "accuracy_by_status": {
+     "deviates": {
+      "gold": 4,
+      "right": 3
+     },
+     "complies": {
+      "gold": 6,
+      "right": 6
+     },
+     "missing": {
+      "gold": 1,
+      "right": 0
+     }
+    },
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "complies",
+      "id": "26 29 23-2.1-r2",
+      "reason": "standard UL 489 listed meets UL 489; not stated (not a rating): door interlocked external operator (UL 489 is stated but the door-interlocked external operator ",
+      "gold_text": "a. Input circuit breaker in accordance with UL 489 with a minimum of 10,000 amps symmetric",
+      "gold_quote": "Note 2: The input circuit breaker is UL 489 listed with 5,000 amps symmetrical interruptin",
+      "pred_quote": "a. Input circuit breaker in accordance with UL 489 with a minimum of 10,000 amps symmetric"
+     },
+     {
+      "want": "missing",
+      "got": "unsure",
+      "id": "26 29 23-2.1-r10",
+      "reason": "submittal addresses the item but does not state overload current",
+      "gold_text": "d. The ASD must be capable of supplying 110 percent of rated full load current for one min",
+      "gold_quote": "",
+      "pred_quote": "d. The ASD must be capable of supplying 110 percent of rated full load current for one min"
+     }
+    ]
+   }
+  ],
+  "bids": []
+ }
+}

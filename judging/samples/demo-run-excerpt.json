@@ -1,0 +1,137 @@
+{
+ "note": "First 3 requirements, 3 findings and 2 review-queue items of evidence/demo-run.json (synthetic submittal, public UFGS 26 33 53 spec).",
+ "requirements": [
+  {
+   "id": "26 33 53-2.1-r1",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s).",
+   "category": "material",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 15,
+     "quote": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s)."
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-r2",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "UPS must provide continuous regulated AC power using solid state conversion and operate from input source, battery or other approved means.",
+   "category": "other",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "continuous, regulated AC power to its output terminals using solid state conversion techniques, and be capable of operating from an input power"
+    }
+   ]
+  },
+  {
+   "id": "26 33 53-2.1-r3",
+   "section": "26 33 53",
+   "paragraph": "2.1",
+   "text": "UPS performance must not be degraded when operating without a system battery, if input AC is within tolerance.",
+   "category": "other",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "The performance of the UPS must not be degraded when operating without a system battery, provided the input AC source is"
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "requirement_id": "26 33 53-2.1-r1",
+   "status": "complies",
+   "confidence": 0.6,
+   "reason": "topology The UP-500 (fictional) is a double-conversion static UPS. meets continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS; not stated (not a rating): phase (Double-conversion static is stated, but three-phase and continuous duty are not stated.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 15,
+     "quote": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s)."
+    },
+    {
+     "doc": "submittal",
+     "page": 1,
+     "quote": "The UP-500 (fictional) is a double-conversion static UPS."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 33 53-2.1-r2",
+   "status": "unsure",
+   "confidence": 0.4,
+   "reason": "submittal addresses the item but does not state regulated AC power / operating sources",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "continuous, regulated AC power to its output terminals using solid state conversion techniques, and be capable of operating from an input power"
+    },
+    {
+     "doc": "submittal",
+     "page": 1,
+     "quote": "The UPS system conforms to UL 924 and consists of module, battery, and bypass."
+    }
+   ],
+   "handoff": {
+    "to": "engineer of record",
+    "reason": "Needs a decision by the engineer of record: submittal addresses the item but does not state regulated AC power / operating sources"
+   }
+  },
+  {
+   "requirement_id": "26 33 53-2.1-r3",
+   "status": "missing",
+   "confidence": 0.85,
+   "reason": "the submittal does not address this requirement (Operation without a battery is not mentioned.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-33-53",
+     "page": 16,
+     "quote": "The performance of the UPS must not be degraded when operating without a system battery, provided the input AC source is"
+    }
+   ],
+   "handoff": null
+  }
+ ],
+ "review_queue": [
+  {
+   "id": 1,
+   "run": "demo",
+   "requirement_id": "26 33 53-2.1-r2",
+   "reason": "Needs a decision by the engineer of record: submittal addresses the item but does not state regulated AC power / operating sources",
+   "to": "engineer of record",
+   "created": "2026-12-04T10:54:46Z",
+   "decision": null,
+   "decided_by": null,
+   "decided": null
+  },
+  {
+   "id": 2,
+   "run": "demo",
+   "requirement_id": "26 33 53-2.1-r8",
+   "reason": "Needs a decision by the engineer of record: model could not decide with enough confidence",
+   "to": "engineer of record",
+   "created": "2026-12-04T10:54:46Z",
+   "decision": null,
+   "decided_by": null,
+   "decided": null
+  }
+ ]
+}

@@ -1,0 +1,1799 @@
+{
+ "docs": {
+  "ufgs-26-23-00": "data/downloads/ufgs-26-23-00.pdf",
+  "s2623-1/submittal": "data/benchmark/seeded/submittals/s2623-1/submittal.pdf"
+ },
+ "requirements": [
+  {
+   "id": "26 23 00-2.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2",
+   "text": "IEEE C37.20.1 and UL 1558.",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "IEEE C37.20.1 and UL 1558."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Voltage rating: [480Y/277][208Y/120][_____] volts AC, [3][4]-wire [three-phase, [3][4]-wire][as indicated].",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "Voltage rating: [480Y/277][208Y/120][_____] volts AC, [3][4]-wire [three-phase, [3][4]-wire][as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-e-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness.",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-f-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and ASTM A153/A153M, as applicable.",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and ASTM A153/A153M, as applicable."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-g-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-s2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\"",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\""
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-a.1-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Phase bus bars: [uninsulated][insulated with an epoxy finish coating powder or insulating sleeve providing a minimum breakdown voltage of 16,000 volts per ASTM D149].",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Phase bus bars: [uninsulated][insulated with an epoxy finish coating powder or insulating sleeve providing a minimum breakdown voltage of 16,000 volts per ASTM D149]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-a.2-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Neutral bus: rated [100][_____] percent of the main bus continuous current rating[ as indicated].",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Neutral bus: rated [100][_____] percent of the main bus continuous current rating[ as indicated]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-d-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchgear.",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchgear."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-a-s1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "IEEE C37.13.",
+   "category": null,
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "IEEE C37.13."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-1.6.3-r1",
+   "section": "26 23 00",
+   "paragraph": "1.6.3",
+   "text": "Provide spare parts of same material and workmanship, interchangeable with original parts",
+   "category": "material",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "Provide spare parts that are of the same material and workmanship, meet the same requirements, and are interchangeable with the corresponding original parts furnished."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-1.6.3-r2",
+   "section": "26 23 00",
+   "paragraph": "1.6.3",
+   "text": "Provide 2 fuses of each type and size as spares",
+   "category": "submittal",
+   "parameter": "spare fuses quantity",
+   "value": "2",
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "a. Quantity 2 - Fuses of each type and size."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-1.7-r1",
+   "section": "26 23 00",
+   "paragraph": "1.7",
+   "text": "Equipment must be supported by convenient service organizations during warranty period",
+   "category": "warranty",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "Provide equipment items that are supported by service organizations reasonably convenient to the equipment installation"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2",
+   "text": "Switchgear to meet IEEE C37.20.1 and UL 1558",
+   "category": "standard",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "IEEE C37.20.1 and UL 1558."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Voltage rating of switchgear",
+   "category": "voltage",
+   "parameter": "voltage",
+   "value": "480Y/277 or 208Y/120",
+   "unit": "V",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "a. Voltage rating: [480Y/277][208Y/120][_____] volts AC, [3][4]-wire"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-r2",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Continuous current rating of main bus",
+   "category": "rating",
+   "parameter": "main bus current",
+   "value": null,
+   "unit": "A",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "b. Continuous current rating of the main bus: [_____ amperes][as"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-r3",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Short-circuit current rating",
+   "category": "short-circuit",
+   "parameter": "short-circuit current",
+   "value": null,
+   "unit": "A rms symmetrical",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "c. Short-circuit current rating: [_____ rms symmetrical amperes][as"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-r4",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Assembly rated to withstand mechanical forces from short-circuit at available fault current",
+   "category": "short-circuit",
+   "parameter": "available fault current",
+   "value": null,
+   "unit": "A symmetrical",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "d. The assembly must be rated to withstand mechanical forces exerted during short-circuit conditions"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-r5",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Bus system minimum ANSI short-circuit withstand rating tested per IEEE C37.20.1, CSA C22.2 No. 31, UL 1558",
+   "category": "short-circuit",
+   "parameter": "bus short-circuit withstand",
+   "value": null,
+   "unit": "A symmetrical",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "e. The bus system must have a minimum ANSI short-circuit withstand rating"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.1-r6",
+   "section": "26 23 00",
+   "paragraph": "2.2.1",
+   "text": "Switchgear UL listed and labeled",
+   "category": "standard",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "f. UL listed and labeled[ for its intended use][ as service entrance"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Vertical sections bolted together to form rigid assembly",
+   "category": "installation",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "a. Switchgear: consisting of vertical sections bolted together to form a rigid assembly"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-r2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Circuit breakers front accessible with rear load connections",
+   "category": "other",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "b. All circuit breakers: front accessible with rear load connections."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-r3",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Vertical insulating barriers between device section, main bus section, and cable compartment",
+   "category": "material",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "c. Compartmentalized switchgear: vertical insulating barriers between the front device section, the main bus section, and the cable"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-r4",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Space for future includes all components to be equipped for racking in a breaker",
+   "category": "other",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "\"space for future\" or \"space\" means to include all necessary components and hardware to be fully equipped for racking in"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-r5",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Insulating barriers per NEMA LI 1 GPO-3, minimum 6.35 mm thick",
+   "category": "material",
+   "parameter": "barrier thickness",
+   "value": "6.35",
+   "unit": "mm",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "e. Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-r6",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Moisture resistant coating on rough-cut barrier edges",
+   "category": "material",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "f. Moisture resistant coating: applied to all rough-cut edges of barriers."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2-r7",
+   "section": "26 23 00",
+   "paragraph": "2.2.2",
+   "text": "Arc-resistant switchgear tested per IEEE C37.20.7",
+   "category": "testing",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Switchgear: Arc-resistant[ Type 1[B][C]][ Type 2[B][C]], tested in accordance with IEEE C37.20.7."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Enclosure NEMA ICS 6 type",
+   "category": "standard",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "a. Enclosure: [ outdoor] NEMA ICS 6 Type [3R][1][_____][as"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-r2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Enclosure bolted with removable side and rear covers",
+   "category": "installation",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "b. Enclosure: bolted together with removable bolt-on side and[ hinged]"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-r3",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Bases, frames, channels corrosion resistant",
+   "category": "material",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "d. Bases, frames and channels of enclosure: corrosion resistant and"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-r4",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Galvanized steel per ASTM A123, A653 G90, A153",
+   "category": "standard",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "f. Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-r5",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Paint color ASTM D1535 light gray over rust inhibitor",
+   "category": "material",
+   "parameter": "paint color",
+   "value": "light gray No. 61 or No. 49",
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "g. Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-r6",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Infrared viewing window must be UL recognized",
+   "category": "standard",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "(1) The infrared viewing window must be a UL recognized component."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-r7",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Viewing window must maintain NEMA 250 rating",
+   "category": "rating",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "(3) Viewing window must maintaina the NEMA 250 environmental rating"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.1-r8",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.1",
+   "text": "Provide continuous thermal monitoring sensors for connections",
+   "category": "other",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "j. Provide a continuous thermal monitoring sensors and system for cable"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.2-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.2",
+   "text": "Switchgear certified Type 2B arc-resistant in NEMA 250 Type 1 enclosure per IEEE C37.20.7",
+   "category": "standard",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\""
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Insulated phase bus minimum breakdown voltage per ASTM D149",
+   "category": "voltage",
+   "parameter": "breakdown voltage",
+   "value": "16000",
+   "unit": "V",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "voltage of 16,000 volts per ASTM D149]."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-r2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Bus connections with hardened steel bolts",
+   "category": "material",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "b. Make bus connections and joints with hardened steel bolts."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.3-r3",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.3",
+   "text": "Copper ground bus 6.35 mm by 50.8 mm on each section",
+   "category": "material",
+   "parameter": "ground bus size",
+   "value": "6.35 x 50.8",
+   "unit": "mm",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "d. Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus"
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.7-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.7",
+   "text": "Label handles with device ampere rating and ON-OFF indication",
+   "category": "installation",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Label handles prominently to indicate device ampere rating, color coded for device type."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.8-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.8",
+   "text": "Equipment seismic qualified by 3rd party testing to ASCE 7/IBC, AC156",
+   "category": "testing",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "Equipment must be Seismic Qualified and Certified by 3rd party testing to meet ASCE 7/IBC."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.2.8-r2",
+   "section": "26 23 00",
+   "paragraph": "2.2.2.8",
+   "text": "Apply equipment importance factor 1.5 for seismic test",
+   "category": "testing",
+   "parameter": "importance factor",
+   "value": "1.5",
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "Apply an equipment importance factor of 1.5 for seismic test."
+    }
+   ]
+  },
+  {
+   "id": "26 23 00-2.2.3-r1",
+   "section": "26 23 00",
+   "paragraph": "2.2.3",
+   "text": "Provide protective devices; breakers per IEEE C37.13 drawout low-voltage power circuit breaker",
+   "category": "standard",
+   "parameter": null,
+   "value": null,
+   "unit": null,
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "a. IEEE C37.13. [120 Vac][ electrically][ manually] operated drawout,"
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "requirement_id": "26 23 00-2.2-s1",
+   "status": "deviates",
+   "confidence": 0.9,
+   "reason": "UL 1558: requires UL 1558, submittal states UL 891 (UL 891 is stated instead of UL 1558.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 13,
+     "quote": "IEEE C37.20.1 and UL 1558."
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 1,
+     "quote": "The assembly is built to IEEE C37.20.1 and UL 891."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 23 00-2.2.1-a-s1",
+   "status": "complies",
+   "confidence": 0.8,
+   "reason": "voltage 480Y/277 volts AC meets 480Y/277 (or as indicated) volts AC; wires/phase 4-wire three-phase meets 3 or 4-wire three-phase (Voltage and wiring configuration are stated and fit the options.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 14,
+     "quote": "Voltage rating: [480Y/277][208Y/120][_____] volts AC, [3][4]-wire [three-phase, [3][4]-wire][as indicated]."
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 1,
+     "quote": "Voltage rating is 480Y/277 volts AC, 4-wire three-phase."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 23 00-2.2.2-e-s1",
+   "status": "complies",
+   "confidence": 0.95,
+   "reason": "standard/type NEMA LI 1 Type GPO-3 meets NEMA LI 1, Type GPO-3; thickness 6.35 mm 0.25 inch thick meets 6.35 mm 0.25 inch minimum (Matches.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 15,
+     "quote": "Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness."
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 1,
+     "quote": "Insulating barriers are NEMA LI 1 Type GPO-3, 6.35 mm 0.25 inch thick."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 23 00-2.2.2.1-f-s1",
+   "status": "missing",
+   "confidence": 0.85,
+   "reason": "the submittal does not address this requirement (Galvanizing is not addressed.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and ASTM A153/A153M, as applicable."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 23 00-2.2.2.1-g-s1",
+   "status": "deviates",
+   "confidence": 0.95,
+   "reason": "paint color: requires ASTM D1535 light gray No. 61 or No. 49, submittal states ASTM D1535 dark gray No. 24 (Dark gray No. 24 is not light gray No. 61 or No. 49.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 16,
+     "quote": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor."
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 1,
+     "quote": "Paint color is ASTM D1535 dark gray No. 24 over rust inhibitor."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 23 00-2.2.2.2-s2",
+   "status": "unsure",
+   "confidence": 0.4,
+   "reason": "conflicting arc-resistant type values in the submittal: Type 2B per IEEE C37.20.7, Type 1B; required Type 2B",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 17,
+     "quote": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\""
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 1,
+     "quote": "The lineup is arc-resistant Type 2B per IEEE C37.20.7 as described on page 1."
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 2,
+     "quote": "Arc-resistant type Type 1B"
+    }
+   ],
+   "handoff": {
+    "to": "engineer of record",
+    "reason": "Needs a decision by the engineer of record: conflicting arc-resistant type values in the submittal: Type 2B per IEEE C37.20.7, Type 1B; required Type 2B"
+   }
+  },
+  {
+   "requirement_id": "26 23 00-2.2.2.3-a.1-s1",
+   "status": "deviates",
+   "confidence": 0.9,
+   "reason": "breakdown voltage: requires minimum 16,000 volts per ASTM D149 (if insulated), submittal states 12,000 volts per ASTM D149 (12,000 V is below the 16,000 V minimum.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Phase bus bars: [uninsulated][insulated with an epoxy finish coating powder or insulating sleeve providing a minimum breakdown voltage of 16,000 volts per ASTM D149]."
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 3,
+     "quote": "Phase bus insulation provides a breakdown voltage of 12,000 volts per ASTM D149."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 23 00-2.2.2.3-a.2-s1",
+   "status": "complies",
+   "confidence": 0.95,
+   "reason": "neutral bus rating 100 percent of the main bus continuous current rating meets 100 percent of main bus continuous current rating (Matches.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Neutral bus: rated [100][_____] percent of the main bus continuous current rating[ as indicated]."
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 1,
+     "quote": "Neutral bus is rated 100 percent of the main bus continuous current rating."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 23 00-2.2.2.3-d-s1",
+   "status": "missing",
+   "confidence": 0.85,
+   "reason": "the submittal does not address this requirement (The ground bus is not addressed.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 18,
+     "quote": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchgear."
+    }
+   ],
+   "handoff": null
+  },
+  {
+   "requirement_id": "26 23 00-2.2.3-a-s1",
+   "status": "complies",
+   "confidence": 0.9,
+   "reason": "standard IEEE C37.13 meets IEEE C37.13 (Standard stated.)",
+   "sources": [
+    {
+     "doc": "ufgs-26-23-00",
+     "page": 19,
+     "quote": "IEEE C37.13."
+    },
+    {
+     "doc": "s2623-1/submittal",
+     "page": 2,
+     "quote": "Breaker standard IEEE C37.13"
+    }
+   ],
+   "handoff": null
+  }
+ ],
+ "extract_report": null,
+ "check_report": {
+  "sub_doc": "s2623-1/submittal",
+  "requirements": 10,
+  "audit": [
+   {
+    "requirement_id": "26 23 00-2.2-s1",
+    "model_status": "deviates",
+    "model_confidence": 0.9,
+    "fields": [
+     {
+      "field": "IEEE C37.20.1",
+      "required": "IEEE C37.20.1",
+      "stated": [
+       "built to IEEE C37.20.1"
+      ],
+      "result": "match",
+      "quote_pages": [
+       1
+      ]
+     },
+     {
+      "field": "UL 1558",
+      "required": "UL 1558",
+      "stated": [
+       "UL 891"
+      ],
+      "result": "mismatch",
+      "quote_pages": [
+       1
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "deviates",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.1-a-s1",
+    "model_status": "complies",
+    "model_confidence": 0.8,
+    "fields": [
+     {
+      "field": "voltage",
+      "required": "480Y/277 (or as indicated) volts AC",
+      "stated": [
+       "480Y/277 volts AC"
+      ],
+      "result": "match",
+      "quote_pages": [
+       1
+      ]
+     },
+     {
+      "field": "wires/phase",
+      "required": "3 or 4-wire three-phase",
+      "stated": [
+       "4-wire three-phase"
+      ],
+      "result": "match",
+      "quote_pages": [
+       1
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "complies",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.2-e-s1",
+    "model_status": "complies",
+    "model_confidence": 0.95,
+    "fields": [
+     {
+      "field": "standard/type",
+      "required": "NEMA LI 1, Type GPO-3",
+      "stated": [
+       "NEMA LI 1 Type GPO-3"
+      ],
+      "result": "match",
+      "quote_pages": [
+       1
+      ]
+     },
+     {
+      "field": "thickness",
+      "required": "6.35 mm 0.25 inch minimum",
+      "stated": [
+       "6.35 mm 0.25 inch thick"
+      ],
+      "result": "match",
+      "quote_pages": [
+       1
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "complies",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.2.1-f-s1",
+    "model_status": "missing",
+    "model_confidence": 0.85,
+    "fields": [
+     {
+      "field": "galvanized steel standards",
+      "required": "ASTM A123/A123M, A653/A653M G90, A153/A153M",
+      "stated": [],
+      "result": "not_stated",
+      "quote_pages": []
+     }
+    ],
+    "needs_document": null,
+    "decided": "missing",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.2.1-g-s1",
+    "model_status": "deviates",
+    "model_confidence": 0.95,
+    "fields": [
+     {
+      "field": "paint color",
+      "required": "ASTM D1535 light gray No. 61 or No. 49",
+      "stated": [
+       "ASTM D1535 dark gray No. 24"
+      ],
+      "result": "mismatch",
+      "quote_pages": [
+       1
+      ]
+     },
+     {
+      "field": "rust inhibitor",
+      "required": "over rust inhibitor",
+      "stated": [
+       "over rust inhibitor"
+      ],
+      "result": "match",
+      "quote_pages": [
+       1
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "deviates",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.2.2-s2",
+    "model_status": "deviates",
+    "model_confidence": 0.8,
+    "fields": [
+     {
+      "field": "arc-resistant type",
+      "required": "Type 2B",
+      "stated": [
+       "Type 2B per IEEE C37.20.7",
+       "Type 1B"
+      ],
+      "result": "conflict",
+      "quote_pages": [
+       1,
+       2
+      ]
+     },
+     {
+      "field": "enclosure",
+      "required": "NEMA 250 Type 1",
+      "stated": [],
+      "result": "not_stated",
+      "quote_pages": []
+     }
+    ],
+    "needs_document": null,
+    "decided": "unsure",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.2.3-a.1-s1",
+    "model_status": "deviates",
+    "model_confidence": 0.9,
+    "fields": [
+     {
+      "field": "breakdown voltage",
+      "required": "minimum 16,000 volts per ASTM D149 (if insulated)",
+      "stated": [
+       "12,000 volts per ASTM D149"
+      ],
+      "result": "mismatch",
+      "quote_pages": [
+       3
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "deviates",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.2.3-a.2-s1",
+    "model_status": "complies",
+    "model_confidence": 0.95,
+    "fields": [
+     {
+      "field": "neutral bus rating",
+      "required": "100 percent of main bus continuous current rating",
+      "stated": [
+       "100 percent of the main bus continuous current rating"
+      ],
+      "result": "match",
+      "quote_pages": [
+       1
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "complies",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.2.3-d-s1",
+    "model_status": "missing",
+    "model_confidence": 0.85,
+    "fields": [
+     {
+      "field": "ground bus size/material",
+      "required": "6.35 mm by 50.8 mm copper, full length",
+      "stated": [],
+      "result": "not_stated",
+      "quote_pages": []
+     }
+    ],
+    "needs_document": null,
+    "decided": "missing",
+    "dropped_quotes": []
+   },
+   {
+    "requirement_id": "26 23 00-2.2.3-a-s1",
+    "model_status": "complies",
+    "model_confidence": 0.9,
+    "fields": [
+     {
+      "field": "standard",
+      "required": "IEEE C37.13",
+      "stated": [
+       "IEEE C37.13"
+      ],
+      "result": "match",
+      "quote_pages": [
+       2
+      ]
+     }
+    ],
+    "needs_document": null,
+    "decided": "complies",
+    "dropped_quotes": []
+   }
+  ],
+  "injection_hits": [],
+  "usage": {
+   "model": "claude-sonnet-5-5",
+   "input_tokens": 3327,
+   "output_tokens": 2205,
+   "usd": 0.028704,
+   "seconds": 11.195760542002972,
+   "attempts": 1,
+   "errors": []
+  },
+  "status_counts": {
+   "complies": 4,
+   "deviates": 3,
+   "missing": 2,
+   "unsure": 1
+  }
+ },
+ "extraction_live": {
+  "pages": [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "requirements": [
+   {
+    "id": "26 23 00-1.6.3-r1",
+    "section": "26 23 00",
+    "paragraph": "1.6.3",
+    "text": "Provide spare parts of same material and workmanship, interchangeable with original parts",
+    "category": "material",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 13,
+      "quote": "Provide spare parts that are of the same material and workmanship, meet the same requirements, and are interchangeable with the corresponding original parts furnished."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-1.6.3-r2",
+    "section": "26 23 00",
+    "paragraph": "1.6.3",
+    "text": "Provide 2 fuses of each type and size as spares",
+    "category": "submittal",
+    "parameter": "spare fuses quantity",
+    "value": "2",
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 13,
+      "quote": "a. Quantity 2 - Fuses of each type and size."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-1.7-r1",
+    "section": "26 23 00",
+    "paragraph": "1.7",
+    "text": "Equipment must be supported by convenient service organizations during warranty period",
+    "category": "warranty",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 13,
+      "quote": "Provide equipment items that are supported by service organizations reasonably convenient to the equipment installation"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2",
+    "text": "Switchgear to meet IEEE C37.20.1 and UL 1558",
+    "category": "standard",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 13,
+      "quote": "IEEE C37.20.1 and UL 1558."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.1-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2.1",
+    "text": "Voltage rating of switchgear",
+    "category": "voltage",
+    "parameter": "voltage",
+    "value": "480Y/277 or 208Y/120",
+    "unit": "V",
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "a. Voltage rating: [480Y/277][208Y/120][_____] volts AC, [3][4]-wire"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.1-r2",
+    "section": "26 23 00",
+    "paragraph": "2.2.1",
+    "text": "Continuous current rating of main bus",
+    "category": "rating",
+    "parameter": "main bus current",
+    "value": null,
+    "unit": "A",
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "b. Continuous current rating of the main bus: [_____ amperes][as"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.1-r3",
+    "section": "26 23 00",
+    "paragraph": "2.2.1",
+    "text": "Short-circuit current rating",
+    "category": "short-circuit",
+    "parameter": "short-circuit current",
+    "value": null,
+    "unit": "A rms symmetrical",
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "c. Short-circuit current rating: [_____ rms symmetrical amperes][as"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.1-r4",
+    "section": "26 23 00",
+    "paragraph": "2.2.1",
+    "text": "Assembly rated to withstand mechanical forces from short-circuit at available fault current",
+    "category": "short-circuit",
+    "parameter": "available fault current",
+    "value": null,
+    "unit": "A symmetrical",
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "d. The assembly must be rated to withstand mechanical forces exerted during short-circuit conditions"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.1-r5",
+    "section": "26 23 00",
+    "paragraph": "2.2.1",
+    "text": "Bus system minimum ANSI short-circuit withstand rating tested per IEEE C37.20.1, CSA C22.2 No. 31, UL 1558",
+    "category": "short-circuit",
+    "parameter": "bus short-circuit withstand",
+    "value": null,
+    "unit": "A symmetrical",
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "e. The bus system must have a minimum ANSI short-circuit withstand rating"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.1-r6",
+    "section": "26 23 00",
+    "paragraph": "2.2.1",
+    "text": "Switchgear UL listed and labeled",
+    "category": "standard",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "f. UL listed and labeled[ for its intended use][ as service entrance"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2.2",
+    "text": "Vertical sections bolted together to form rigid assembly",
+    "category": "installation",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "a. Switchgear: consisting of vertical sections bolted together to form a rigid assembly"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2-r2",
+    "section": "26 23 00",
+    "paragraph": "2.2.2",
+    "text": "Circuit breakers front accessible with rear load connections",
+    "category": "other",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "b. All circuit breakers: front accessible with rear load connections."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2-r3",
+    "section": "26 23 00",
+    "paragraph": "2.2.2",
+    "text": "Vertical insulating barriers between device section, main bus section, and cable compartment",
+    "category": "material",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 14,
+      "quote": "c. Compartmentalized switchgear: vertical insulating barriers between the front device section, the main bus section, and the cable"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2-r4",
+    "section": "26 23 00",
+    "paragraph": "2.2.2",
+    "text": "Space for future includes all components to be equipped for racking in a breaker",
+    "category": "other",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 15,
+      "quote": "\"space for future\" or \"space\" means to include all necessary components and hardware to be fully equipped for racking in"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2-r5",
+    "section": "26 23 00",
+    "paragraph": "2.2.2",
+    "text": "Insulating barriers per NEMA LI 1 GPO-3, minimum 6.35 mm thick",
+    "category": "material",
+    "parameter": "barrier thickness",
+    "value": "6.35",
+    "unit": "mm",
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 15,
+      "quote": "e. Insulating barriers: provided in accordance with NEMA LI 1, Type GPO-3, 6.35 mm 0.25 inch minimum thickness."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2-r6",
+    "section": "26 23 00",
+    "paragraph": "2.2.2",
+    "text": "Moisture resistant coating on rough-cut barrier edges",
+    "category": "material",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 15,
+      "quote": "f. Moisture resistant coating: applied to all rough-cut edges of barriers."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2-r7",
+    "section": "26 23 00",
+    "paragraph": "2.2.2",
+    "text": "Arc-resistant switchgear tested per IEEE C37.20.7",
+    "category": "testing",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 15,
+      "quote": "Switchgear: Arc-resistant[ Type 1[B][C]][ Type 2[B][C]], tested in accordance with IEEE C37.20.7."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.1-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.1",
+    "text": "Enclosure NEMA ICS 6 type",
+    "category": "standard",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 15,
+      "quote": "a. Enclosure: [ outdoor] NEMA ICS 6 Type [3R][1][_____][as"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.1-r2",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.1",
+    "text": "Enclosure bolted with removable side and rear covers",
+    "category": "installation",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 15,
+      "quote": "b. Enclosure: bolted together with removable bolt-on side and[ hinged]"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.1-r3",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.1",
+    "text": "Bases, frames, channels corrosion resistant",
+    "category": "material",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 16,
+      "quote": "d. Bases, frames and channels of enclosure: corrosion resistant and"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.1-r4",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.1",
+    "text": "Galvanized steel per ASTM A123, A653 G90, A153",
+    "category": "standard",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 16,
+      "quote": "f. Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.1-r5",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.1",
+    "text": "Paint color ASTM D1535 light gray over rust inhibitor",
+    "category": "material",
+    "parameter": "paint color",
+    "value": "light gray No. 61 or No. 49",
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 16,
+      "quote": "g. Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.1-r6",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.1",
+    "text": "Infrared viewing window must be UL recognized",
+    "category": "standard",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 16,
+      "quote": "(1) The infrared viewing window must be a UL recognized component."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.1-r7",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.1",
+    "text": "Viewing window must maintain NEMA 250 rating",
+    "category": "rating",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 16,
+      "quote": "(3) Viewing window must maintaina the NEMA 250 environmental rating"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.1-r8",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.1",
+    "text": "Provide continuous thermal monitoring sensors for connections",
+    "category": "other",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 16,
+      "quote": "j. Provide a continuous thermal monitoring sensors and system for cable"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.2-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.2",
+    "text": "Switchgear certified Type 2B arc-resistant in NEMA 250 Type 1 enclosure per IEEE C37.20.7",
+    "category": "standard",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 17,
+      "quote": "Switchgear must be certified as Type 2B arc-resistant in a NEMA 250 Type 1 enclosure.\""
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.3-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.3",
+    "text": "Insulated phase bus minimum breakdown voltage per ASTM D149",
+    "category": "voltage",
+    "parameter": "breakdown voltage",
+    "value": "16000",
+    "unit": "V",
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 18,
+      "quote": "voltage of 16,000 volts per ASTM D149]."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.3-r2",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.3",
+    "text": "Bus connections with hardened steel bolts",
+    "category": "material",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 18,
+      "quote": "b. Make bus connections and joints with hardened steel bolts."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.3-r3",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.3",
+    "text": "Copper ground bus 6.35 mm by 50.8 mm on each section",
+    "category": "material",
+    "parameter": "ground bus size",
+    "value": "6.35 x 50.8",
+    "unit": "mm",
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 18,
+      "quote": "d. Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus"
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.7-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.7",
+    "text": "Label handles with device ampere rating and ON-OFF indication",
+    "category": "installation",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 18,
+      "quote": "Label handles prominently to indicate device ampere rating, color coded for device type."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.8-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.8",
+    "text": "Equipment seismic qualified by 3rd party testing to ASCE 7/IBC, AC156",
+    "category": "testing",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 19,
+      "quote": "Equipment must be Seismic Qualified and Certified by 3rd party testing to meet ASCE 7/IBC."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.2.8-r2",
+    "section": "26 23 00",
+    "paragraph": "2.2.2.8",
+    "text": "Apply equipment importance factor 1.5 for seismic test",
+    "category": "testing",
+    "parameter": "importance factor",
+    "value": "1.5",
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 19,
+      "quote": "Apply an equipment importance factor of 1.5 for seismic test."
+     }
+    ]
+   },
+   {
+    "id": "26 23 00-2.2.3-r1",
+    "section": "26 23 00",
+    "paragraph": "2.2.3",
+    "text": "Provide protective devices; breakers per IEEE C37.13 drawout low-voltage power circuit breaker",
+    "category": "standard",
+    "parameter": null,
+    "value": null,
+    "unit": null,
+    "sources": [
+     {
+      "doc": "ufgs-26-23-00",
+      "page": 19,
+      "quote": "a. IEEE C37.13. [120 Vac][ electrically][ manually] operated drawout,"
+     }
+    ]
+   }
+  ],
+  "report": {
+   "section": "26 23 00",
+   "doc": "ufgs-26-23-00",
+   "extracted": 33,
+   "kept": 33,
+   "dropped": [],
+   "injection_hits": [],
+   "usage": {
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 7673,
+    "output_tokens": 3678,
+    "usd": 0.052126,
+    "seconds": 20.005857167001523,
+    "attempts": 1,
+    "errors": []
+   }
+  }
+ },
+ "seconds": 36.3
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "pair": "r12-s02-submittal",
+  "pi": 2,
+  "req": "26 33 53-2.1-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.D Rectifier module service clearance shall be not less than 58 in."
+ },
+ {
+  "pair": "r12-s03-submittal",
+  "pi": 20,
+  "req": "22 11 23-2.9-r4",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Support skirt flow rate minimum 513 GPM"
+ },
+ {
+  "pair": "r12-s04-submittal",
+  "pi": 8,
+  "req": "23 21 23-2.2.N-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Terminal box flow rate shall be at least 314 GPM."
+ },
+ {
+  "pair": "r12-s04-submittal",
+  "pi": 10,
+  "req": "23 21 23-2.2.P-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Mechanical seal design life shall be at least 34 years."
+ },
+ {
+  "pair": "r12-s04-submittal",
+  "pi": 14,
+  "req": "23 21 23-2.2.T-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Bearing frame design life shall be at least 21 years."
+ },
+ {
+  "pair": "r12-s05-submittal",
+  "pi": 20,
+  "req": "27 51 16-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Power stage flow rate minimum 394 GPM"
+ },
+ {
+  "pair": "r12-s06-submittal",
+  "pi": 1,
+  "req": "14 21 00-2.2.B-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Power unit operating weight shall be no more than 2863 lb."
+ },
+ {
+  "pair": "r12-s06-submittal",
+  "pi": 10,
+  "req": "14 21 00-2.2.Q-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Controller cabinet rated capacity minimum 533 MBH."
+ },
+ {
+  "pair": "r12-s07-submittal",
+  "pi": 11,
+  "req": "11 40 00-2.2.S-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Make-up air duct sound level shall be no more than 45 dB(A)."
+ },
+ {
+  "pair": "r12-s08-submittal",
+  "pi": 17,
+  "req": "32 84 00-2.9-r2",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Enclosure door operating weight shall be no more than 1630 lb"
+ },
+ {
+  "pair": "r12-s08-submittal",
+  "pi": 20,
+  "req": "32 84 00-2.9-r5",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Rain sensor input design pressure shall be at least 160 psi"
+ },
+ {
+  "pair": "r12-s10-submittal",
+  "pi": 21,
+  "req": "26 33 53-2.9-r3",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Cooling fan operating weight shall not exceed 1331 lb"
+ },
+ {
+  "pair": "r12-s11-submittal",
+  "pi": 2,
+  "req": "22 11 23-2.2.C-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": true,
+  "quote": "Gauge assembly operating weight shall be no more than 1329 lb."
+ },
+ {
+  "pair": "r12-s12-submittal",
+  "pi": 21,
+  "req": "23 21 23-2.9-r5",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Flange set operating weight shall not exceed 1863 lb"
+ },
+ {
+  "pair": "r12-s13-submittal",
+  "pi": 17,
+  "req": "27 51 16-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Input module airflow shall be not less than 2368 CFM"
+ },
+ {
+  "pair": "r12-s14-submittal",
+  "pi": 10,
+  "req": "14 21 00-2.2.R-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.R Car frame design life minimum 12 years."
+ },
+ {
+  "pair": "r12-s15-submittal",
+  "pi": 6,
+  "req": "11 40 00-2.2.J-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": true,
+  "quote": "2.2.J Exhaust plenum rated capacity shall be not less than 127 MBH."
+ },
+ {
+  "pair": "r12-s15-submittal",
+  "pi": 8,
+  "req": "11 40 00-2.2.L-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.L Exhaust fan full-load current maximum 128 A."
+ },
+ {
+  "pair": "r12-s18-submittal",
+  "pi": 6,
+  "req": "26 33 53-2.2.S-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.S Enclosure frame seasonal efficiency minimum 98.9 %."
+ },
+ {
+  "pair": "r12-s21-submittal",
+  "pi": 0,
+  "req": "27 51 16-2.2.A-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.A Monitor panel rated capacity minimum 687 MBH."
+ },
+ {
+  "pair": "r12-s21-submittal",
+  "pi": 2,
+  "req": "27 51 16-2.2.C-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.C Speaker line card flow rate minimum 60 GPM."
+ },
+ {
+  "pair": "r12-s21-submittal",
+  "pi": 15,
+  "req": "27 51 16-2.2.T-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "2.2.T Power stage sound level shall not exceed 64 dB(A)."
+ },
+ {
+  "pair": "r12-s22-submittal",
+  "pi": 17,
+  "req": "14 21 00-2.9-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Buffer rated capacity minimum 467 MBH"
+ },
+ {
+  "pair": "r12-s24-submittal",
+  "pi": 9,
+  "req": "32 84 00-2.2.M-r1",
+  "aligned": false,
+  "gold_status": "complies",
+  "trap": "table_vs_text",
+  "any_deviates_link": false,
+  "quote": "Enclosure door sound level shall not exceed 43 dB(A)."
+ }
+]

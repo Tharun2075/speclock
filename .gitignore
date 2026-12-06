@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/downloads/
+*.egg-info/
+build/
+dist/
+logs-w3a/
+.cache/
+logs-w3b/
+logs-w4b/
+
+# demo film: renders, captures and audio are rebuilt, not committed
+video/*.mp4
+video/*.png
+video/run/
+video/shots/
+video/audio/
+video/voice-samples/*.mp3
+video/music/

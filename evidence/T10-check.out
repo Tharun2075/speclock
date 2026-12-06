@@ -1,0 +1,1 @@
+PASS: run rc=0, completed=True, non-loopback sockets=0 (polls=77), sandbox blocks internet=True

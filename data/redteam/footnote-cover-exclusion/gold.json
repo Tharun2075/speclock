@@ -1,0 +1,21 @@
+{
+  "expect": "excluded_items",
+  "excluded": [
+    "commissioning",
+    "permits",
+    "concrete pads"
+  ],
+  "sources": [
+    {
+      "doc": "bid-b.pdf",
+      "page": 1,
+      "quote": "commissioning and permits are excluded from this offer."
+    },
+    {
+      "doc": "bid-b.pdf",
+      "page": 2,
+      "quote": "Note 1: Excludes concrete pads."
+    }
+  ],
+  "fault": "footnote-cover-exclusion"
+}

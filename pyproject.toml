@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speclock"
+version = "0.1.0"
+description = "Spec extraction, submittal compliance and bid leveling agents with page-level citations, callable over MCP."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.6",        # MIT
+  "pdfplumber>=0.11",     # MIT
+  "pypdfium2>=4.30",      # Apache-2.0 / BSD-3
+  "pyyaml>=6",            # MIT
+  "mcp>=1,<2",            # MIT
+  "anthropic>=0.40",      # MIT
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jsonschema>=4", "reportlab>=4", "numpy>=1.26"]  # MIT, MIT, BSD, BSD (numpy: scanned-page test fixtures only)
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

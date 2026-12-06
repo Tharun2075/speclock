@@ -1,0 +1,1010 @@
+{
+  "generated_by": "scripts/gen_claims.py",
+  "rule": "strict recall counts unsure as a miss; surfaced recall = deviates or unsure; synthetic data, error bar about +/-10 points; no time-saved or engineer-confirmed claims",
+  "current_main": "r12",
+  "rows": [
+    {
+      "id": "g12t",
+      "label": "fresh holdout text, release defaults with the precedence resolver",
+      "dataset": "fresh holdout: 480 synthetic gold rows, 84 deviations, text PDFs, fresh pairs",
+      "status": "current release, fresh holdout, measured once after the resolver was tuned on tuning set 1 and tuning set 2 only (not sealed)",
+      "build": "w38-release (w36-release + SPECLOCK_PRECISION=1 precedence resolver as a default)",
+      "evidence_files": [
+        "evidence/G12-results.json",
+        "evidence/W38A-score-g12-text.txt"
+      ],
+      "strict_recall": {
+        "num": 71,
+        "den": 84,
+        "pct": 84.5
+      },
+      "surfaced_recall": {
+        "num": 80,
+        "den": 84,
+        "pct": 95.2
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 71,
+        "den": 78,
+        "pct": 91.0
+      },
+      "false_clears": 0,
+      "unsure": 43,
+      "citations": {
+        "valid": 1033,
+        "checked": 1033
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points; one run, no tuning after the result; not a sealed holdout claim",
+        "fresh holdout was NOT tuned on: the resolver was tuned on tuning set 1 and tuning set 2 text and then run once on fresh holdout; strict precision 91.0% (78 flags, 71 true), recall unchanged at 84.5%; gold-row precision 97.3% (71/73)",
+        "the resolver only acts when the spec states which of the table or the paragraph governs (every synthetic spec does); a real spec without that clause is untouched and nothing folds (checked: evidence/W38A-REPORT-believe.md)",
+        "weak kind: general_note 6/10; zero false clears"
+      ],
+      "gold_row_precision_pct": 97.3,
+      "cost_usd": 3.93
+    },
+    {
+      "id": "g12t0",
+      "label": "fresh holdout text, release defaults before the precedence resolver (historical)",
+      "dataset": "fresh holdout: 480 synthetic gold rows, 84 deviations, text PDFs, fresh pairs",
+      "status": "historical, superseded by the resolver row; this is what SPECLOCK_PROFILE=baseline gives on text",
+      "build": "w33-release defaults, text path unchanged in w36",
+      "evidence_files": [
+        "evidence/G12-results.json",
+        "evidence/G12-score-text.txt"
+      ],
+      "strict_recall": {
+        "num": 71,
+        "den": 84,
+        "pct": 84.5
+      },
+      "surfaced_recall": {
+        "num": 80,
+        "den": 84,
+        "pct": 95.2
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 71,
+        "den": 126,
+        "pct": 56.3
+      },
+      "false_clears": 0,
+      "unsure": 43,
+      "citations": {
+        "valid": 1065,
+        "checked": 1065
+      },
+      "caveats": [
+        "superseded: strict precision 56.4% (126 flags, 55 duplicates or off-gold); the resolver row above removes 48 duplicate flags and loses no gold deviation",
+        "weak kind: general_note 6/10; zero false clears"
+      ],
+      "gold_row_precision_pct": 97.3,
+      "cost_usd": 3.929
+    },
+    {
+      "id": "g12sv",
+      "label": "fresh holdout scanned, release defaults with scan vision and scan precision (w40-release)",
+      "dataset": "fresh holdout: scanned submittal PDFs, 70 deviations, fresh pairs",
+      "status": "current release (scan vision, scan precision and clear guard on), fresh holdout, like-for-like re-score on the same dumps (not sealed)",
+      "build": "w40-release (w38-release + SPECLOCK_SCAN_PRECISION=1 and SPECLOCK_CLEAR_GUARD=1 as defaults)",
+      "evidence_files": [
+        "evidence/W40A-score-g12-scan-new.txt",
+        "evidence/W39D-REPORT.md"
+      ],
+      "strict_recall": {
+        "num": 55,
+        "den": 70,
+        "pct": 78.6
+      },
+      "surfaced_recall": {
+        "num": 65,
+        "den": 70,
+        "pct": 92.9
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 55,
+        "den": 61,
+        "pct": 90.2
+      },
+      "false_clears": 0,
+      "unsure": 105,
+      "citations": {
+        "valid": 435,
+        "checked": 435
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points; one run, no tuning after the result; not a sealed holdout claim",
+        "strict precision 77.5% -> 90.2% like-for-like (W39D corrected scorer; the older 75.3% baseline came from a mis-indexed scorer), strict recall 78.6% unchanged, false clears 0, citations 435/435 valid (baseline 442/442: 7 duplicate sources merged)",
+        "the scan fold is a rule written after reading fresh holdout scan errors, so 90.2% is a re-score of data it was developed beside, not a sealed claim",
+        "strict recall 78.6% against 25.7% with vision off on the same pairs (historical row below)",
+        "unsure rows are still about 50% of all rows (non-deviation rows stay unsure)",
+        "the w40 scores replay saved model outputs through the new rules (vision cache, no new model calls), so cost_usd 0.0 here means no new spend; scan vision costs about +$1.2 per 10 pairs (see the cost note)",
+        "vision citations are checked against the model's own page transcription, so a quote can confirm itself; a 12-quote audit read on the page image found 12 of 12 on the page (n=12, evidence/W36A-vision-audit.md)"
+      ],
+      "gold_row_precision_pct": 96.5,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "g12svb",
+      "label": "fresh holdout scanned, scan vision, before scan precision (historical)",
+      "dataset": "fresh holdout: scanned submittal PDFs, 70 deviations, fresh pairs",
+      "status": "historical, what SPECLOCK_PROFILE=baseline gives with scan vision on",
+      "build": "w36-release (w33-release defaults + SPECLOCK_SCAN_VISION=1; text path unchanged)",
+      "evidence_files": [
+        "evidence/W40A-score-g12-scan-baseline.txt",
+        "evidence/W39D-REPORT.md"
+      ],
+      "strict_recall": {
+        "num": 55,
+        "den": 70,
+        "pct": 78.6
+      },
+      "surfaced_recall": {
+        "num": 65,
+        "den": 70,
+        "pct": 92.9
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 55,
+        "den": 71,
+        "pct": 77.5
+      },
+      "false_clears": 0,
+      "unsure": 105,
+      "citations": {
+        "valid": 442,
+        "checked": 442
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points; one run, no tuning after the result; not a sealed holdout claim",
+        "superseded by the w40-release row above: strict precision 77.5% (corrected scorer), 71 flags",
+        "unsure rows are still about 50% of all rows (non-deviation rows stay unsure)",
+        "the w40 scores replay saved model outputs through the new rules (vision cache, no new model calls), so cost_usd 0.0 here means no new spend; scan vision costs about +$1.2 per 10 pairs (see the cost note)",
+        "vision citations are checked against the model's own page transcription, so a quote can confirm itself; a 12-quote audit read on the page image found 12 of 12 on the page (n=12, evidence/W36A-vision-audit.md)"
+      ],
+      "gold_row_precision_pct": 96.5,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "h12sv",
+      "label": "tuning set 2 scanned, release defaults with scan vision and scan precision (w40-release, tuned on)",
+      "dataset": "tuning set 2: scanned submittal PDFs, 70 deviations",
+      "status": "current release; tuning set 2 is where the scan fold and the clear guard were developed, so dev-grade, not held out",
+      "build": "w40-release (w38-release + SPECLOCK_SCAN_PRECISION=1 and SPECLOCK_CLEAR_GUARD=1 as defaults)",
+      "evidence_files": [
+        "evidence/W40A-score-h12-scan-new.txt",
+        "evidence/W39A-REPORT.md"
+      ],
+      "strict_recall": {
+        "num": 59,
+        "den": 70,
+        "pct": 84.3
+      },
+      "surfaced_recall": {
+        "num": 66,
+        "den": 70,
+        "pct": 94.3
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 59,
+        "den": 66,
+        "pct": 89.4
+      },
+      "false_clears": 1,
+      "unsure": 97,
+      "citations": {
+        "valid": 414,
+        "checked": 414
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points; TUNED ON tuning set 2",
+        "strict precision 80% -> 89% (59/74 -> 59/66), strict recall 84.3% unchanged",
+        "false clears 1: this dump was made before the clear guard existed, so it is not re-run with the guard (the guard would turn that clear into unsure)",
+        "unsure rows are still about 50% of all rows (non-deviation rows stay unsure)",
+        "the w40 scores replay saved model outputs through the new rules (vision cache, no new model calls), so cost_usd 0.0 here means no new spend; scan vision costs about +$1.2 per 10 pairs (see the cost note)",
+        "vision citations are checked against the model's own page transcription, so a quote can confirm itself; a 12-quote audit read on the page image found 12 of 12 on the page (n=12, evidence/W36A-vision-audit.md)"
+      ],
+      "gold_row_precision_pct": 95.2,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "h12svb",
+      "label": "tuning set 2 scanned, scan vision, before scan precision (historical)",
+      "dataset": "tuning set 2: scanned submittal PDFs, 70 deviations",
+      "status": "historical, same dump re-scored with the same scorer",
+      "build": "w36-release (w33-release defaults + SPECLOCK_SCAN_VISION=1; text path unchanged)",
+      "evidence_files": [
+        "evidence/W40A-score-h12-scan-baseline.txt",
+        "evidence/W35A-REPORT.md"
+      ],
+      "strict_recall": {
+        "num": 59,
+        "den": 70,
+        "pct": 84.3
+      },
+      "surfaced_recall": {
+        "num": 66,
+        "den": 70,
+        "pct": 94.3
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 59,
+        "den": 74,
+        "pct": 79.7
+      },
+      "false_clears": 1,
+      "unsure": 97,
+      "citations": {
+        "valid": 419,
+        "checked": 419
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points; strict precision 79.7% (59/74), superseded by the w40-release row above",
+        "false clears 1",
+        "unsure rows are still about 50% of all rows (non-deviation rows stay unsure)",
+        "each scan package costs about +$1.2 per 10 pairs (about $0.22 per pair on, $0.10 off)",
+        "vision citations are checked against the model's own page transcription, so a quote can confirm itself; a 12-quote audit read on the page image found 12 of 12 on the page (n=12, evidence/W36A-vision-audit.md)"
+      ],
+      "gold_row_precision_pct": 95.2,
+      "cost_usd": 2.191
+    },
+    {
+      "id": "d12sv",
+      "label": "development set scanned, release defaults with scan vision (tuned on dev)",
+      "dataset": "development set: hard dev set, mostly scanned submittals, 168 deviations",
+      "status": "development data the vision method was tuned on, not a held-out claim",
+      "build": "w36-release (w33-release defaults + SPECLOCK_SCAN_VISION=1; text path unchanged)",
+      "evidence_files": [
+        "evidence/W35A-score-d12-scan-vision.txt",
+        "evidence/W35A-REPORT.md"
+      ],
+      "strict_recall": {
+        "num": 122,
+        "den": 168,
+        "pct": 72.6
+      },
+      "surfaced_recall": null,
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 122,
+        "den": 145,
+        "pct": 84.1
+      },
+      "false_clears": null,
+      "unsure": null,
+      "citations": {
+        "valid": 969,
+        "checked": 969
+      },
+      "caveats": [
+        "TUNED ON DEV: the vision method was tuned on development set, so 72.6% is a development number, not a held-out claim",
+        "false clears and unsure were not measured on development set in this run",
+        "surfaced recall was not reported per set on development set",
+        "each scan package costs about +$1.2 per 10 pairs (about $0.22 per pair on, $0.10 off)",
+        "vision citations are checked against the model's own page transcription, so a quote can confirm itself; a 12-quote audit read on the page image found 12 of 12 on the page (n=12, evidence/W36A-vision-audit.md)"
+      ],
+      "gold_row_precision_pct": 98.0,
+      "cost_usd": 5.158
+    },
+    {
+      "id": "r12",
+      "label": "tuning set 1, release defaults with the precedence resolver (w38-release)",
+      "dataset": "tuning set 1: 480 synthetic gold rows, 84 deviations, text PDFs",
+      "status": "current release, tuned on (resolver developed on tuning set 1 and tuning set 2 text), dev-grade (not sealed)",
+      "build": "w38-release (w36-release + SPECLOCK_PRECISION=1 precedence resolver as a default)",
+      "evidence_files": [
+        "evidence/W38A-r12-result.json",
+        "evidence/W38A-score-r12-text.txt"
+      ],
+      "strict_recall": {
+        "num": 73,
+        "den": 84,
+        "pct": 86.9
+      },
+      "surfaced_recall": {
+        "num": 78,
+        "den": 84,
+        "pct": 92.9
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 73,
+        "den": 82,
+        "pct": 89.0
+      },
+      "false_clears": 0,
+      "unsure": 36,
+      "citations": {
+        "valid": 1003,
+        "checked": 1003
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points",
+        "TUNED ON: the resolver was built while looking at tuning set 1 and tuning set 2 text, so this is a development number; fresh holdout is the untuned one",
+        "strict precision 89.0% (82 flags, 73 true), recall unchanged at 86.9% (73/84); the W33A release run had 106 flags, 28 duplicates; gold-row precision 93.6% (73/78)",
+        "on the older w31a run the same resolver gives precision 95% (98 to 74 flags): a different base run, so recall and precision are quoted from the same W33A run here",
+        "the resolver only acts when the spec states which of the table or the paragraph governs (every synthetic spec does); a real spec without that clause is untouched and nothing folds (checked: evidence/W38A-REPORT-believe.md)",
+        "weak kinds: general_note 5/10"
+      ],
+      "gold_row_precision_pct": 93.6,
+      "cost_usd": 3.706,
+      "rows": 480,
+      "item_precision": {
+        "definition": "one count per flagged submittal line: true items / flagged items; a line that the gold marks complies stays wrong",
+        "num": 73,
+        "den": 104,
+        "pct": 70.2,
+        "flag_rows": 106,
+        "evidence": "evidence/W33A-item-r12.json"
+      }
+    },
+    {
+      "id": "r12w33",
+      "label": "tuning set 1, w33-release before the precedence resolver (historical)",
+      "dataset": "tuning set 1: 480 synthetic gold rows, 84 deviations, text PDFs",
+      "status": "historical, superseded by the resolver row",
+      "build": "w33-release commit 57707b3",
+      "evidence_files": [
+        "evidence/W33A-r12-result.json"
+      ],
+      "strict_recall": {
+        "num": 73,
+        "den": 84,
+        "pct": 86.9
+      },
+      "surfaced_recall": {
+        "num": 78,
+        "den": 84,
+        "pct": 92.9
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 73,
+        "den": 106,
+        "pct": 68.9
+      },
+      "false_clears": 0,
+      "unsure": 36,
+      "citations": {
+        "valid": 1003,
+        "checked": 1003
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points",
+        "28 of 106 flags are duplicates of an already-caught deviation, so strict precision is 68.9% (w31-release run: 71.4%); gold-row precision is 93.6% (73/78, five flags on rows that comply: W-r12-11-16, 17-08, 17-14, 23-03, 23-08; w31-release run: 97.2%)",
+        "weak kinds: general_note 5/10 (was 0/10, still below 10/10); precision 68.9% is NOT the 85% target",
+        "against the previous w31-release run, addendum fell 9 to 7 and cross_reference 10 to 9 (more than 5 points): the missed rows came back unsure, surfaced recall held (9/9, 10/10), and the main baseline scored the same 7 and 9; the second pass only appends rows, so this is run-to-run model variance on one run each, and nothing was turned off",
+        "zero false clears (main baseline had five on the same set)",
+        "release defaults on: dedup, item grouping, units, ranges, complies gate, general-note second pass; notes, graph and adjudication off",
+        "never pooled with set 9 or development set"
+      ],
+      "gold_row_precision_pct": 93.6,
+      "cost_usd": 3.706,
+      "rows": 480,
+      "item_precision": {
+        "definition": "one count per flagged submittal line: true items / flagged items; a line that the gold marks complies stays wrong",
+        "num": 73,
+        "den": 104,
+        "pct": 70.2,
+        "flag_rows": 106,
+        "evidence": "evidence/W33A-item-r12.json"
+      }
+    },
+    {
+      "id": "r12main",
+      "label": "tuning set 1, main baseline before release defaults (historical)",
+      "dataset": "tuning set 1: 480 synthetic gold rows, 84 deviations, text PDFs",
+      "status": "historical baseline, same set, same day model",
+      "build": "main commit ca0d8d3",
+      "evidence_files": [
+        "evidence/W29E-r12-result.json"
+      ],
+      "strict_recall": {
+        "num": 60,
+        "den": 84,
+        "pct": 71.4
+      },
+      "surfaced_recall": {
+        "num": 68,
+        "den": 84,
+        "pct": 81.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 60,
+        "den": 85,
+        "pct": 70.6
+      },
+      "false_clears": 5,
+      "unsure": 29,
+      "citations": {
+        "valid": 1047,
+        "checked": 1047
+      },
+      "caveats": [
+        "superseded by the release row above; kept so the gain is visible on the same set",
+        "25 of 85 flags are duplicates, strict precision 70.6%; gold-row precision 100% (60/60)",
+        "five false clears: confident 'complies' on a gold deviation (W-r12-04-01, 05-12, 13-10, 15-16, 18-04)"
+      ],
+      "gold_row_precision_pct": 100.0,
+      "cost_usd": 3.487,
+      "rows": 480
+    },
+    {
+      "id": "h12t",
+      "label": "tuning set 2 text, release defaults with the precedence resolver",
+      "dataset": "tuning set 2: 480 synthetic gold rows, 84 deviations, text PDFs",
+      "status": "current release, tuned on (resolver developed on tuning set 1 and tuning set 2 text), dev-grade (not sealed)",
+      "build": "w38-release (w36-release + SPECLOCK_PRECISION=1 precedence resolver as a default)",
+      "evidence_files": [
+        "evidence/W38A-score-h12-text.txt",
+        "evidence/W38A-REPORT-believe.md"
+      ],
+      "strict_recall": {
+        "num": 77,
+        "den": 84,
+        "pct": 91.7
+      },
+      "surfaced_recall": {
+        "num": 79,
+        "den": 84,
+        "pct": 94.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 77,
+        "den": 84,
+        "pct": 91.7
+      },
+      "false_clears": 1,
+      "unsure": 38,
+      "citations": {
+        "valid": 1038,
+        "checked": 1038
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points",
+        "TUNED ON: the resolver was built while looking at tuning set 1 and tuning set 2 text, so this is a development number; fresh holdout is the untuned one",
+        "strict precision 91.7% (84 flags, 77 true), recall unchanged at 91.7% (77/84); the W33A release run had 124 flags, 45 duplicates; gold-row precision 97.5%",
+        "on the older w31a run the same resolver gives precision 93%: a different base run, so recall and precision are quoted from the same W33A run here",
+        "the resolver only acts when the spec states which of the table or the paragraph governs (every synthetic spec does); a real spec without that clause is untouched and nothing folds (checked: evidence/W38A-REPORT-believe.md)",
+        "weak kinds: general_note 6/10; false clears 1"
+      ],
+      "gold_row_precision_pct": 97.5,
+      "cost_usd": 3.82
+    },
+    {
+      "id": "h12t0",
+      "label": "tuning set 2 text, w33-release before the precedence resolver (historical)",
+      "dataset": "tuning set 2: 480 synthetic gold rows, 84 deviations, text PDFs",
+      "status": "historical, superseded by the resolver row",
+      "build": "w33-release commit 57707b3",
+      "evidence_files": [
+        "evidence/W33A-h12-text.json"
+      ],
+      "strict_recall": {
+        "num": 77,
+        "den": 84,
+        "pct": 91.7
+      },
+      "surfaced_recall": {
+        "num": 79,
+        "den": 84,
+        "pct": 94.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 77,
+        "den": 124,
+        "pct": 62.1
+      },
+      "false_clears": 1,
+      "unsure": 38,
+      "citations": {
+        "valid": 1071,
+        "checked": 1071
+      },
+      "caveats": [
+        "superseded: strict precision 62.1% because 45 of 124 flags duplicate an already-caught deviation",
+        "false clears 1 (main baseline 6)"
+      ],
+      "gold_row_precision_pct": 97.5,
+      "cost_usd": 3.82,
+      "item_precision": {
+        "definition": "one count per flagged submittal line: true items / flagged items; a line that the gold marks complies stays wrong",
+        "num": 80,
+        "den": 124,
+        "pct": 64.5,
+        "flag_rows": 124,
+        "evidence": "evidence/W33A-item-h12.json"
+      }
+    },
+    {
+      "id": "r12w31",
+      "label": "tuning set 1, w31-release defaults (previous release, historical)",
+      "dataset": "tuning set 1: 480 synthetic gold rows, 84 deviations, text PDFs",
+      "status": "historical previous release, same set",
+      "build": "w31-release commit c269d2c",
+      "evidence_files": [
+        "evidence/W33A-r12-result.json"
+      ],
+      "strict_recall": {
+        "num": 70,
+        "den": 84,
+        "pct": 83.3
+      },
+      "surfaced_recall": {
+        "num": 73,
+        "den": 84,
+        "pct": 86.9
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 70,
+        "den": 98,
+        "pct": 71.4
+      },
+      "false_clears": 0,
+      "unsure": 32,
+      "citations": {
+        "valid": 1008,
+        "checked": 1008
+      },
+      "caveats": [
+        "superseded by the w33-release row; general_note 0/10 and no second pass"
+      ],
+      "gold_row_precision_pct": 97.2,
+      "cost_usd": 3.251,
+      "rows": 480
+    },
+    {
+      "id": "h12tw31",
+      "label": "tuning set 2 text, w31-release defaults (previous release, historical)",
+      "dataset": "tuning set 2: 480 synthetic gold rows, 84 deviations, text PDFs",
+      "status": "historical previous release, same set",
+      "build": "w31-release commit c269d2c",
+      "evidence_files": [
+        "evidence/W33A-h12-text.json"
+      ],
+      "strict_recall": {
+        "num": 67,
+        "den": 84,
+        "pct": 79.8
+      },
+      "surfaced_recall": {
+        "num": 73,
+        "den": 84,
+        "pct": 86.9
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 67,
+        "den": 113,
+        "pct": 59.3
+      },
+      "false_clears": 1,
+      "unsure": 36,
+      "citations": {
+        "valid": 1072,
+        "checked": 1072
+      },
+      "caveats": [
+        "superseded by the w33-release row; general_note 0/10"
+      ],
+      "gold_row_precision_pct": 98.5,
+      "cost_usd": 3.665
+    },
+    {
+      "id": "h12sw31",
+      "label": "tuning set 2 scanned, w31-release defaults (previous release, historical)",
+      "dataset": "tuning set 2: scanned submittal PDFs, 70 deviations",
+      "status": "historical previous release, same set",
+      "build": "w31-release commit c269d2c",
+      "evidence_files": [
+        "evidence/W33A-h12-scan.json"
+      ],
+      "strict_recall": {
+        "num": 12,
+        "den": 70,
+        "pct": 17.1
+      },
+      "surfaced_recall": {
+        "num": 49,
+        "den": 70,
+        "pct": 70.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 12,
+        "den": 15,
+        "pct": 80.0
+      },
+      "false_clears": 1,
+      "unsure": 109,
+      "citations": {
+        "valid": 235,
+        "checked": 235
+      },
+      "caveats": [
+        "superseded by the w33-release row"
+      ],
+      "gold_row_precision_pct": 100.0,
+      "cost_usd": 0.834
+    },
+    {
+      "id": "h12tmain",
+      "label": "tuning set 2 text, main baseline (historical)",
+      "dataset": "tuning set 2: 480 synthetic gold rows, 84 deviations, text PDFs",
+      "status": "historical baseline, same set",
+      "build": "main commit 051b6f5",
+      "evidence_files": [
+        "evidence/W33A-h12-text.json"
+      ],
+      "strict_recall": {
+        "num": 59,
+        "den": 84,
+        "pct": 70.2
+      },
+      "surfaced_recall": {
+        "num": 68,
+        "den": 84,
+        "pct": 81.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 59,
+        "den": 106,
+        "pct": 55.7
+      },
+      "false_clears": 6,
+      "unsure": 28,
+      "citations": {
+        "valid": 1096,
+        "checked": 1096
+      },
+      "caveats": [
+        "superseded by the release row; kept for the same-set comparison",
+        "six false clears"
+      ],
+      "gold_row_precision_pct": 100.0,
+      "cost_usd": 3.68
+    },
+    {
+      "id": "h12s",
+      "label": "tuning set 2 scanned, w33-release, scan vision off (historical)",
+      "dataset": "tuning set 2: scanned submittal PDFs, 70 deviations",
+      "status": "historical, superseded by the scan-vision row; this is what SPECLOCK_PROFILE=baseline gives on scans",
+      "build": "w33-release commit 57707b3",
+      "evidence_files": [
+        "evidence/W33A-h12-scan.json"
+      ],
+      "strict_recall": {
+        "num": 13,
+        "den": 70,
+        "pct": 18.6
+      },
+      "surfaced_recall": {
+        "num": 50,
+        "den": 70,
+        "pct": 71.4
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 13,
+        "den": 17,
+        "pct": 76.5
+      },
+      "false_clears": 1,
+      "unsure": 106,
+      "citations": {
+        "valid": 246,
+        "checked": 246
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points",
+        "scanned pages are not solved: strict recall 18.6% (13/70), unsure on 106 of 200 rows",
+        "only a small gain over the main baseline (11/70) and the w31-release run (12/70), inside the error bar; the release defaults do not fix scans",
+        "one false clear, same as the baseline",
+        "precision 76.5% (13/17 flags), not the 85% target",
+        "scan vision off: strict recall 18.6% on scans; see the scan-vision row for the release default"
+      ],
+      "gold_row_precision_pct": 86.7,
+      "cost_usd": 0.94
+    },
+    {
+      "id": "h12smain",
+      "label": "tuning set 2 scanned, main baseline (historical)",
+      "dataset": "tuning set 2: scanned submittal PDFs, 70 deviations",
+      "status": "historical baseline, same set",
+      "build": "main commit 051b6f5",
+      "evidence_files": [
+        "evidence/W33A-h12-scan.json"
+      ],
+      "strict_recall": {
+        "num": 11,
+        "den": 70,
+        "pct": 15.7
+      },
+      "surfaced_recall": {
+        "num": 49,
+        "den": 70,
+        "pct": 70.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 11,
+        "den": 16,
+        "pct": 68.8
+      },
+      "false_clears": 1,
+      "unsure": 106,
+      "citations": {
+        "valid": 244,
+        "checked": 244
+      },
+      "caveats": [
+        "superseded by the release row; kept for the same-set comparison"
+      ],
+      "gold_row_precision_pct": 100.0,
+      "cost_usd": 0.899
+    },
+    {
+      "id": "g12s0",
+      "label": "fresh holdout scanned, w33-release, scan vision off (historical)",
+      "dataset": "fresh holdout: scanned submittal PDFs, 70 deviations, fresh pairs",
+      "status": "historical, vision off, same pairs as the scan-vision row",
+      "build": "w33-release defaults, no vision",
+      "evidence_files": [
+        "evidence/G12-results.json",
+        "evidence/G12-score-scan.txt"
+      ],
+      "strict_recall": {
+        "num": 18,
+        "den": 70,
+        "pct": 25.7
+      },
+      "surfaced_recall": {
+        "num": 56,
+        "den": 70,
+        "pct": 80.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 18,
+        "den": 22,
+        "pct": 81.8
+      },
+      "false_clears": 1,
+      "unsure": 111,
+      "citations": {
+        "valid": 283,
+        "checked": 283
+      },
+      "caveats": [
+        "synthetic data; error bar about +/-10 points; one run, no tuning after the result; not a sealed holdout claim",
+        "scan vision off: what SPECLOCK_PROFILE=baseline gives on scans; superseded by the scan-vision row"
+      ],
+      "gold_row_precision_pct": 94.7,
+      "cost_usd": 1.085
+    },
+    {
+      "id": "d12",
+      "label": "development set, main ca0d8d3 (not re-run on release)",
+      "dataset": "development set: hard dev set, mostly scanned submittals, 168 deviations",
+      "status": "development data, main build, not re-run on the release",
+      "build": "main commit ca0d8d3",
+      "evidence_files": [
+        "evidence/W29F-d12-dev.json"
+      ],
+      "strict_recall": {
+        "num": 29,
+        "den": 168,
+        "pct": 17.3
+      },
+      "surfaced_recall": {
+        "num": 120,
+        "den": 168,
+        "pct": 71.4
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 29,
+        "den": 35,
+        "pct": 82.9
+      },
+      "false_clears": null,
+      "unsure": null,
+      "citations": {
+        "valid": 581,
+        "checked": 581
+      },
+      "caveats": [
+        "development data used while tuning, not a held-out claim",
+        "false clears and unsure rows were not measured on development set",
+        "scanned slice: 7/140 deviations caught, 97/140 surfaced",
+        "35 flags: 2 off-gold, 4 duplicates; gold-row precision 93.5%"
+      ],
+      "gold_row_precision_pct": 93.5
+    },
+    {
+      "id": "set9",
+      "label": "Set 9, historical sealed result (older build, not current main)",
+      "dataset": "set 9: 600 gold rows, 180 deviations, 31% of submittal pages scanned",
+      "status": "historical sealed result, run once",
+      "build": "candidate A (no OCR), tag speclock-frozen-v5, older than main",
+      "evidence_files": [
+        "evidence/T9g-protocol-A.json",
+        "evidence/T9g-report-A.json",
+        "evidence/T9g-compliance-cloud.json"
+      ],
+      "strict_recall": {
+        "num": 75,
+        "den": 180,
+        "pct": 41.7
+      },
+      "surfaced_recall": {
+        "num": 117,
+        "den": 180,
+        "pct": 65.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 75,
+        "den": 84,
+        "pct": 89.3
+      },
+      "false_clears": 28,
+      "unsure": 78,
+      "citations": {
+        "valid": 1152,
+        "checked": 1152
+      },
+      "caveats": [
+        "older build without OCR: the 0 found on scanned pages is a no-OCR result; OCR was added later and not re-scored on set 9",
+        "wrong-but-confident 28 counts confident 'complies' on rows that do not comply; the all-status count is 185 and is a different measure",
+        "did not meet the 80% recall / 85% precision target",
+        "synthetic data; not field validation; never pooled with tuning set 1 or development set"
+      ],
+      "gold_row_precision_pct": 97.4,
+      "wrong_but_confident_all_status": 185
+    },
+    {
+      "id": "set7",
+      "label": "Set 7, v1 (burned selection set)",
+      "dataset": "set 7: 70 gold deviations",
+      "status": "historical, burned after its run",
+      "build": "v1",
+      "evidence_files": [
+        "evidence/T7g-protocol-baseline.json",
+        "evidence/T7g-baseline.json"
+      ],
+      "strict_recall": {
+        "num": 33,
+        "den": 70,
+        "pct": 47.1
+      },
+      "surfaced_recall": {
+        "num": 42,
+        "den": 70,
+        "pct": 60.0
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 33,
+        "den": 52,
+        "pct": 63.5
+      },
+      "false_clears": null,
+      "unsure": 32,
+      "citations": {
+        "valid": 589,
+        "checked": 589
+      },
+      "caveats": [
+        "burned: used to select candidates",
+        "wrong-but-confident (all-status) 27"
+      ]
+    },
+    {
+      "id": "set8",
+      "label": "Set 8, v1 (burned confirmation set, easier)",
+      "dataset": "set 8: 168 gold deviations, one requirement per paragraph",
+      "status": "historical, burned after its run",
+      "build": "v1",
+      "evidence_files": [
+        "evidence/T8g-protocol-v1.json",
+        "evidence/T8g-compliance-cloud.json"
+      ],
+      "strict_recall": {
+        "num": 116,
+        "den": 168,
+        "pct": 69.0
+      },
+      "surfaced_recall": {
+        "num": 166,
+        "den": 168,
+        "pct": 98.8
+      },
+      "precision": {
+        "definition": "strict: true flags / all flags (duplicate and off-gold flags count as wrong)",
+        "num": 116,
+        "den": 116,
+        "pct": 100.0
+      },
+      "false_clears": 2,
+      "unsure": 61,
+      "citations": {
+        "valid": 1169,
+        "checked": 1169
+      },
+      "caveats": [
+        "easier set: 100% precision is not a headline"
+      ]
+    }
+  ],
+  "human_review_time": {
+    "line": "Human review time: not measured by us; published industry figures for professional reviewers (design-team reviewers, MEP engineers); vendor-written, not peer-reviewed (several vendors who sell AI review, not our measurement): BuildSync (2026-03-24) puts a complex equipment submittal (AHU, chiller, switchgear, RTU; 60+ characteristics) at 4-8+ hours and a simple one at 30 min-1.5 hours (https://buildsync.ai/resources/how-long-should-construction-submittals-take-to-review); the US DOE ASHRAE 90.1 submittal review manual V05 gives 1-2 hours (tier 1) up to 21+ hours (tier 5), but that is energy-code review, a loose fit; Buildcheck (2026-09-29) says specs allow 2-3 weeks for review and even a simple office renovation has 50-100 submittals. Unverified: Build-Review (2026-01-15) reports 30-40% first-pass rejection and 70+ page packages (site blocked our fetch). Not published: review hours for an RTU or switchgear alone, a human miss rate, novice versus expert time. A non-expert would be expected to take longer; this is our reasoning, not a published or measured figure. In our own practice run, one experienced reader spent about 10 minutes on a single spec line without reaching a verdict (n=1, not a benchmark)."
+  },
+  "real_document_trial": {
+    "what": "5 real public spec + datasheet pairs the build had never seen; text layers only; no gold key; scans not covered",
+    "pairs": 5,
+    "crashes": 0,
+    "findings": 512,
+    "unsure": 150,
+    "unsure_pct": 29.3,
+    "status_counts": {
+      "missing": 319,
+      "unsure": 150,
+      "complies": 36,
+      "deviates": 7
+    },
+    "citations": {
+      "valid": 745,
+      "checked": 747,
+      "pct": 99.7,
+      "method": "independent exact-quote check with pdftotext on the cited page"
+    },
+    "read_audit": {
+      "flags_true": 24,
+      "flags_read": 25,
+      "complies_true": 15,
+      "complies_read": 15,
+      "deviates_total": 7,
+      "reader": "one agent reader, owner column blank, small sample"
+    },
+    "cost_usd": 4.79,
+    "wall_s": 460,
+    "caveats": [
+      "no gold key, so recall is not measured on real documents",
+      "specs and sheets were trimmed to the relevant pages, so some missing rows come from trimmed content",
+      "scans are not covered in this trial",
+      "human review time is not measured by us (published industry figures are in human_review_time)"
+    ],
+    "evidence": [
+      "evidence/W40A-realpdf-trial.md",
+      "evidence/W40A-realpdf-summary.json",
+      "evidence/W40A-realpdf-review-sheet.md"
+    ],
+    "sources": "links only, B/realpdf/SOURCES.md (full repo only); the PDFs are never copied"
+  },
+  "clear_guard": {
+    "what": "a Pa value against an in. w.g. limit was never compared; both tuning set 2 false clears had this one cause; the guard turns that clear into unsure",
+    "flag": "SPECLOCK_CLEAR_GUARD=1 (release default)",
+    "observed_gold_false_clears": {
+      "g12_text": "0 observed in 342",
+      "r12_text": "0 observed in 337",
+      "g12_scan": "0 observed in 21"
+    },
+    "fired_on_g12_rows": 0,
+    "caveat": "0 observed in n is not zero; the guard fired on 0 fresh holdout rows, so no held-out benefit is shown",
+    "evidence": [
+      "evidence/W40A-clear-guard.md"
+    ]
+  }
+}

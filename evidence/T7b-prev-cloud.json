@@ -1,0 +1,132 @@
+{
+ "set": "heldout2",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9658,
+  "extraction_precision": 0.8795,
+  "compliance_accuracy": 0.8444,
+  "deviation_recall": 0.9,
+  "wrong_but_confident": 1,
+  "unsure": 4,
+  "not_returned": 1,
+  "bid_trap_recall": 1.0,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 366,
+   "sources_valid": 334,
+   "rate": 0.9126
+  }
+ },
+ "cost": {
+  "tokens": 71290,
+  "usd": 0.356644,
+  "seconds": 78.3
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 60,
+    "pred": 65,
+    "pred_on_labelled_pages": 65,
+    "recall": 0.9667,
+    "precision": 0.9231
+   },
+   {
+    "gold": 57,
+    "pred": 67,
+    "pred_on_labelled_pages": 67,
+    "recall": 0.9649,
+    "precision": 0.8358
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 10,
+    "accuracy": 0.9,
+    "right": 9,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "misses": []
+   },
+   {
+    "gold": 9,
+    "accuracy": 0.8889,
+    "right": 8,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 2,
+    "deviation_caught": 2,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 2,
+    "misses": []
+   },
+   {
+    "gold": 9,
+    "accuracy": 0.8889,
+    "right": 8,
+    "wrong": 1,
+    "wrong_but_confident": 1,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 2,
+    "deviation_recall": 0.6667,
+    "deviation_predicted": 3,
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 24 16-2.2-r7",
+      "reason": "the submittal does not address this requirement (Interior door is not mentioned.)",
+      "gold_text": "Hand-operated latches are not acceptable",
+      "gold_quote": "Outer door: hand-operated latch, no tool required.",
+      "pred_quote": "Interior hinged door with hand-operated latch or latches, as required to provide access on"
+     }
+    ]
+   },
+   {
+    "gold": 10,
+    "accuracy": 0.7,
+    "right": 7,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 1,
+    "deviation_gold": 2,
+    "deviation_caught": 2,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "misses": [
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "Certification by the manufacturer that the panelboards conform to the requirements of the "
+     }
+    ]
+   }
+  ],
+  "bids": [
+   {
+    "traps": 8,
+    "caught": 8,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+d12-on recall 0.7262 122/168 prec 0.8414 flags 145 nogold 0 usd 5.158 cite {'checked': 969, 'valid': 969, 'rate': 1.0}
+   {'SCANNED': '99/124/140', 'addendum': '11/18/19', 'cross_reference': '17/19/19', 'general_note': '5/5/19', 'min_max': '13/17/18', 'plain': '17/18/19', 'spec_footnote': '16/19/19', 'table_vs_text': '13/18/19', 'unit': '16/17/18', 'unselected_option': '14/17/18'}

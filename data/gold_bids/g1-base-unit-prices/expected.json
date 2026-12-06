@@ -1,0 +1,13 @@
+{
+ "Alpha Power (fictional)": {
+  "stated_total": 69000.0,
+  "corrected_total": 69000.0,
+  "leveled_total": 69000.0
+ },
+ "Beta Grid (fictional)": {
+  "stated_total": 68600.0,
+  "corrected_total": 69000.0,
+  "leveled_total": 69000.0,
+  "arithmetic_error": true
+ }
+}

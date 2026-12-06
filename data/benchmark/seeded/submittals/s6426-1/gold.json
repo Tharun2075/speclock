@@ -1,0 +1,98 @@
+{
+  "pair_id": "s6426-1",
+  "spec_section": "23 64 26",
+  "synthetic": true,
+  "submittal_file": "submittal.pdf",
+  "labels": [
+    {
+      "requirement_id": "23 64 26-2.2.1-s1",
+      "requirement_text": "Steel pipe, conform to ASTM A53/A53M, Schedule [40][80], Type E or S, Grades A or B.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Steel pipe conforms to ASTM A53/A53M, Schedule 40, Type E, Grade B.",
+      "why": "Matches the Schedule 40 option.",
+      "assumed_option": "Schedule 40"
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.1-s1",
+      "requirement_text": "Use threaded valves and pipe connections conforming to ASME B1.20.1.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Threaded valves and pipe connections conform to ASME B1.20.1.",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.1-s2",
+      "requirement_text": "Use threaded fittings conforming to ASME B16.3.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "Threaded fittings conform to ASME B16.4.",
+      "why": "ASME B16.4 stated; ASME B16.3 required."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.2-s1",
+      "requirement_text": "Flanges must conform to ASME B16.1, Class 125.",
+      "status": "deviates",
+      "submittal_page": 2,
+      "submittal_quote": "ASME B16.1, Class 250",
+      "why": "Table cell says Class 250 and conflicts with Class 125 in the prose; Class 125 required."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.2-s2",
+      "requirement_text": "Gaskets must be nonasbestos compressed material in accordance with ASME B16.21, 1.59 mm 1/16 inch thickness, full face or self-centering flat ring type.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "ASME B16.21, 1.59 mm, full face",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.3-s2",
+      "requirement_text": "Butt-welded fittings must conform to ASME B16.9.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Butt-welded fitting standard is never mentioned."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.4-s9",
+      "requirement_text": "Grooved mechanical connections must conform to AWWA C606.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Grooved mechanical connections conform to AWWA C606.",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.4-s10",
+      "requirement_text": "Coupling nuts and bolts must be steel and must conform to ASTM A183.",
+      "status": "deviates",
+      "submittal_page": 3,
+      "submittal_quote": "Note 1: Coupling nuts and bolts are steel conforming to ASTM A307.",
+      "why": "Footnote states ASTM A307; ASTM A183 required."
+    },
+    {
+      "requirement_id": "23 64 26-2.2.2.5-s2",
+      "requirement_text": "When dry, insulation barrier must be able to withstand a 600-volt breakdown test.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Dielectric breakdown test voltage is never mentioned."
+    },
+    {
+      "requirement_id": "23 64 26-2.5.1-s1",
+      "requirement_text": "Use copper tube conforming to ASTM B88M ASTM B88, Type L or M for aboveground tubing, and Type K for buried tubing.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "ASTM B88, Type L, aboveground",
+      "why": "Matches the Type L option.",
+      "assumed_option": "Type L"
+    },
+    {
+      "requirement_id": "23 64 26-2.5.4-s1",
+      "requirement_text": "Provide solder in conformance with ASTM B32, grade Sb5, tin-antimony alloy.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "Solder is 50-50 tin-lead conforming to ASTM B32.",
+      "why": "50-50 tin-lead stated; grade Sb5 tin-antimony required."
+    }
+  ]
+}

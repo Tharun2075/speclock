@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200" role="img" aria-label="SpecLock workflow">
+  <rect width="960" height="200" fill="#F7F5EF"/>
+  <g font-family="Geist, Helvetica, Arial, sans-serif" font-size="15" fill="#14120F">
+    <rect x="20" y="60" width="140" height="80" rx="8" fill="#FCFBF7" stroke="#8F8879"/><text x="90" y="95" text-anchor="middle">1 Spec PDF</text><text x="90" y="118" text-anchor="middle" font-size="12" fill="#5C584F">extract_requirements</text>
+    <rect x="200" y="60" width="140" height="80" rx="8" fill="#FCFBF7" stroke="#8F8879"/><text x="270" y="95" text-anchor="middle">2 Submittal</text><text x="270" y="118" text-anchor="middle" font-size="12" fill="#5C584F">check_submittal</text>
+    <rect x="380" y="60" width="140" height="80" rx="8" fill="#E3E7EE" stroke="#3B4A63"/><text x="450" y="95" text-anchor="middle">3 Quotes verified</text><text x="450" y="118" text-anchor="middle" font-size="12" fill="#5C584F">or dropped</text>
+    <rect x="560" y="60" width="160" height="80" rx="8" fill="#FCFBF7" stroke="#855A00" stroke-width="2"/><text x="640" y="95" text-anchor="middle">4 Unsure rows</text><text x="640" y="118" text-anchor="middle" font-size="12" fill="#5C584F">to the engineer</text>
+    <rect x="760" y="60" width="180" height="80" rx="8" fill="#CDD175"/><text x="850" y="95" text-anchor="middle">5 level_bids</text><text x="850" y="118" text-anchor="middle" font-size="12" fill="#14120F">human approves</text>
+  </g>
+  <g stroke="#14120F" stroke-width="2"><path d="M160 100H200"/><path d="M340 100H380"/><path d="M520 100H560"/><path d="M720 100H760"/></g>
+</svg>

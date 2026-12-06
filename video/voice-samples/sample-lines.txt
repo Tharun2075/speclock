@@ -1,0 +1,3 @@
+The spec says UL 1778. The submittal says UL 924. SpecLock caught it: spec page 16, submittal page 1, both quotes on screen.
+When SpecLock is not sure, it says so. This battery rating goes to the engineer of record, at confidence 0.4.
+It recommends a bidder. It never awards. Every recommendation waits for the buyer's authorised signatory.

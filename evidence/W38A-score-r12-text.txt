@@ -1,0 +1,2 @@
+w33a/run-r12/dump {'flags': 106, 'true_on_gold': 73, 'false_on_gold': 5, 'duplicate': 28, 'strict_precision': 0.6887, 'gold_row_precision': 0.9359, 'strict_recall': 0.869, 'deviation_caught': 73, 'deviation_gold': 84}
+/tmp/w38-rp-r12 {'flags': 82, 'true_on_gold': 73, 'false_on_gold': 5, 'duplicate': 4, 'strict_precision': 0.8902, 'gold_row_precision': 0.9359, 'strict_recall': 0.869, 'deviation_caught': 73, 'deviation_gold': 84}

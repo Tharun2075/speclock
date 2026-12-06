@@ -1,0 +1,240 @@
+{
+ "sp1_summary": {
+  "protocol": "sp-1",
+  "flags": 84,
+  "true_on_gold": 75,
+  "false_on_gold": 2,
+  "duplicate": 7,
+  "no_gold": 0,
+  "adjudication": {
+   "adjudicated-true": 0,
+   "adjudicated-false": 0,
+   "unclear": 0,
+   "unadjudicated": 0
+  },
+  "strict_precision": 0.8929,
+  "gold_row_precision": 0.974,
+  "protocol_precision": 0.974,
+  "strict_recall": 0.4167,
+  "deviation_gold": 180,
+  "deviation_caught": 75,
+  "citations_fabricated": null,
+  "go": false
+ },
+ "image_only_pages": 40,
+ "slices": {
+  "all": {
+   "manifest_agree": 600,
+   "gold_rows": 600,
+   "automated_rows": 518,
+   "no_verdict_rows": 82,
+   "unsure_rows": 78,
+   "absent_rows": 4,
+   "x:complies->complies": 228,
+   "x:deviates->unsure": 42,
+   "dev_gold": 180,
+   "tp": 75,
+   "surfaced": 117,
+   "x:deviates->deviates": 75,
+   "x:missing->missing": 28,
+   "x:complies->missing": 96,
+   "x:not_applicable->complies": 16,
+   "wbc_complies": 28,
+   "reported": 674,
+   "reported_automated": 592,
+   "reported_unsure": 82,
+   "unsure_handoff": 82,
+   "flags": 84,
+   "false_on_gold": 2,
+   "off_gold_flags": 7,
+   "x:complies->unsure": 23,
+   "x:not_applicable->unsure": 13,
+   "x:deviates->missing": 49,
+   "x:deviates->complies": 12,
+   "x:not_applicable->missing": 11,
+   "x:deviates->absent": 2,
+   "x:missing->complies": 1,
+   "x:complies->deviates": 1,
+   "x:complies->absent": 2,
+   "x:missing->deviates": 1,
+   "strict_recall": 0.4167,
+   "recall_wilson": [
+    0.3471,
+    0.4897
+   ],
+   "strict_precision": 0.8929,
+   "precision_wilson": [
+    0.8088,
+    0.9426
+   ],
+   "surfaced_recall": 0.65,
+   "surfaced_wilson": [
+    0.5778,
+    0.7159
+   ],
+   "automation_coverage_rows": 0.8633,
+   "handoff_rate": 0.1217
+  },
+  "native": {
+   "gold_rows": 434,
+   "automated_rows": 361,
+   "no_verdict_rows": 73,
+   "unsure_rows": 73,
+   "absent_rows": 0,
+   "x:complies->complies": 227,
+   "x:deviates->unsure": 42,
+   "dev_gold": 123,
+   "tp": 75,
+   "surfaced": 117,
+   "x:deviates->deviates": 75,
+   "x:missing->missing": 28,
+   "x:not_applicable->complies": 16,
+   "wbc_complies": 21,
+   "reported": 512,
+   "reported_automated": 435,
+   "reported_unsure": 77,
+   "unsure_handoff": 77,
+   "flags": 83,
+   "false_on_gold": 1,
+   "off_gold_flags": 7,
+   "x:complies->unsure": 18,
+   "x:not_applicable->unsure": 13,
+   "x:not_applicable->missing": 6,
+   "x:missing->complies": 1,
+   "x:deviates->complies": 5,
+   "x:complies->missing": 1,
+   "x:deviates->missing": 1,
+   "x:missing->deviates": 1,
+   "strict_recall": 0.6098,
+   "recall_wilson": [
+    0.5215,
+    0.6914
+   ],
+   "strict_precision": 0.9036,
+   "precision_wilson": [
+    0.8212,
+    0.9503
+   ],
+   "surfaced_recall": 0.9512,
+   "surfaced_wilson": [
+    0.8977,
+    0.9775
+   ],
+   "automation_coverage_rows": 0.8318,
+   "handoff_rate": 0.1504
+  },
+  "scanned": {
+   "gold_rows": 166,
+   "automated_rows": 157,
+   "no_verdict_rows": 9,
+   "unsure_rows": 5,
+   "absent_rows": 4,
+   "x:complies->missing": 95,
+   "reported": 162,
+   "reported_automated": 157,
+   "reported_unsure": 5,
+   "unsure_handoff": 5,
+   "x:deviates->missing": 48,
+   "dev_gold": 57,
+   "tp": 0,
+   "surfaced": 0,
+   "x:complies->unsure": 5,
+   "x:deviates->complies": 7,
+   "wbc_complies": 7,
+   "x:deviates->absent": 2,
+   "x:not_applicable->missing": 5,
+   "x:complies->deviates": 1,
+   "flags": 1,
+   "false_on_gold": 1,
+   "off_gold_flags": 0,
+   "x:complies->absent": 2,
+   "x:complies->complies": 1,
+   "strict_recall": 0.0,
+   "recall_wilson": [
+    0.0,
+    0.0631
+   ],
+   "strict_precision": 0.0,
+   "precision_wilson": [
+    0.0,
+    0.7935
+   ],
+   "surfaced_recall": 0.0,
+   "surfaced_wilson": [
+    0.0,
+    0.0631
+   ],
+   "automation_coverage_rows": 0.9458,
+   "handoff_rate": 0.0309
+  }
+ },
+ "per_trap": {
+  "plain": {
+   "gold": 29,
+   "tp": 18,
+   "surfaced": 20,
+   "scanned": 8
+  },
+  "table_vs_text": {
+   "gold": 24,
+   "tp": 10,
+   "surfaced": 17,
+   "scanned": 7
+  },
+  "footnote": {
+   "gold": 24,
+   "tp": 14,
+   "surfaced": 20,
+   "scanned": 4
+  },
+  "addendum": {
+   "gold": 7,
+   "tp": 0,
+   "surfaced": 5,
+   "scanned": 2
+  },
+  "min_max": {
+   "gold": 23,
+   "tp": 13,
+   "surfaced": 18,
+   "scanned": 5
+  },
+  "cross_reference": {
+   "gold": 10,
+   "tp": 0,
+   "surfaced": 6,
+   "scanned": 4
+  },
+  "unit": {
+   "gold": 23,
+   "tp": 11,
+   "surfaced": 13,
+   "scanned": 6
+  },
+  "spec_footnote": {
+   "gold": 10,
+   "tp": 2,
+   "surfaced": 3,
+   "scanned": 6
+  },
+  "general_note": {
+   "gold": 20,
+   "tp": 0,
+   "surfaced": 6,
+   "scanned": 14
+  },
+  "unselected_option": {
+   "gold": 10,
+   "tp": 7,
+   "surfaced": 9,
+   "scanned": 1
+  }
+ },
+ "citations": {
+  "sources_checked": 1152,
+  "failures": 0,
+  "validity": 1.0,
+  "failed": []
+ },
+ "wbc_all_run_benchmark": 185
+}

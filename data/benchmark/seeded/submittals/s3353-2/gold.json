@@ -1,0 +1,91 @@
+{
+  "pair_id": "s3353-2",
+  "spec_section": "26 33 53",
+  "synthetic": true,
+  "submittal_file": "submittal.pdf",
+  "labels": [
+    {
+      "requirement_id": "26 33 53-2.4.6-a-s1",
+      "requirement_text": "Voltage [208][240][480][_____] volts line-to-line.",
+      "status": "deviates",
+      "submittal_page": 2,
+      "submittal_quote": "208 volts line-to-line",
+      "why": "Table cell says 208 volts and conflicts with the 480 volts in the prose; 480 assumed.",
+      "assumed_option": "480 V"
+    },
+    {
+      "requirement_id": "26 33 53-2.3.3-s1",
+      "requirement_text": "Wiring practices, materials, and coding must be in accordance with the requirements of NFPA 70, OSHA, UL 1778, and other applicable standards.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Wiring practices follow NFPA 70, OSHA, and UL 1778.",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.6.1-s2",
+      "requirement_text": "Cabinets are to be labeled in accordance with NFPA 70 and NFPA 70E.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "Cabinets are labeled in accordance with NFPA 70 only.",
+      "why": "NFPA 70E omitted; both NFPA 70 and NFPA 70E required."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.6.2-s1",
+      "requirement_text": "Provide electrical equipment with a factory-applied painting systems which, as a minimum, meets the requirements of NEMA 250 corrosion-resistance test.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Factory paint meets the NEMA 250 corrosion-resistance test.",
+      "why": "Matches."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.8-s3",
+      "requirement_text": "Provide nameplates that are made of melamine plastic, 3 mm 0.125 inch thick, white with [black][_____] center core.",
+      "status": "deviates",
+      "submittal_page": 2,
+      "submittal_quote": "Melamine, 1.5 mm, white",
+      "why": "1.5 mm stated; 3 mm required."
+    },
+    {
+      "requirement_id": "26 33 53-2.4.2-s5",
+      "requirement_text": "Each UPS power module is rated [10][20][25][_____] kVA.",
+      "status": "complies",
+      "submittal_page": 2,
+      "submittal_quote": "25 kVA per module",
+      "why": "Matches the 25 kVA option.",
+      "assumed_option": "25 kVA"
+    },
+    {
+      "requirement_id": "26 33 53-2.4.3-s2",
+      "requirement_text": "Provide a battery that is capable of delivering [125][_____] percent of full rated UPS kW load at 0.9 power factor at initial start-up.",
+      "status": "deviates",
+      "submittal_page": 1,
+      "submittal_quote": "Battery delivers 100 percent of full rated UPS kW load at 0.9 power factor.",
+      "why": "100 percent stated; 125 percent option required.",
+      "assumed_option": "125 percent"
+    },
+    {
+      "requirement_id": "26 33 53-2.2.11-s2",
+      "requirement_text": "Do not exceed 75 percent of the operating temperature of solid-state component sub-assemblies.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Operating temperature derating is never mentioned."
+    },
+    {
+      "requirement_id": "26 33 53-2.3.6.3-s1",
+      "requirement_text": "Provide a means of lifting, either an overhead device or a hoisting device for drawout assemblies weighing 23 kg 50 lbs or more.",
+      "status": "missing",
+      "submittal_page": null,
+      "submittal_quote": null,
+      "why": "Lifting means for heavy drawout assemblies is never mentioned."
+    },
+    {
+      "requirement_id": "26 33 53-2.2.5-s3",
+      "requirement_text": "Transfer to bypass does not take place under these conditions: 100 percent stepload; and, loss or return of input power, momentary sags, surges or spikes on the input to the UPS.",
+      "status": "complies",
+      "submittal_page": 1,
+      "submittal_quote": "Transfer to bypass does not take place for 100 percent stepload or loss or return of input power.",
+      "why": "Matches."
+    }
+  ]
+}

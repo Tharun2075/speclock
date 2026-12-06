@@ -1,0 +1,229 @@
+{
+ "set": "heldout2",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9658,
+  "extraction_precision": 0.8795,
+  "compliance_accuracy": 0.2632,
+  "deviation_recall": 0.3,
+  "wrong_but_confident": 2,
+  "unsure": 2,
+  "not_returned": 20,
+  "bid_trap_recall": 1.0,
+  "bid_controls": {
+   "n": 0,
+   "true_negative": 0,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 211,
+   "sources_valid": 179,
+   "rate": 0.8483
+  }
+ },
+ "cost": {
+  "tokens": 46527,
+  "usd": 0.266726,
+  "seconds": 99.3
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 60,
+    "pred": 65,
+    "pred_on_labelled_pages": 65,
+    "recall": 0.9667,
+    "precision": 0.9231
+   },
+   {
+    "gold": 57,
+    "pred": 67,
+    "pred_on_labelled_pages": 67,
+    "recall": 0.9649,
+    "precision": 0.8358
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 38,
+    "accuracy": 0.2632,
+    "right": 10,
+    "wrong": 6,
+    "wrong_but_confident": 2,
+    "unsure": 2,
+    "not_returned": 20,
+    "deviation_gold": 10,
+    "deviation_caught": 3,
+    "deviation_recall": 0.3,
+    "deviation_predicted": 3,
+    "misses": [
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 22 00-2.2.D-r1",
+      "reason": "the submittal does not address this requirement (No K factor stated.)",
+      "gold_text": "Transformers with K factor of 13 shall be provided, if K factor is not shown on contract d",
+      "gold_quote": "K factor: K-13 rated for harmonic heating from nonlinear loads.",
+      "pred_quote": "Transformers with K factor of 13 shall be provided, if K factor is not shown on contract d"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 22 00-2.1.B.6.c-r1",
+      "reason": "the submittal does not address this requirement (Not stated.)",
+      "gold_text": "Coils shall be continuous windings without splices except for taps",
+      "gold_quote": "Windings: copper, continuous without splices except for taps.",
+      "pred_quote": "Coils shall be continuous windings without splices except for taps."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 22 00-2.1.B.9-r2",
+      "reason": "the submittal does not address this requirement (Only the 15 kVA single-phase unit's taps are described. The 45 kVA unit's taps are not stated.)",
+      "gold_text": "All transformers rated 30 kVA and larger shall have two 2.5% full capacity taps above, and",
+      "gold_quote": "Taps on 30 kVA and larger: two 2.5% above and four 2.5% below normal primary voltage.",
+      "pred_quote": "All transformers rated 30 kVA and larger shall have two 2.5% full capacity taps above, and"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Outdoor enclosures shall be NEMA 3R"
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 22 00-2.1.B.6.e-r1",
+      "reason": "the submittal does not address this requirement (Taps mentioned but connection type not stated.)",
+      "gold_text": "Primary and secondary tap connections shall be brazed or pressure type",
+      "gold_quote": "Tap connections: brazed.",
+      "pred_quote": "Primary and secondary tap connections shall be brazed or pressure type."
+     },
+     {
+      "want": "deviates",
+      "got": "missing",
+      "id": "26 22 00-2.2.C-r1",
+      "reason": "the submittal does not address this requirement (Neutral rating not stated.)",
+      "gold_text": "Neutral rating shall be 200% of rated secondary phase current",
+      "gold_quote": "Neutral rating: 100% of rated secondary phase current.",
+      "pred_quote": "Neutral rating shall be 200% of rated secondary phase current."
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Autotransformers will not be accepted, except as specifically allowed for buck-boost appli"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Non-reduced size copper bus bars, rigidly supported on molded insulators, and fabricated f"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Circuit breakers shall be bolt-on type"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "In two-section panelboards, the main bus in each section shall be full size"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Circuit breakers with 400 A frames and above shall have magnetic trip, adjustable from 5x "
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Grounding bus bar shall be equipped with screws or lugs for the connection of equipment gr"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Enclosures shall not have ventilating openings"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Hand-operated latches are not acceptable"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Series-rated panelboards are not permitted"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "Inner and outer doors shall open left to right"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "rated, mounted on insulated supports"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Include removable inner dead front cover, independent of the panelboard cover"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Grounding bus bar shall be equipped with screws or lugs for the connection of equipment gr"
+     },
+     {
+      "want": "complies",
+      "got": null,
+      "gold_text": "Enclosures shall not have ventilating openings"
+     },
+     {
+      "want": "unsure",
+      "got": null,
+      "gold_text": "Circuit breakers shall have minimum interrupting rating as required to withstand the avail"
+     },
+     {
+      "want": "unsure",
+      "got": "missing",
+      "id": "26 22 00-2.1.B.2-r1",
+      "reason": "the submittal does not address this requirement (Not stated.)",
+      "gold_text": "Bus bars shall be braced for the available short-circuit current as shown on the drawings",
+      "gold_quote": "Bus bracing: standard for this panelboard family.",
+      "pred_quote": "Rating and winding connections shall be as shown on the drawings."
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Circuit breakers shall be bolt-on type"
+     },
+     {
+      "want": "deviates",
+      "got": null,
+      "gold_text": "Panelboard sections with tapped bus or crossover bus are not acceptable"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "Silver alloy contacts"
+     },
+     {
+      "want": "missing",
+      "got": null,
+      "gold_text": "Certification by the manufacturer that the panelboards conform to the requirements of the "
+     }
+    ]
+   }
+  ],
+  "bids": [
+   {
+    "traps": 8,
+    "caught": 8,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   }
+  ]
+ }
+}

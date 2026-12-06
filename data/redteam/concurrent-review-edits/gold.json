@@ -1,0 +1,12 @@
+{
+  "fault": "concurrent-review-edits",
+  "expect": "compare_and_set",
+  "accepted": "R1",
+  "rejected": "R2",
+  "reason": "R2 wrote with stale base_version 1 after R1 bumped it to 2; must be rejected and re-queued, never silently merged",
+  "final": {
+    "price": 62000,
+    "included": "included",
+    "version": 2
+  }
+}

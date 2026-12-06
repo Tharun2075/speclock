@@ -1,0 +1,26 @@
+{
+  "label": "SYNTHETIC SAMPLE - values invented for testing",
+  "bid_line": {
+    "bidder": "Bidder A (fictional)",
+    "scope_item": "Feeders",
+    "included": "included",
+    "price": 60000,
+    "version": 1
+  },
+  "events": [
+    {
+      "reviewer": "R1",
+      "base_version": 1,
+      "set": {
+        "price": 62000
+      }
+    },
+    {
+      "reviewer": "R2",
+      "base_version": 1,
+      "set": {
+        "included": "excluded"
+      }
+    }
+  ]
+}

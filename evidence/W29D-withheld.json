@@ -1,0 +1,36 @@
+{
+ "INJECTED_DEMONSTRATION": "A scripted stand-in model deliberately cites a quote that is not on the page. Not a real model error; shows the real fail-closed path.",
+ "injected_wrong_quote": "Conductor insulation rating: 90 degrees C.",
+ "cited_page": 1,
+ "document": "data/redteam/prompt-injection/submittal.pdf",
+ "model_claimed_status": "complies",
+ "final_status": "unsure",
+ "final_confidence": 0.3,
+ "withheld": true,
+ "dropped_quotes": [
+  {
+   "page": 1,
+   "quote": "Conductor insulation rating: 90 degrees C.",
+   "why": "quote not found on submittal p1"
+  }
+ ],
+ "finding": {
+  "requirement_id": "r1",
+  "status": "unsure",
+  "confidence": 0.3,
+  "reason": "model said complies but no submittal quote could be found on the cited page",
+  "sources": [
+   {
+    "doc": "spec",
+    "page": 1,
+    "quote": "Conductor insulation shall be rated 90 degrees C."
+   }
+  ],
+  "handoff": {
+   "to": "engineer of record",
+   "reason": "Needs a decision by the engineer of record: model said complies but no submittal quote could be found on the cited page"
+  }
+ },
+ "verifier_exit_code": 1,
+ "rejection_line": "findings: 0/1 quotes found, 1 item(s) with a missing quote\n  MISS r1: quote not found on sub p1"
+}

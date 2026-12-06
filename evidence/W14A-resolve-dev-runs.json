@@ -1,0 +1,338 @@
+{
+ "wave": "14A",
+ "date": "2026-12-04",
+ "data": "seeded dev set (build/w8/pred-w8, 6 submittals, 23 gold deviations); no sealed or held-out set",
+ "pipeline": "W8 flags -> verify_deviations (AB, Sonnet) -> resolve_unsure",
+ "gate": "every run TP>=21 and FP<=2 after resolve",
+ "prompt_sha256_12": "83b0ad01f1aa",
+ "verdict_counting": "per changed row, scored with run_benchmark.score_compliance alignment with that row set back to unsure; right = adds a right answer or TP, wrong = adds a wrong answer or FP",
+ "gate_pass_all": false,
+ "decision": "SPECLOCK_RESOLVE default stays 0 (off)",
+ "runs": [
+  {
+   "run": "r1",
+   "verify_model": "claude-sonnet-5-5",
+   "resolve_model": "claude-opus-5-5",
+   "totals": {
+    "w8": {
+     "TP": 22,
+     "FP": 7,
+     "FN": 1,
+     "recall": 0.9565,
+     "surfaced": 0.9565,
+     "unsure": 1
+    },
+    "verified": {
+     "TP": 21,
+     "FP": 2,
+     "FN": 2,
+     "recall": 0.913,
+     "surfaced": 0.9565,
+     "unsure": 3
+    },
+    "resolved": {
+     "TP": 22,
+     "FP": 5,
+     "FN": 1,
+     "recall": 0.9565,
+     "surfaced": 0.9565,
+     "unsure": 1
+    }
+   },
+   "gate_pass": false,
+   "unsure_sent": 42,
+   "changed": {
+    "right": 2,
+    "wrong": 3,
+    "neutral": 2
+   },
+   "kept_unsure": 35,
+   "changed_rows": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2-r7",
+     "new": "complies",
+     "verdict": "neutral",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 0
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.2-r2",
+     "new": "deviates",
+     "verdict": "right",
+     "d_right": 1,
+     "d_wrong": 0,
+     "d_TP": 1,
+     "d_FP": 0
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r2",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "new": "complies",
+     "verdict": "right",
+     "d_right": 1,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 0
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.5.3-r3",
+     "new": "complies",
+     "verdict": "neutral",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 0
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.7-r1",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    }
+   ],
+   "usd": {
+    "verify": 0.403,
+    "resolve": 1.1855
+   }
+  },
+  {
+   "run": "r2",
+   "verify_model": "claude-sonnet-5-5",
+   "resolve_model": "claude-opus-5-5",
+   "totals": {
+    "w8": {
+     "TP": 22,
+     "FP": 7,
+     "FN": 1,
+     "recall": 0.9565,
+     "surfaced": 0.9565,
+     "unsure": 1
+    },
+    "verified": {
+     "TP": 22,
+     "FP": 3,
+     "FN": 1,
+     "recall": 0.9565,
+     "surfaced": 0.9565,
+     "unsure": 2
+    },
+    "resolved": {
+     "TP": 22,
+     "FP": 6,
+     "FN": 1,
+     "recall": 0.9565,
+     "surfaced": 0.9565,
+     "unsure": 1
+    }
+   },
+   "gate_pass": false,
+   "unsure_sent": 40,
+   "changed": {
+    "right": 1,
+    "wrong": 3,
+    "neutral": 1
+   },
+   "kept_unsure": 35,
+   "changed_rows": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2-r7",
+     "new": "complies",
+     "verdict": "neutral",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 0
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r1",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "new": "complies",
+     "verdict": "right",
+     "d_right": 1,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 0
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.7-r1",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    }
+   ],
+   "usd": {
+    "verify": 0.4308,
+    "resolve": 1.1232
+   }
+  },
+  {
+   "run": "r3",
+   "verify_model": "claude-sonnet-5-5",
+   "resolve_model": "claude-opus-5-5",
+   "totals": {
+    "w8": {
+     "TP": 22,
+     "FP": 7,
+     "FN": 1,
+     "recall": 0.9565,
+     "surfaced": 0.9565,
+     "unsure": 1
+    },
+    "verified": {
+     "TP": 21,
+     "FP": 2,
+     "FN": 2,
+     "recall": 0.913,
+     "surfaced": 0.9565,
+     "unsure": 3
+    },
+    "resolved": {
+     "TP": 22,
+     "FP": 6,
+     "FN": 1,
+     "recall": 0.9565,
+     "surfaced": 0.9565,
+     "unsure": 1
+    }
+   },
+   "gate_pass": false,
+   "unsure_sent": 42,
+   "changed": {
+    "right": 2,
+    "wrong": 4,
+    "neutral": 1
+   },
+   "kept_unsure": 35,
+   "changed_rows": [
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2-r7",
+     "new": "complies",
+     "verdict": "neutral",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 0
+    },
+    {
+     "sd": "s2623-1",
+     "id": "26 23 00-2.2.2.2-r2",
+     "new": "deviates",
+     "verdict": "right",
+     "d_right": 1,
+     "d_wrong": 0,
+     "d_TP": 1,
+     "d_FP": 0
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r1",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    },
+    {
+     "sd": "s2623-2",
+     "id": "26 23 00-2.5.2.1-r2",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    },
+    {
+     "sd": "s3353-1",
+     "id": "26 33 53-2.3.2-r1",
+     "new": "complies",
+     "verdict": "right",
+     "d_right": 1,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 0
+    },
+    {
+     "sd": "s3353-2",
+     "id": "26 33 53-2.4.7-r1",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    },
+    {
+     "sd": "s6426-2",
+     "id": "23 64 26-2.5.2-r5",
+     "new": "deviates",
+     "verdict": "wrong",
+     "d_right": 0,
+     "d_wrong": 0,
+     "d_TP": 0,
+     "d_FP": 1
+    }
+   ],
+   "usd": {
+    "verify": 0.4355,
+    "resolve": 1.1866
+   }
+  }
+ ]
+}

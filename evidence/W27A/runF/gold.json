@@ -1,0 +1,138 @@
+{
+  "native": {
+    "ul891": {
+      "expected": "complies",
+      "spec": "Switchboards shall be listed and labeled to UL 891.",
+      "submittal": "Switchboard is listed and labeled to UL 891."
+    },
+    "volt": {
+      "expected": "deviates",
+      "spec": "Rated system voltage shall be 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+      "submittal": "System voltage: 208Y/120 V, 3-phase, 4-wire, 60 Hz."
+    },
+    "bus": {
+      "expected": "complies",
+      "spec": "Main bus shall be rated not less than 4000 A continuous.",
+      "submittal": "Main bus rating: 4000 A continuous."
+    },
+    "sccr": {
+      "expected": "complies",
+      "spec": "Short-circuit current rating shall be not less than 65 kA symmetrical at 480 V.",
+      "submittal": "Short-circuit current rating: 65 kA symmetrical at 480 V."
+    },
+    "busmat": {
+      "expected": "complies",
+      "spec": "Bus bars shall be tin-plated copper.",
+      "submittal": "Bus bar material: tin-plated copper."
+    },
+    "encl": {
+      "expected": "complies",
+      "spec": "Enclosure shall be NEMA 1 general purpose, front accessible.",
+      "submittal": "Enclosure: NEMA 1 general purpose, front accessible."
+    },
+    "trip": {
+      "expected": "deviates",
+      "spec": "Main breaker shall have an electronic trip unit with LSIG functions.",
+      "submittal": "Main breaker trip unit: thermal-magnetic, fixed trip."
+    },
+    "spd": {
+      "expected": "deviates",
+      "spec": "Provide an integral surge protective device rated 200 kA per phase, listed to UL 1449 4th Edition.",
+      "submittal": "Integral surge protective device: 100 kA per phase, UL 1449 3rd Edition."
+    },
+    "paint": {
+      "expected": "complies",
+      "spec": "Exterior finish shall be ANSI 61 light gray.",
+      "submittal": "Exterior finish: ANSI 61 light gray."
+    },
+    "ir": {
+      "expected": "complies",
+      "spec": "Provide infrared inspection windows at each main bus connection.",
+      "submittal": "Infrared inspection windows provided at each main bus connection."
+    }
+  },
+  "scanned": {
+    "cap": {
+      "expected": "complies",
+      "spec": "Net sensible cooling capacity shall be not less than 150 kW at 35 C return air.",
+      "submittal": "Net sensible cooling capacity: 150 kW at 35 C return air."
+    },
+    "ul1995": {
+      "expected": "deviates",
+      "spec": "Units shall be listed to UL 1995.",
+      "submittal": "Unit is listed to UL 60335-2-40 only."
+    },
+    "fan": {
+      "expected": "complies",
+      "spec": "Supply fans shall be EC plug fans with variable speed control.",
+      "submittal": "Supply fans: EC plug fans, variable speed."
+    },
+    "filt": {
+      "expected": "complies",
+      "spec": "Filters shall be MERV 13, 100 mm deep.",
+      "submittal": "Filters: MERV 13, 100 mm deep."
+    },
+    "volt": {
+      "expected": "complies",
+      "spec": "Unit power supply shall be 460 V, 3-phase, 60 Hz.",
+      "submittal": "Power supply: 460 V, 3-phase, 60 Hz."
+    },
+    "sound": {
+      "expected": "deviates",
+      "spec": "Sound pressure level shall not exceed 72 dBA at 2 m.",
+      "submittal": "Sound pressure level: 79 dBA at 2 m."
+    },
+    "ctl": {
+      "expected": "complies",
+      "spec": "Controls shall communicate over BACnet/IP.",
+      "submittal": "Controls protocol: BACnet/IP."
+    },
+    "coil": {
+      "expected": "deviates",
+      "spec": "Chilled water coil shall be copper tube with aluminum fins, rated 1724 kPa.",
+      "submittal": "Chilled water coil: copper tube, aluminum fins, 1034 kPa."
+    }
+  },
+  "photo": {
+    "kw": {
+      "expected": "complies",
+      "spec": "Generator set shall be rated not less than 2000 kW standby at 0.8 power factor.",
+      "submittal": "Standby rating: 2000 kW at 0.8 power factor."
+    },
+    "ul2200": {
+      "expected": "complies",
+      "spec": "Generator set shall be listed to UL 2200.",
+      "submittal": "Generator set is listed to UL 2200."
+    },
+    "epa": {
+      "expected": "deviates",
+      "spec": "Engine shall be EPA Tier 2 certified for emergency stationary use.",
+      "submittal": "Engine: EPA Tier 1 certified."
+    },
+    "volt": {
+      "expected": "deviates",
+      "spec": "Output shall be 480Y/277 V, 3-phase, 60 Hz.",
+      "submittal": "Output: 600 V, 3-phase, 60 Hz."
+    },
+    "tank": {
+      "expected": "deviates",
+      "spec": "Provide a sub-base fuel tank sized for 24 hours at full load.",
+      "submittal": "Sub-base fuel tank: 8 hours at full load."
+    },
+    "sound": {
+      "expected": "complies",
+      "spec": "Sound level shall not exceed 75 dBA at 7 m.",
+      "submittal": "Sound level: 74 dBA at 7 m."
+    },
+    "iso": {
+      "expected": "complies",
+      "spec": "Transient performance shall meet ISO 8528-5 class G3.",
+      "submittal": "Transient performance: ISO 8528-5 class G3."
+    },
+    "heat": {
+      "expected": "complies",
+      "spec": "Provide a thermostatically controlled jacket water heater.",
+      "submittal": "Jacket water heater: thermostatically controlled."
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+ "set": "seeded",
+ "mode": "cloud",
+ "adapter": "speclock.pipeline",
+ "summary": {
+  "extraction_recall": 0.9218,
+  "extraction_precision": 0.7954,
+  "compliance_accuracy": 0.9333,
+  "deviation_recall": 0.9565,
+  "wrong_but_confident": 0,
+  "unsure": 3,
+  "not_returned": 0,
+  "bid_trap_recall": 1.0,
+  "bid_controls": {
+   "n": 1,
+   "true_negative": 1,
+   "false_positive": 0
+  },
+  "citation_validity": {
+   "sources_checked": 3647,
+   "sources_valid": 3528,
+   "rate": 0.9674
+  }
+ },
+ "cost": {
+  "tokens": 1156073,
+  "usd": 5.535938000000001,
+  "seconds": 558.3
+ },
+ "per_item": {
+  "extraction": [
+   {
+    "gold": 376,
+    "pred": 540,
+    "pred_on_labelled_pages": 510,
+    "recall": 0.9601,
+    "precision": 0.751
+   },
+   {
+    "gold": 362,
+    "pred": 359,
+    "pred_on_labelled_pages": 316,
+    "recall": 0.8619,
+    "precision": 0.9272
+   },
+   {
+    "gold": 406,
+    "pred": 699,
+    "pred_on_labelled_pages": 613,
+    "recall": 0.9433,
+    "precision": 0.708
+   }
+  ],
+  "compliance": [
+   {
+    "gold": 10,
+    "accuracy": 0.8,
+    "right": 8,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 2,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "misses": [
+     {
+      "want": "complies",
+      "got": "unsure",
+      "id": "26 23 00-2.2.3-r2",
+      "reason": "submittal addresses the item but does not state short-circuit current rating",
+      "gold_text": "IEEE C37.13.",
+      "gold_quote": "IEEE C37.13",
+      "pred_quote": "a. IEEE C37.13. [120 Vac][ electrically][ manually] operated drawout, [unfused][fused], lo"
+     },
+     {
+      "want": "missing",
+      "got": "unsure",
+      "id": "26 23 00-2.2.2.1-r6",
+      "reason": "no usable model answer for this requirement",
+      "gold_text": "Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and ASTM A153/A153M, as ap",
+      "gold_quote": "",
+      "pred_quote": "f. Galvanized steel: ASTM A123/A123M, ASTM A653/A653M G90 coating, and"
+     }
+    ]
+   },
+   {
+    "gold": 11,
+    "accuracy": 1.0,
+    "right": 11,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 7,
+    "misses": []
+   },
+   {
+    "gold": 10,
+    "accuracy": 1.0,
+    "right": 10,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 3,
+    "deviation_caught": 3,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 3,
+    "misses": []
+   },
+   {
+    "gold": 10,
+    "accuracy": 0.8,
+    "right": 8,
+    "wrong": 1,
+    "wrong_but_confident": 0,
+    "unsure": 1,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 3,
+    "deviation_recall": 0.75,
+    "deviation_predicted": 3,
+    "misses": [
+     {
+      "want": "deviates",
+      "got": "unsure",
+      "id": "26 33 53-2.4.6-r1",
+      "reason": "submittal addresses the item but does not state AC input voltage",
+      "gold_text": "Voltage [208][240][480][_____] volts line-to-line.",
+      "gold_quote": "208 volts line-to-line",
+      "pred_quote": "a. Voltage [208][240][480][_____] volts line-to-line."
+     },
+     {
+      "want": "complies",
+      "got": "missing",
+      "id": "26 33 53-2.8.2-r10",
+      "reason": "the submittal does not address this requirement (Only automatic bypass transfer behavior is described. No manual transfer control is stated.)",
+      "gold_text": "Transfer to bypass does not take place under these conditions: 100 percent stepload; and, ",
+      "gold_quote": "Transfer to bypass does not take place for 100 percent stepload or loss or return of input",
+      "pred_quote": "i. Transfer load to and from static bypass circuit."
+     }
+    ]
+   },
+   {
+    "gold": 11,
+    "accuracy": 1.0,
+    "right": 11,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 5,
+    "misses": []
+   },
+   {
+    "gold": 11,
+    "accuracy": 1.0,
+    "right": 11,
+    "wrong": 0,
+    "wrong_but_confident": 0,
+    "unsure": 0,
+    "not_returned": 0,
+    "deviation_gold": 4,
+    "deviation_caught": 4,
+    "deviation_recall": 1.0,
+    "deviation_predicted": 7,
+    "misses": []
+   }
+  ],
+  "bids": [
+   {
+    "traps": 2,
+    "caught": 2,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   },
+   {
+    "traps": 2,
+    "caught": 2,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   },
+   {
+    "traps": 2,
+    "caught": 2,
+    "controls": 0,
+    "control_tn": 0,
+    "control_fp": 0,
+    "recall": 1.0
+   },
+   {
+    "traps": 3,
+    "caught": 3,
+    "controls": 1,
+    "control_tn": 1,
+    "control_fp": 0,
+    "recall": 1.0
+   }
+  ]
+ },
+ "thresholds": {
+  "extraction_recall": {
+   "value": 0.9218,
+   "min": 0.9,
+   "pass": true
+  },
+  "compliance_accuracy": {
+   "value": 0.9333,
+   "min": 0.85,
+   "pass": true
+  },
+  "deviation_recall": {
+   "value": 0.9565,
+   "min": 0.9,
+   "pass": true
+  },
+  "bid_trap_recall": {
+   "value": 1.0,
+   "min": 0.9,
+   "pass": true
+  }
+ }
+}
