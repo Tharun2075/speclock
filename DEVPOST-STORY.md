@@ -35,7 +35,7 @@ On sealed synthetic set 9, run once (30 submittals, 600 gold rows, 180 deviation
 - Our recall >= 80% / precision >= 85% anchor is **not met**.
 - Development figures are kept apart and never pooled with sets 7-9: v1 on dev sets 4-6 pooled: about 51% recall (80/157), strict precision 65.3% (81/124). An earlier "about 90%" dev figure was gold-row precision (80/89), a looser measure that leaves out duplicate and off-gold flags.
 - Valid citations mean every quote was found on its page; they do not prove each verdict is right. That is why a person signs every row.
-- The demo in our 4 min 48 s video is a replay of a recorded run, not a live session; its evidence card shows the set 9 result, the scanned-page miss on that older build and the OCR status.
+- The demo in our 4 min 41 s video is a replay of a recorded run, not a live session; its evidence card shows the set 9 result, the scanned-page miss on that older build and the OCR status.
 
 ## Customer value
 
