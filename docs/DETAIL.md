@@ -14,7 +14,7 @@ What it is built around:
 - Division and track: Professionals, Track 03 (Vertical Agents: spec compliance, bid leveling).
 - Public repository: `https://github.com/Tharun2075/speclock`
 - Team members and affiliations: Dr Tharun Reddy Kandukuri, THATCHED Ltd.
-- Demo video (4 min 48 s, under the 5 minute limit): `<FIVE-MINUTE-VIDEO-URL>`; the file is `video/speclock-demo.mp4` (not committed, a replay of a recorded run). In it a stock MCP client (the official Python SDK, `video/film_client.py`) connects over stdio and lists the 3 tools.
+- Demo video (4 min 41 s, under the 5 minute limit): `https://youtu.be/kvoXtIEX9_8`; the file is `video/speclock-demo.mp4` (not committed, a replay of a recorded run). In it a stock MCP client (the official Python SDK, `video/film_client.py`) connects over stdio and lists the 3 tools.
 
 **Judges, start here:** [JUDGE-START.md](JUDGE-START.md) (one page: lead result, evidence links, film summary). All links in one short file: [LINKS.md](LINKS.md).
 - Evidence map per criterion: [evidence/JUDGE-PACKET.md](evidence/JUDGE-PACKET.md); all numbers: [CLAIMS.md](CLAIMS.md).

@@ -123,6 +123,6 @@ Offline mode (`SPECLOCK_OFFLINE=1`) keeps every model call on the machine, so no
 
 [START_HERE.md](START_HERE.md) · [judging/metrics.md](judging/metrics.md) · [judging/deck.md](judging/deck.md) · [judging/architecture.svg](judging/architecture.svg) · [judging/workflow.svg](judging/workflow.svg) · [judging/logo.svg](judging/logo.svg) · [judging/samples/](judging/samples/) · [judging/PENDING.md](judging/PENDING.md) · [JUDGE-START.md](JUDGE-START.md) · [SAFETY.md](SAFETY.md) · [LINKS.md](LINKS.md)
 
-Submission details: Professionals division, Track 03. Repository `https://github.com/Tharun2075/speclock`; team Dr Tharun Reddy Kandukuri, THATCHED Ltd; demo video `<FIVE-MINUTE-VIDEO-URL>` (placeholders filled in the Devpost form; see PENDING.md).
+Submission details: Professionals division, Track 03. Repository `https://github.com/Tharun2075/speclock`; team Dr Tharun Reddy Kandukuri, THATCHED Ltd; demo video `https://youtu.be/kvoXtIEX9_8` (placeholders filled in the Devpost form; see PENDING.md).
 
 Licence: MIT, see LICENSE. Dependencies are permissive open source (MIT, Apache-2.0, BSD, ISC, MPL, plus MIT-CMU for pillow, PSF-2.0 for typing_extensions, MIT-0 for cffi, and numpy's BSD-style licence). Public sources only (DATA.md); no client documents.
